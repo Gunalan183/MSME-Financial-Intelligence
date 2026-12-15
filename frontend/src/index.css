@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  --color-navy-950: #101d35;
+  --color-navy-900: #172b4d;
+  --color-navy-800: #1e3a5f;
+  --color-brand-600: #2563eb;
+  --color-brand-500: #3b82f6;
+  --color-success-600: #16a34a;
+  --color-danger-500: #ef4444;
+  --color-purple-600: #7c3aed;
+  --color-orange-500: #f97316;
+  --color-teal-500: #14b8a6;
+  --color-app-bg: #f5f7fc;
+  --color-app-border: #e5eaf2;
+  --color-app-text: #111827;
+  --color-app-muted: #64748b;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-app-bg);
+  color: var(--color-app-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Thin scrollbars for tables/dropdowns */
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 8px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}

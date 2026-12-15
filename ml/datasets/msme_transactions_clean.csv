@@ -1,0 +1,769 @@
+date_raw,description,category,type,amount,method,status,day,month,date,direction
+01 Jan,Promotional Material,Marketing,expense,29000.0,Bank Transfer,Completed,1,1,2024-01-01,debit
+01 Jan,Inventory Purchase,Raw Materials,expense,14500.0,Cash,Completed,1,1,2024-01-01,debit
+01 Jan,Sales Revenue - Store,Sales,income,102000.0,NEFT/RTGS,Completed,1,1,2024-01-01,credit
+02 Jan,Penalty Payment,Other,expense,5000.0,Card,Pending,2,1,2024-01-02,debit
+02 Jan,Accountant Fees,Professional Fees,expense,34000.0,Cheque,Processing,2,1,2024-01-02,debit
+04 Jan,Order Payment - INV8045,Sales,income,129500.0,Cheque,Completed,4,1,2024-01-04,credit
+05 Jan,Internet & Phone Bill,Utilities,expense,14000.0,Bank Transfer,Processing,5,1,2024-01-05,debit
+05 Jan,Fuel Expenses,Transportation,expense,24000.0,Cash,Completed,5,1,2024-01-05,debit
+07 Jan,Order Payment - INV1441,Sales,income,68000.0,Cash,Completed,7,1,2024-01-07,credit
+07 Jan,Material Purchase - Supplier B,Raw Materials,expense,10000.0,Cash,Completed,7,1,2024-01-07,debit
+08 Jan,Printing & Photocopying,Office Expenses,expense,18500.0,Cash,Completed,8,1,2024-01-08,debit
+08 Jan,Product Sales - Wholesale,Sales,income,83500.0,Bank Transfer,Completed,8,1,2024-01-08,credit
+09 Jan,License Renewal,Other,expense,6500.0,Card,Completed,9,1,2024-01-09,debit
+09 Jan,Raw Material Payment,Raw Materials,expense,24000.0,Cash,Completed,9,1,2024-01-09,debit
+09 Jan,Miscellaneous Income,Other Income,income,20000.0,UPI,Pending,9,1,2024-01-09,credit
+11 Jan,Material Purchase - Supplier A,Raw Materials,expense,48500.0,Cheque,Completed,11,1,2024-01-11,debit
+11 Jan,Stock Purchase - Wholesale,Raw Materials,expense,20500.0,Cheque,Completed,11,1,2024-01-11,debit
+11 Jan,Stationery Purchase,Office Expenses,expense,7500.0,UPI,Completed,11,1,2024-01-11,debit
+11 Jan,Vehicle Maintenance,Transportation,expense,5000.0,Cash,Completed,11,1,2024-01-11,debit
+12 Jan,Website Maintenance,Marketing,expense,19500.0,Bank Transfer,Completed,12,1,2024-01-12,debit
+12 Jan,Stationery Purchase,Office Expenses,expense,9500.0,Cash,Completed,12,1,2024-01-12,debit
+13 Jan,Penalty Payment,Other,expense,1000.0,Bank Transfer,Completed,13,1,2024-01-13,debit
+13 Jan,Internet & Phone Bill,Utilities,expense,5000.0,Online Payment,Completed,13,1,2024-01-13,debit
+13 Jan,Service Payment - Client A,Sales,income,29500.0,NEFT/RTGS,Completed,13,1,2024-01-13,credit
+15 Jan,Bank Charges,Other,expense,1000.0,Cash,Completed,15,1,2024-01-15,debit
+16 Jan,Service Payment - Client A,Sales,income,64500.0,Cheque,Completed,16,1,2024-01-16,credit
+17 Jan,Inventory Purchase,Raw Materials,expense,28000.0,Bank Transfer,Processing,17,1,2024-01-17,debit
+17 Jan,Rental Income,Other Income,income,14000.0,Cash,Completed,17,1,2024-01-17,credit
+17 Jan,Website Maintenance,Marketing,expense,24500.0,UPI,Completed,17,1,2024-01-17,debit
+17 Jan,Employee Salary - Jan 2024,Salaries,expense,118000.0,Cash,Pending,17,1,2024-01-17,debit
+18 Jan,Courier Charges,Transportation,expense,21500.0,Card,Completed,18,1,2024-01-18,debit
+18 Jan,Gas Bill,Utilities,expense,11500.0,Online Payment,Completed,18,1,2024-01-18,debit
+19 Jan,Product Sales - Wholesale,Sales,income,12000.0,Cash,Completed,19,1,2024-01-19,credit
+21 Jan,Equipment Loan EMI,Loan Repayment,expense,39000.0,Bank Transfer,Completed,21,1,2024-01-21,debit
+21 Jan,Vehicle Insurance,Insurance,expense,21000.0,Bank Transfer,Completed,21,1,2024-01-21,debit
+21 Jan,Gas Bill,Utilities,expense,3500.0,UPI,Completed,21,1,2024-01-21,debit
+21 Jan,Material Purchase - Supplier B,Raw Materials,expense,12500.0,Bank Transfer,Completed,21,1,2024-01-21,debit
+21 Jan,Service Payment - Client A,Sales,income,49000.0,Cheque,Completed,21,1,2024-01-21,credit
+21 Jan,Order Payment - INV3790,Sales,income,53000.0,Bank Transfer,Completed,21,1,2024-01-21,credit
+22 Jan,Accountant Fees,Professional Fees,expense,45500.0,Bank Transfer,Completed,22,1,2024-01-22,debit
+23 Jan,TDS Payment,Taxes,expense,16500.0,Bank Transfer,Completed,23,1,2024-01-23,debit
+23 Jan,Bank Interest Received,Interest,income,4000.0,Bank Transfer,Completed,23,1,2024-01-23,credit
+24 Jan,Subscription Payment,Other,expense,2000.0,Bank Transfer,Completed,24,1,2024-01-24,debit
+24 Jan,Property Tax,Taxes,expense,43000.0,Bank Transfer,Completed,24,1,2024-01-24,debit
+24 Jan,Printing & Photocopying,Office Expenses,expense,11000.0,Card,Completed,24,1,2024-01-24,debit
+24 Jan,Refund Received,Other Income,income,17000.0,Cash,Completed,24,1,2024-01-24,credit
+25 Jan,Order Payment - INV5144,Sales,income,81500.0,Bank Transfer,Completed,25,1,2024-01-25,credit
+26 Jan,Premises Rent,Rent,expense,37000.0,Bank Transfer,Completed,26,1,2024-01-26,debit
+26 Jan,Inventory Purchase,Raw Materials,expense,66000.0,Cheque,Completed,26,1,2024-01-26,debit
+26 Jan,Sales Revenue - Store,Sales,income,85500.0,Cash,Completed,26,1,2024-01-26,credit
+26 Jan,Sales Revenue - Store,Sales,income,8000.0,NEFT/RTGS,Completed,26,1,2024-01-26,credit
+27 Jan,Transport & Logistics,Transportation,expense,14000.0,UPI,Pending,27,1,2024-01-27,debit
+27 Jan,Fuel Expenses,Transportation,expense,15000.0,UPI,Completed,27,1,2024-01-27,debit
+28 Jan,Delivery Charges,Transportation,expense,16500.0,UPI,Completed,28,1,2024-01-28,debit
+29 Jan,Promotional Material,Marketing,expense,26500.0,Card,Completed,29,1,2024-01-29,debit
+29 Jan,Customer Payment - ABC Corp,Sales,income,110500.0,Cash,Completed,29,1,2024-01-29,credit
+29 Jan,Income Tax Payment,Taxes,expense,40000.0,Bank Transfer,Pending,29,1,2024-01-29,debit
+29 Jan,Inventory Purchase,Raw Materials,expense,42000.0,Cash,Completed,29,1,2024-01-29,debit
+30 Jan,Stationery Purchase,Office Expenses,expense,5500.0,UPI,Completed,30,1,2024-01-30,debit
+30 Jan,Vehicle Maintenance,Transportation,expense,19000.0,Cash,Completed,30,1,2024-01-30,debit
+30 Jan,Order Payment - INV8671,Sales,income,44000.0,NEFT/RTGS,Completed,30,1,2024-01-30,credit
+30 Jan,Service Payment - Client A,Sales,income,132000.0,Cheque,Completed,30,1,2024-01-30,credit
+31 Jan,Delivery Charges,Transportation,expense,19500.0,Card,Completed,31,1,2024-01-31,debit
+31 Jan,Material Purchase - Supplier B,Raw Materials,expense,72000.0,Cheque,Completed,31,1,2024-01-31,debit
+01 Feb,Inventory Purchase,Raw Materials,expense,55000.0,Cheque,Completed,1,2,2024-02-01,debit
+01 Feb,Internet & Phone Bill,Utilities,expense,7500.0,Online Payment,Completed,1,2,2024-02-01,debit
+02 Feb,Promotional Material,Marketing,expense,18500.0,UPI,Completed,2,2,2024-02-02,debit
+02 Feb,Service Payment - Client B,Sales,income,35500.0,Bank Transfer,Completed,2,2,2024-02-02,credit
+03 Feb,Service Payment - Client A,Sales,income,67000.0,Cash,Completed,3,2,2024-02-03,credit
+04 Feb,Penalty Payment,Other,expense,1500.0,Card,Completed,4,2,2024-02-04,debit
+04 Feb,Refund Received,Other Income,income,6500.0,Cash,Completed,4,2,2024-02-04,credit
+05 Feb,Customer Payment - XYZ Ltd,Sales,income,22000.0,NEFT/RTGS,Completed,5,2,2024-02-05,credit
+05 Feb,Material Purchase - Supplier A,Raw Materials,expense,49500.0,Cash,Completed,5,2,2024-02-05,debit
+06 Feb,Customer Payment - ABC Corp,Sales,income,129500.0,UPI,Completed,6,2,2024-02-06,credit
+06 Feb,License Renewal,Other,expense,7000.0,Bank Transfer,Completed,6,2,2024-02-06,debit
+06 Feb,Advance Payment Received,Sales,income,48500.0,Bank Transfer,Completed,6,2,2024-02-06,credit
+07 Feb,Social Media Marketing,Marketing,expense,13500.0,Card,Completed,7,2,2024-02-07,debit
+07 Feb,Delivery Charges,Transportation,expense,21500.0,Card,Completed,7,2,2024-02-07,debit
+07 Feb,Courier Charges,Transportation,expense,4000.0,UPI,Completed,7,2,2024-02-07,debit
+07 Feb,Raw Material Payment,Raw Materials,expense,47500.0,Bank Transfer,Completed,7,2,2024-02-07,debit
+07 Feb,Service Payment - Client A,Sales,income,83500.0,NEFT/RTGS,Completed,7,2,2024-02-07,credit
+08 Feb,Delivery Charges,Transportation,expense,24000.0,Cash,Completed,8,2,2024-02-08,debit
+08 Feb,Electricity Bill Payment,Utilities,expense,11000.0,Online Payment,Completed,8,2,2024-02-08,debit
+09 Feb,Courier Charges,Transportation,expense,14000.0,Card,Completed,9,2,2024-02-09,debit
+10 Feb,Raw Material Payment,Raw Materials,expense,67000.0,Cheque,Completed,10,2,2024-02-10,debit
+10 Feb,Bank Charges,Other,expense,10000.0,Card,Completed,10,2,2024-02-10,debit
+10 Feb,Furniture Purchase,Office Expenses,expense,7500.0,Cash,Completed,10,2,2024-02-10,debit
+11 Feb,Equipment Loan EMI,Loan Repayment,expense,45000.0,Auto Debit,Completed,11,2,2024-02-11,debit
+11 Feb,Courier Charges,Transportation,expense,25000.0,Card,Completed,11,2,2024-02-11,debit
+12 Feb,Subscription Payment,Other,expense,4500.0,Cash,Completed,12,2,2024-02-12,debit
+12 Feb,Transport & Logistics,Transportation,expense,14500.0,UPI,Completed,12,2,2024-02-12,debit
+12 Feb,Salary Disbursement,Salaries,expense,93000.0,Bank Transfer,Completed,12,2,2024-02-12,debit
+13 Feb,Courier Charges,Transportation,expense,21500.0,Cash,Completed,13,2,2024-02-13,debit
+13 Feb,Customer Payment - XYZ Ltd,Sales,income,63000.0,UPI,Completed,13,2,2024-02-13,credit
+13 Feb,Advance Payment Received,Sales,income,137000.0,Cheque,Completed,13,2,2024-02-13,credit
+14 Feb,Service Payment - Client B,Sales,income,26500.0,Bank Transfer,Completed,14,2,2024-02-14,credit
+14 Feb,Rental Income,Other Income,income,12500.0,Cash,Completed,14,2,2024-02-14,credit
+14 Feb,Inventory Purchase,Raw Materials,expense,51000.0,Bank Transfer,Completed,14,2,2024-02-14,debit
+14 Feb,Equipment Purchase,Office Expenses,expense,2500.0,UPI,Completed,14,2,2024-02-14,debit
+14 Feb,Material Purchase - Supplier B,Raw Materials,expense,13500.0,Bank Transfer,Completed,14,2,2024-02-14,debit
+14 Feb,Office Supplies,Office Expenses,expense,16500.0,Card,Completed,14,2,2024-02-14,debit
+16 Feb,Warehouse Rent,Rent,expense,49000.0,Cheque,Completed,16,2,2024-02-16,debit
+16 Feb,License Renewal,Other,expense,9000.0,Cash,Completed,16,2,2024-02-16,debit
+16 Feb,TDS Payment,Taxes,expense,59500.0,Bank Transfer,Completed,16,2,2024-02-16,debit
+16 Feb,Income Tax Payment,Taxes,expense,54500.0,Bank Transfer,Completed,16,2,2024-02-16,debit
+17 Feb,Internet & Phone Bill,Utilities,expense,5500.0,Bank Transfer,Completed,17,2,2024-02-17,debit
+17 Feb,Gas Bill,Utilities,expense,13000.0,Bank Transfer,Completed,17,2,2024-02-17,debit
+18 Feb,Advance Payment Received,Sales,income,118500.0,Bank Transfer,Completed,18,2,2024-02-18,credit
+20 Feb,Legal Consultation,Professional Fees,expense,23500.0,Bank Transfer,Pending,20,2,2024-02-20,debit
+20 Feb,Social Media Marketing,Marketing,expense,15000.0,Bank Transfer,Completed,20,2,2024-02-20,debit
+20 Feb,Stock Purchase - Wholesale,Raw Materials,expense,79500.0,Bank Transfer,Completed,20,2,2024-02-20,debit
+21 Feb,Audit Fees,Professional Fees,expense,35500.0,Bank Transfer,Completed,21,2,2024-02-21,debit
+22 Feb,Service Payment - Client A,Sales,income,10500.0,UPI,Completed,22,2,2024-02-22,credit
+22 Feb,Courier Charges,Transportation,expense,20000.0,Card,Completed,22,2,2024-02-22,debit
+22 Feb,Material Purchase - Supplier A,Raw Materials,expense,33500.0,Cash,Completed,22,2,2024-02-22,debit
+23 Feb,Equipment Purchase,Office Expenses,expense,5000.0,Card,Completed,23,2,2024-02-23,debit
+25 Feb,Material Purchase - Supplier A,Raw Materials,expense,22000.0,Cheque,Completed,25,2,2024-02-25,debit
+26 Feb,GST Payment,Taxes,expense,71000.0,Online Payment,Completed,26,2,2024-02-26,debit
+26 Feb,Commission Received,Other Income,income,9500.0,Cash,Completed,26,2,2024-02-26,credit
+26 Feb,Service Payment - Client B,Sales,income,22000.0,UPI,Pending,26,2,2024-02-26,credit
+26 Feb,Service Payment - Client A,Sales,income,7500.0,NEFT/RTGS,Completed,26,2,2024-02-26,credit
+26 Feb,Customer Payment - XYZ Ltd,Sales,income,22000.0,UPI,Completed,26,2,2024-02-26,credit
+27 Feb,Online Sales Payment,Sales,income,38000.0,Bank Transfer,Completed,27,2,2024-02-27,credit
+27 Feb,Inventory Purchase,Raw Materials,expense,80000.0,Bank Transfer,Completed,27,2,2024-02-27,debit
+27 Feb,Vehicle Insurance,Insurance,expense,11000.0,Bank Transfer,Completed,27,2,2024-02-27,debit
+27 Feb,Furniture Purchase,Office Expenses,expense,9000.0,UPI,Completed,27,2,2024-02-27,debit
+28 Feb,Social Media Marketing,Marketing,expense,25000.0,Bank Transfer,Completed,28,2,2024-02-28,debit
+29 Feb,Bank Interest Received,Interest,income,3500.0,Bank Transfer,Completed,29,2,2024-02-29,credit
+01 Mar,Health Insurance Premium,Insurance,expense,19500.0,Bank Transfer,Completed,1,3,2024-03-01,debit
+01 Mar,Courier Charges,Transportation,expense,14000.0,UPI,Pending,1,3,2024-03-01,debit
+01 Mar,Delivery Charges,Transportation,expense,10500.0,Card,Completed,1,3,2024-03-01,debit
+02 Mar,Delivery Charges,Transportation,expense,22000.0,Card,Pending,2,3,2024-03-02,debit
+02 Mar,Inventory Purchase,Raw Materials,expense,49500.0,Bank Transfer,Completed,2,3,2024-03-02,debit
+03 Mar,Fixed Deposit Interest,Interest,income,3000.0,Bank Transfer,Completed,3,3,2024-03-03,credit
+03 Mar,Online Sales Payment,Sales,income,45000.0,Cheque,Completed,3,3,2024-03-03,credit
+04 Mar,Order Payment - INV7031,Sales,income,91000.0,Cash,Completed,4,3,2024-03-04,credit
+04 Mar,Courier Charges,Transportation,expense,17000.0,Cash,Completed,4,3,2024-03-04,debit
+04 Mar,TDS Payment,Taxes,expense,30000.0,Online Payment,Completed,4,3,2024-03-04,debit
+04 Mar,Equipment Purchase,Office Expenses,expense,18500.0,Cash,Completed,4,3,2024-03-04,debit
+04 Mar,Working Capital Loan,Loan Repayment,expense,26500.0,Bank Transfer,Completed,4,3,2024-03-04,debit
+05 Mar,Vehicle Maintenance,Transportation,expense,4000.0,Card,Completed,5,3,2024-03-05,debit
+05 Mar,Material Purchase - Supplier B,Raw Materials,expense,62500.0,Bank Transfer,Completed,5,3,2024-03-05,debit
+05 Mar,Customer Payment - XYZ Ltd,Sales,income,145000.0,NEFT/RTGS,Completed,5,3,2024-03-05,credit
+07 Mar,Inventory Purchase,Raw Materials,expense,46500.0,Cheque,Completed,7,3,2024-03-07,debit
+08 Mar,Product Sales - Retail,Sales,income,96500.0,Bank Transfer,Completed,8,3,2024-03-08,credit
+08 Mar,Shop Rent,Rent,expense,33000.0,Cheque,Completed,8,3,2024-03-08,debit
+08 Mar,Professional Services,Professional Fees,expense,27500.0,Cheque,Completed,8,3,2024-03-08,debit
+08 Mar,Stationery Purchase,Office Expenses,expense,3500.0,Card,Completed,8,3,2024-03-08,debit
+09 Mar,Stock Purchase - Wholesale,Raw Materials,expense,27500.0,Cheque,Completed,9,3,2024-03-09,debit
+09 Mar,Salary Disbursement,Salaries,expense,97500.0,Bank Transfer,Completed,9,3,2024-03-09,debit
+10 Mar,Inventory Purchase,Raw Materials,expense,61000.0,Cash,Pending,10,3,2024-03-10,debit
+10 Mar,Property Tax,Taxes,expense,62000.0,Online Payment,Completed,10,3,2024-03-10,debit
+11 Mar,Courier Charges,Transportation,expense,1500.0,UPI,Completed,11,3,2024-03-11,debit
+11 Mar,Material Purchase - Supplier B,Raw Materials,expense,36500.0,Cheque,Completed,11,3,2024-03-11,debit
+12 Mar,Material Purchase - Supplier A,Raw Materials,expense,19000.0,Bank Transfer,Completed,12,3,2024-03-12,debit
+12 Mar,Product Sales - Retail,Sales,income,14500.0,Bank Transfer,Completed,12,3,2024-03-12,credit
+13 Mar,Social Media Marketing,Marketing,expense,31000.0,Card,Completed,13,3,2024-03-13,debit
+13 Mar,Customer Payment - XYZ Ltd,Sales,income,54000.0,Cash,Completed,13,3,2024-03-13,credit
+14 Mar,Commission Received,Other Income,income,23500.0,Cash,Completed,14,3,2024-03-14,credit
+14 Mar,Vehicle Maintenance,Transportation,expense,5500.0,Cash,Completed,14,3,2024-03-14,debit
+15 Mar,Water Bill,Utilities,expense,5500.0,Bank Transfer,Completed,15,3,2024-03-15,debit
+16 Mar,Furniture Purchase,Office Expenses,expense,14000.0,Card,Completed,16,3,2024-03-16,debit
+16 Mar,Vehicle Maintenance,Transportation,expense,16000.0,Cash,Completed,16,3,2024-03-16,debit
+16 Mar,Product Sales - Wholesale,Sales,income,10500.0,UPI,Completed,16,3,2024-03-16,credit
+17 Mar,Subscription Payment,Other,expense,9500.0,Card,Completed,17,3,2024-03-17,debit
+17 Mar,Accountant Fees,Professional Fees,expense,25000.0,Cheque,Completed,17,3,2024-03-17,debit
+17 Mar,Product Sales - Retail,Sales,income,26000.0,UPI,Completed,17,3,2024-03-17,credit
+18 Mar,Service Payment - Client B,Sales,income,29000.0,Cash,Completed,18,3,2024-03-18,credit
+18 Mar,Advertisement Expenses,Marketing,expense,23000.0,UPI,Completed,18,3,2024-03-18,debit
+18 Mar,Material Purchase - Supplier A,Raw Materials,expense,50500.0,Cash,Completed,18,3,2024-03-18,debit
+20 Mar,GST Payment,Taxes,expense,37000.0,Online Payment,Completed,20,3,2024-03-20,debit
+20 Mar,Promotional Material,Marketing,expense,6500.0,Bank Transfer,Completed,20,3,2024-03-20,debit
+20 Mar,Customer Payment - XYZ Ltd,Sales,income,43500.0,UPI,Completed,20,3,2024-03-20,credit
+21 Mar,Order Payment - INV5247,Sales,income,132000.0,Cheque,Completed,21,3,2024-03-21,credit
+22 Mar,Electricity Bill Payment,Utilities,expense,9000.0,Bank Transfer,Completed,22,3,2024-03-22,debit
+22 Mar,Customer Payment - ABC Corp,Sales,income,144500.0,Cash,Pending,22,3,2024-03-22,credit
+22 Mar,Advance Payment Received,Sales,income,21500.0,Cash,Completed,22,3,2024-03-22,credit
+23 Mar,Commission Received,Other Income,income,4500.0,UPI,Pending,23,3,2024-03-23,credit
+24 Mar,Service Payment - Client B,Sales,income,78000.0,UPI,Completed,24,3,2024-03-24,credit
+28 Mar,Commission Received,Other Income,income,13500.0,Cash,Completed,28,3,2024-03-28,credit
+28 Mar,Raw Material Payment,Raw Materials,expense,71500.0,Bank Transfer,Completed,28,3,2024-03-28,debit
+28 Mar,Gas Bill,Utilities,expense,3000.0,Bank Transfer,Completed,28,3,2024-03-28,debit
+28 Mar,Subscription Payment,Other,expense,1000.0,Cash,Completed,28,3,2024-03-28,debit
+28 Mar,Raw Material Payment,Raw Materials,expense,73500.0,Bank Transfer,Completed,28,3,2024-03-28,debit
+29 Mar,Printing & Photocopying,Office Expenses,expense,8000.0,UPI,Completed,29,3,2024-03-29,debit
+30 Mar,Miscellaneous Expense,Other,expense,2500.0,Card,Completed,30,3,2024-03-30,debit
+30 Mar,Bank Charges,Other,expense,3500.0,Bank Transfer,Completed,30,3,2024-03-30,debit
+30 Mar,Promotional Material,Marketing,expense,20000.0,UPI,Completed,30,3,2024-03-30,debit
+31 Mar,Miscellaneous Expense,Other,expense,1000.0,Card,Completed,31,3,2024-03-31,debit
+31 Mar,Furniture Purchase,Office Expenses,expense,4000.0,UPI,Completed,31,3,2024-03-31,debit
+31 Mar,Water Bill,Utilities,expense,12500.0,Online Payment,Completed,31,3,2024-03-31,debit
+31 Mar,Customer Payment - XYZ Ltd,Sales,income,88000.0,NEFT/RTGS,Completed,31,3,2024-03-31,credit
+01 Apr,Online Sales Payment,Sales,income,137500.0,Cheque,Completed,1,4,2024-04-01,credit
+01 Apr,Delivery Charges,Transportation,expense,24500.0,Cash,Completed,1,4,2024-04-01,debit
+02 Apr,Income Tax Payment,Taxes,expense,26500.0,Bank Transfer,Completed,2,4,2024-04-02,debit
+02 Apr,Delivery Charges,Transportation,expense,18000.0,UPI,Completed,2,4,2024-04-02,debit
+03 Apr,Property Tax,Taxes,expense,36500.0,Online Payment,Completed,3,4,2024-04-03,debit
+03 Apr,Delivery Charges,Transportation,expense,4500.0,Cash,Completed,3,4,2024-04-03,debit
+04 Apr,Vehicle Loan Payment,Loan Repayment,expense,24000.0,Bank Transfer,Completed,4,4,2024-04-04,debit
+04 Apr,Sales Revenue - Store,Sales,income,71000.0,NEFT/RTGS,Completed,4,4,2024-04-04,credit
+05 Apr,Customer Payment - XYZ Ltd,Sales,income,82500.0,NEFT/RTGS,Completed,5,4,2024-04-05,credit
+05 Apr,Audit Fees,Professional Fees,expense,11500.0,Bank Transfer,Completed,5,4,2024-04-05,debit
+05 Apr,Office Supplies,Office Expenses,expense,3500.0,UPI,Completed,5,4,2024-04-05,debit
+06 Apr,Bank Charges,Other,expense,5000.0,Bank Transfer,Completed,6,4,2024-04-06,debit
+06 Apr,Marketing Campaign,Marketing,expense,29000.0,Card,Completed,6,4,2024-04-06,debit
+06 Apr,Office Supplies,Office Expenses,expense,13500.0,Card,Completed,6,4,2024-04-06,debit
+06 Apr,Office Rent Payment,Rent,expense,47500.0,Bank Transfer,Pending,6,4,2024-04-06,debit
+06 Apr,Stock Purchase - Wholesale,Raw Materials,expense,34000.0,Cheque,Pending,6,4,2024-04-06,debit
+06 Apr,Customer Payment - ABC Corp,Sales,income,62000.0,Bank Transfer,Completed,6,4,2024-04-06,credit
+07 Apr,Inventory Purchase,Raw Materials,expense,18500.0,Cash,Completed,7,4,2024-04-07,debit
+07 Apr,Internet & Phone Bill,Utilities,expense,9000.0,Bank Transfer,Completed,7,4,2024-04-07,debit
+07 Apr,Advertisement Expenses,Marketing,expense,28000.0,UPI,Completed,7,4,2024-04-07,debit
+08 Apr,Delivery Charges,Transportation,expense,23500.0,Card,Completed,8,4,2024-04-08,debit
+08 Apr,Delivery Charges,Transportation,expense,13500.0,UPI,Completed,8,4,2024-04-08,debit
+08 Apr,License Renewal,Other,expense,1500.0,Bank Transfer,Completed,8,4,2024-04-08,debit
+09 Apr,Delivery Charges,Transportation,expense,20500.0,Card,Completed,9,4,2024-04-09,debit
+10 Apr,Internet & Phone Bill,Utilities,expense,7000.0,Bank Transfer,Processing,10,4,2024-04-10,debit
+11 Apr,Delivery Charges,Transportation,expense,12500.0,Card,Completed,11,4,2024-04-11,debit
+11 Apr,Internet & Phone Bill,Utilities,expense,14500.0,Online Payment,Completed,11,4,2024-04-11,debit
+12 Apr,TDS Payment,Taxes,expense,55000.0,Online Payment,Completed,12,4,2024-04-12,debit
+15 Apr,Service Payment - Client A,Sales,income,12500.0,Cheque,Completed,15,4,2024-04-15,credit
+15 Apr,Material Purchase - Supplier A,Raw Materials,expense,79000.0,Cheque,Pending,15,4,2024-04-15,debit
+15 Apr,Bank Charges,Other,expense,8500.0,Card,Completed,15,4,2024-04-15,debit
+16 Apr,Property Insurance,Insurance,expense,20500.0,Online Payment,Completed,16,4,2024-04-16,debit
+17 Apr,Transport & Logistics,Transportation,expense,10000.0,Cash,Completed,17,4,2024-04-17,debit
+17 Apr,Employee Salary - Apr 2024,Salaries,expense,133000.0,Bank Transfer,Completed,17,4,2024-04-17,debit
+17 Apr,Product Sales - Wholesale,Sales,income,77500.0,Bank Transfer,Completed,17,4,2024-04-17,credit
+17 Apr,License Renewal,Other,expense,8000.0,Bank Transfer,Completed,17,4,2024-04-17,debit
+18 Apr,Office Supplies,Office Expenses,expense,2000.0,Cash,Completed,18,4,2024-04-18,debit
+18 Apr,Inventory Purchase,Raw Materials,expense,36500.0,Bank Transfer,Completed,18,4,2024-04-18,debit
+18 Apr,Material Purchase - Supplier B,Raw Materials,expense,24500.0,Cheque,Completed,18,4,2024-04-18,debit
+18 Apr,Product Sales - Retail,Sales,income,123500.0,NEFT/RTGS,Completed,18,4,2024-04-18,credit
+19 Apr,Service Payment - Client A,Sales,income,135500.0,Bank Transfer,Pending,19,4,2024-04-19,credit
+19 Apr,Stock Purchase - Wholesale,Raw Materials,expense,73500.0,Bank Transfer,Completed,19,4,2024-04-19,debit
+20 Apr,Marketing Campaign,Marketing,expense,10500.0,Bank Transfer,Completed,20,4,2024-04-20,debit
+20 Apr,Furniture Purchase,Office Expenses,expense,18500.0,UPI,Processing,20,4,2024-04-20,debit
+20 Apr,Stock Purchase - Wholesale,Raw Materials,expense,43000.0,Cash,Completed,20,4,2024-04-20,debit
+21 Apr,Customer Payment - XYZ Ltd,Sales,income,69000.0,Cash,Completed,21,4,2024-04-21,credit
+22 Apr,Bank Interest Received,Interest,income,3500.0,Bank Transfer,Processing,22,4,2024-04-22,credit
+22 Apr,Service Payment - Client B,Sales,income,31000.0,Bank Transfer,Completed,22,4,2024-04-22,credit
+23 Apr,Penalty Payment,Other,expense,4500.0,Bank Transfer,Completed,23,4,2024-04-23,debit
+23 Apr,Material Purchase - Supplier B,Raw Materials,expense,24500.0,Cheque,Completed,23,4,2024-04-23,debit
+24 Apr,Miscellaneous Income,Other Income,income,5500.0,Bank Transfer,Completed,24,4,2024-04-24,credit
+24 Apr,Material Purchase - Supplier B,Raw Materials,expense,17000.0,Bank Transfer,Completed,24,4,2024-04-24,debit
+25 Apr,Furniture Purchase,Office Expenses,expense,2500.0,Cash,Completed,25,4,2024-04-25,debit
+26 Apr,Internet & Phone Bill,Utilities,expense,12000.0,UPI,Completed,26,4,2024-04-26,debit
+26 Apr,Marketing Campaign,Marketing,expense,29000.0,Card,Completed,26,4,2024-04-26,debit
+27 Apr,Material Purchase - Supplier A,Raw Materials,expense,18000.0,Cheque,Completed,27,4,2024-04-27,debit
+27 Apr,Consultant Payment,Professional Fees,expense,16000.0,Bank Transfer,Completed,27,4,2024-04-27,debit
+28 Apr,Product Sales - Retail,Sales,income,73500.0,Cheque,Completed,28,4,2024-04-28,credit
+28 Apr,Product Sales - Wholesale,Sales,income,71500.0,UPI,Completed,28,4,2024-04-28,credit
+28 Apr,Service Payment - Client A,Sales,income,25000.0,NEFT/RTGS,Completed,28,4,2024-04-28,credit
+29 Apr,Sales Revenue - Store,Sales,income,89000.0,NEFT/RTGS,Completed,29,4,2024-04-29,credit
+30 Apr,Commission Received,Other Income,income,21500.0,UPI,Completed,30,4,2024-04-30,credit
+30 Apr,Refund Received,Other Income,income,2000.0,Bank Transfer,Completed,30,4,2024-04-30,credit
+30 Apr,Product Sales - Wholesale,Sales,income,84500.0,Cheque,Completed,30,4,2024-04-30,credit
+01 May,Product Sales - Retail,Sales,income,42500.0,Cheque,Completed,1,5,2024-05-01,credit
+01 May,Delivery Charges,Transportation,expense,22500.0,Card,Completed,1,5,2024-05-01,debit
+03 May,Raw Material Payment,Raw Materials,expense,20500.0,Cheque,Completed,3,5,2024-05-03,debit
+04 May,Social Media Marketing,Marketing,expense,24500.0,Bank Transfer,Completed,4,5,2024-05-04,debit
+04 May,Material Purchase - Supplier A,Raw Materials,expense,28500.0,Cheque,Completed,4,5,2024-05-04,debit
+05 May,Advertisement Expenses,Marketing,expense,17000.0,Bank Transfer,Completed,5,5,2024-05-05,debit
+05 May,Customer Payment - XYZ Ltd,Sales,income,90000.0,Cash,Completed,5,5,2024-05-05,credit
+06 May,Consultant Payment,Professional Fees,expense,15500.0,Cheque,Completed,6,5,2024-05-06,debit
+06 May,Warehouse Rent,Rent,expense,49500.0,Cheque,Completed,6,5,2024-05-06,debit
+06 May,Customer Payment - ABC Corp,Sales,income,16500.0,Bank Transfer,Completed,6,5,2024-05-06,credit
+07 May,Online Sales Payment,Sales,income,85500.0,NEFT/RTGS,Completed,7,5,2024-05-07,credit
+09 May,Customer Payment - XYZ Ltd,Sales,income,10000.0,UPI,Completed,9,5,2024-05-09,credit
+09 May,Miscellaneous Expense,Other,expense,3500.0,Card,Pending,9,5,2024-05-09,debit
+10 May,Equipment Purchase,Office Expenses,expense,10500.0,Cash,Completed,10,5,2024-05-10,debit
+10 May,Material Purchase - Supplier A,Raw Materials,expense,40000.0,Cash,Completed,10,5,2024-05-10,debit
+10 May,Professional Tax,Taxes,expense,26500.0,Bank Transfer,Completed,10,5,2024-05-10,debit
+11 May,Miscellaneous Expense,Other,expense,4500.0,Cash,Completed,11,5,2024-05-11,debit
+11 May,Penalty Payment,Other,expense,5500.0,Card,Completed,11,5,2024-05-11,debit
+11 May,Vehicle Maintenance,Transportation,expense,16000.0,Cash,Completed,11,5,2024-05-11,debit
+11 May,Maintenance Charges,Utilities,expense,13000.0,Bank Transfer,Completed,11,5,2024-05-11,debit
+11 May,Raw Material Payment,Raw Materials,expense,35500.0,Cheque,Completed,11,5,2024-05-11,debit
+12 May,Order Payment - INV9334,Sales,income,144000.0,Cheque,Completed,12,5,2024-05-12,credit
+12 May,Customer Payment - XYZ Ltd,Sales,income,6500.0,UPI,Completed,12,5,2024-05-12,credit
+12 May,Fuel Expenses,Transportation,expense,9500.0,UPI,Completed,12,5,2024-05-12,debit
+12 May,Water Bill,Utilities,expense,4500.0,Bank Transfer,Completed,12,5,2024-05-12,debit
+13 May,Refund Received,Other Income,income,18500.0,Bank Transfer,Completed,13,5,2024-05-13,credit
+15 May,Material Purchase - Supplier B,Raw Materials,expense,64000.0,Cash,Completed,15,5,2024-05-15,debit
+16 May,Refund Received,Other Income,income,25000.0,Bank Transfer,Completed,16,5,2024-05-16,credit
+16 May,Service Payment - Client B,Sales,income,67000.0,Cash,Completed,16,5,2024-05-16,credit
+17 May,TDS Payment,Taxes,expense,53500.0,Online Payment,Completed,17,5,2024-05-17,debit
+17 May,Material Purchase - Supplier A,Raw Materials,expense,72000.0,Bank Transfer,Completed,17,5,2024-05-17,debit
+17 May,Online Sales Payment,Sales,income,16000.0,UPI,Completed,17,5,2024-05-17,credit
+18 May,Printing & Photocopying,Office Expenses,expense,4000.0,Cash,Completed,18,5,2024-05-18,debit
+18 May,Advertisement Expenses,Marketing,expense,23500.0,UPI,Completed,18,5,2024-05-18,debit
+19 May,Bank Interest Received,Interest,income,3500.0,Bank Transfer,Completed,19,5,2024-05-19,credit
+19 May,Inventory Purchase,Raw Materials,expense,70000.0,Cheque,Completed,19,5,2024-05-19,debit
+19 May,Equipment Purchase,Office Expenses,expense,16000.0,Cash,Completed,19,5,2024-05-19,debit
+19 May,Vehicle Maintenance,Transportation,expense,1500.0,Cash,Completed,19,5,2024-05-19,debit
+19 May,Employee Salary - May 2024,Salaries,expense,125500.0,Cash,Completed,19,5,2024-05-19,debit
+20 May,Professional Tax,Taxes,expense,29500.0,Online Payment,Completed,20,5,2024-05-20,debit
+21 May,Vehicle Loan Payment,Loan Repayment,expense,26500.0,Auto Debit,Completed,21,5,2024-05-21,debit
+22 May,Product Sales - Retail,Sales,income,127500.0,Cheque,Completed,22,5,2024-05-22,credit
+22 May,Rental Income,Other Income,income,19000.0,Bank Transfer,Completed,22,5,2024-05-22,credit
+24 May,Maintenance Charges,Utilities,expense,3500.0,Bank Transfer,Completed,24,5,2024-05-24,debit
+25 May,Miscellaneous Expense,Other,expense,6000.0,Cash,Completed,25,5,2024-05-25,debit
+25 May,Legal Consultation,Professional Fees,expense,38000.0,Cheque,Completed,25,5,2024-05-25,debit
+25 May,Advertisement Expenses,Marketing,expense,9000.0,Bank Transfer,Completed,25,5,2024-05-25,debit
+25 May,Transport & Logistics,Transportation,expense,16500.0,Cash,Completed,25,5,2024-05-25,debit
+25 May,Raw Material Payment,Raw Materials,expense,56500.0,Cash,Completed,25,5,2024-05-25,debit
+26 May,Order Payment - INV1134,Sales,income,20500.0,UPI,Processing,26,5,2024-05-26,credit
+26 May,Delivery Charges,Transportation,expense,7000.0,Cash,Completed,26,5,2024-05-26,debit
+26 May,Equipment Purchase,Office Expenses,expense,17500.0,Cash,Completed,26,5,2024-05-26,debit
+26 May,Fuel Expenses,Transportation,expense,17500.0,UPI,Completed,26,5,2024-05-26,debit
+28 May,Equipment Purchase,Office Expenses,expense,4000.0,UPI,Completed,28,5,2024-05-28,debit
+28 May,Raw Material Payment,Raw Materials,expense,34000.0,Bank Transfer,Completed,28,5,2024-05-28,debit
+29 May,Stock Purchase - Wholesale,Raw Materials,expense,76500.0,Cheque,Completed,29,5,2024-05-29,debit
+30 May,Vehicle Insurance,Insurance,expense,20000.0,Bank Transfer,Completed,30,5,2024-05-30,debit
+30 May,Water Bill,Utilities,expense,12000.0,Online Payment,Completed,30,5,2024-05-30,debit
+30 May,Customer Payment - XYZ Ltd,Sales,income,38500.0,UPI,Completed,30,5,2024-05-30,credit
+30 May,Service Payment - Client B,Sales,income,53000.0,Cash,Completed,30,5,2024-05-30,credit
+31 May,Advance Payment Received,Sales,income,140500.0,UPI,Completed,31,5,2024-05-31,credit
+31 May,Fuel Expenses,Transportation,expense,13500.0,Cash,Pending,31,5,2024-05-31,debit
+31 May,Penalty Payment,Other,expense,3500.0,Card,Completed,31,5,2024-05-31,debit
+31 May,Order Payment - INV7695,Sales,income,130000.0,Cash,Completed,31,5,2024-05-31,credit
+01 Jun,Material Purchase - Supplier B,Raw Materials,expense,79000.0,Bank Transfer,Completed,1,6,2024-06-01,debit
+01 Jun,Order Payment - INV6994,Sales,income,149000.0,NEFT/RTGS,Completed,1,6,2024-06-01,credit
+02 Jun,Transport & Logistics,Transportation,expense,23500.0,Card,Completed,2,6,2024-06-02,debit
+04 Jun,Equipment Purchase,Office Expenses,expense,7500.0,Cash,Completed,4,6,2024-06-04,debit
+04 Jun,Courier Charges,Transportation,expense,8000.0,Card,Completed,4,6,2024-06-04,debit
+05 Jun,Consultant Payment,Professional Fees,expense,25500.0,Cheque,Completed,5,6,2024-06-05,debit
+05 Jun,Social Media Marketing,Marketing,expense,19000.0,Bank Transfer,Pending,5,6,2024-06-05,debit
+06 Jun,Courier Charges,Transportation,expense,15500.0,Card,Completed,6,6,2024-06-06,debit
+06 Jun,Fixed Deposit Interest,Interest,income,4500.0,Bank Transfer,Completed,6,6,2024-06-06,credit
+07 Jun,Service Payment - Client B,Sales,income,61500.0,Cheque,Pending,7,6,2024-06-07,credit
+08 Jun,Raw Material Payment,Raw Materials,expense,57500.0,Cheque,Completed,8,6,2024-06-08,debit
+08 Jun,Promotional Material,Marketing,expense,22500.0,UPI,Pending,8,6,2024-06-08,debit
+09 Jun,Printing & Photocopying,Office Expenses,expense,16500.0,Cash,Completed,9,6,2024-06-09,debit
+09 Jun,Maintenance Charges,Utilities,expense,7000.0,Online Payment,Completed,9,6,2024-06-09,debit
+09 Jun,Material Purchase - Supplier B,Raw Materials,expense,72000.0,Cash,Completed,9,6,2024-06-09,debit
+09 Jun,Miscellaneous Income,Other Income,income,5500.0,Cash,Completed,9,6,2024-06-09,credit
+10 Jun,Service Payment - Client A,Sales,income,137000.0,UPI,Completed,10,6,2024-06-10,credit
+11 Jun,Service Payment - Client A,Sales,income,58500.0,Cash,Completed,11,6,2024-06-11,credit
+11 Jun,Service Payment - Client A,Sales,income,84000.0,Bank Transfer,Completed,11,6,2024-06-11,credit
+11 Jun,Rental Income,Other Income,income,22500.0,Cash,Completed,11,6,2024-06-11,credit
+11 Jun,Furniture Purchase,Office Expenses,expense,15000.0,Card,Completed,11,6,2024-06-11,debit
+11 Jun,Fuel Expenses,Transportation,expense,18000.0,Card,Completed,11,6,2024-06-11,debit
+12 Jun,Bank Charges,Other,expense,500.0,Card,Completed,12,6,2024-06-12,debit
+12 Jun,Material Purchase - Supplier A,Raw Materials,expense,21000.0,Cheque,Completed,12,6,2024-06-12,debit
+13 Jun,Order Payment - INV2940,Sales,income,27500.0,Bank Transfer,Completed,13,6,2024-06-13,credit
+14 Jun,License Renewal,Other,expense,6500.0,Bank Transfer,Completed,14,6,2024-06-14,debit
+14 Jun,Material Purchase - Supplier A,Raw Materials,expense,57000.0,Bank Transfer,Completed,14,6,2024-06-14,debit
+16 Jun,Maintenance Charges,Utilities,expense,7000.0,UPI,Completed,16,6,2024-06-16,debit
+16 Jun,Online Sales Payment,Sales,income,93000.0,Cheque,Completed,16,6,2024-06-16,credit
+17 Jun,Service Payment - Client B,Sales,income,139500.0,Bank Transfer,Completed,17,6,2024-06-17,credit
+18 Jun,Material Purchase - Supplier A,Raw Materials,expense,65500.0,Cheque,Completed,18,6,2024-06-18,debit
+19 Jun,Sales Revenue - Store,Sales,income,34000.0,Bank Transfer,Completed,19,6,2024-06-19,credit
+19 Jun,Promotional Material,Marketing,expense,18500.0,Bank Transfer,Completed,19,6,2024-06-19,debit
+19 Jun,Equipment Loan EMI,Loan Repayment,expense,32500.0,Bank Transfer,Processing,19,6,2024-06-19,debit
+19 Jun,Office Supplies,Office Expenses,expense,20000.0,Cash,Completed,19,6,2024-06-19,debit
+20 Jun,Maintenance Charges,Utilities,expense,10000.0,UPI,Completed,20,6,2024-06-20,debit
+20 Jun,Staff Wages Payment,Salaries,expense,95500.0,Bank Transfer,Completed,20,6,2024-06-20,debit
+21 Jun,Stationery Purchase,Office Expenses,expense,8000.0,Cash,Completed,21,6,2024-06-21,debit
+21 Jun,Inventory Purchase,Raw Materials,expense,19000.0,Cheque,Completed,21,6,2024-06-21,debit
+21 Jun,Rental Income,Other Income,income,18000.0,Bank Transfer,Completed,21,6,2024-06-21,credit
+22 Jun,Material Purchase - Supplier A,Raw Materials,expense,72000.0,Bank Transfer,Completed,22,6,2024-06-22,debit
+22 Jun,Service Payment - Client B,Sales,income,38000.0,Cheque,Completed,22,6,2024-06-22,credit
+23 Jun,Sales Revenue - Store,Sales,income,18000.0,Cash,Pending,23,6,2024-06-23,credit
+23 Jun,Subscription Payment,Other,expense,4000.0,Bank Transfer,Completed,23,6,2024-06-23,debit
+23 Jun,Vehicle Maintenance,Transportation,expense,12500.0,UPI,Completed,23,6,2024-06-23,debit
+23 Jun,Premises Rent,Rent,expense,38000.0,Bank Transfer,Completed,23,6,2024-06-23,debit
+24 Jun,Subscription Payment,Other,expense,5500.0,Card,Completed,24,6,2024-06-24,debit
+25 Jun,Legal Consultation,Professional Fees,expense,37000.0,Bank Transfer,Completed,25,6,2024-06-25,debit
+25 Jun,Transport & Logistics,Transportation,expense,4500.0,Cash,Completed,25,6,2024-06-25,debit
+25 Jun,Customer Payment - XYZ Ltd,Sales,income,48500.0,Cheque,Completed,25,6,2024-06-25,credit
+25 Jun,Service Payment - Client A,Sales,income,148000.0,Cheque,Completed,25,6,2024-06-25,credit
+26 Jun,Material Purchase - Supplier A,Raw Materials,expense,40000.0,Cash,Completed,26,6,2024-06-26,debit
+26 Jun,Customer Payment - ABC Corp,Sales,income,115500.0,UPI,Completed,26,6,2024-06-26,credit
+26 Jun,Vehicle Insurance,Insurance,expense,16000.0,Online Payment,Completed,26,6,2024-06-26,debit
+26 Jun,Material Purchase - Supplier B,Raw Materials,expense,24000.0,Cheque,Completed,26,6,2024-06-26,debit
+27 Jun,Property Tax,Taxes,expense,41500.0,Online Payment,Completed,27,6,2024-06-27,debit
+27 Jun,Delivery Charges,Transportation,expense,10000.0,UPI,Completed,27,6,2024-06-27,debit
+28 Jun,GST Payment,Taxes,expense,36000.0,Bank Transfer,Completed,28,6,2024-06-28,debit
+28 Jun,Water Bill,Utilities,expense,14000.0,Bank Transfer,Completed,28,6,2024-06-28,debit
+29 Jun,License Renewal,Other,expense,6000.0,Card,Completed,29,6,2024-06-29,debit
+29 Jun,Promotional Material,Marketing,expense,34500.0,Bank Transfer,Pending,29,6,2024-06-29,debit
+30 Jun,TDS Payment,Taxes,expense,63500.0,Online Payment,Completed,30,6,2024-06-30,debit
+30 Jun,Courier Charges,Transportation,expense,18500.0,UPI,Completed,30,6,2024-06-30,debit
+30 Jun,Online Sales Payment,Sales,income,64000.0,Cheque,Completed,30,6,2024-06-30,credit
+01 Jul,Electricity Bill Payment,Utilities,expense,3000.0,Bank Transfer,Completed,1,7,2024-07-01,debit
+01 Jul,Order Payment - INV5249,Sales,income,16000.0,Cash,Completed,1,7,2024-07-01,credit
+03 Jul,Courier Charges,Transportation,expense,8000.0,UPI,Completed,3,7,2024-07-03,debit
+03 Jul,Miscellaneous Expense,Other,expense,3500.0,Cash,Completed,3,7,2024-07-03,debit
+03 Jul,Transport & Logistics,Transportation,expense,21500.0,UPI,Completed,3,7,2024-07-03,debit
+04 Jul,Accountant Fees,Professional Fees,expense,26000.0,Bank Transfer,Completed,4,7,2024-07-04,debit
+04 Jul,Courier Charges,Transportation,expense,17500.0,Cash,Pending,4,7,2024-07-04,debit
+04 Jul,Material Purchase - Supplier B,Raw Materials,expense,48500.0,Bank Transfer,Completed,4,7,2024-07-04,debit
+05 Jul,Subscription Payment,Other,expense,9500.0,Cash,Completed,5,7,2024-07-05,debit
+05 Jul,License Renewal,Other,expense,5000.0,Bank Transfer,Completed,5,7,2024-07-05,debit
+05 Jul,Equipment Purchase,Office Expenses,expense,5500.0,UPI,Completed,5,7,2024-07-05,debit
+07 Jul,Service Payment - Client B,Sales,income,104500.0,NEFT/RTGS,Completed,7,7,2024-07-07,credit
+08 Jul,Customer Payment - XYZ Ltd,Sales,income,30500.0,Cheque,Completed,8,7,2024-07-08,credit
+10 Jul,Equipment Loan EMI,Loan Repayment,expense,46500.0,Auto Debit,Pending,10,7,2024-07-10,debit
+10 Jul,Furniture Purchase,Office Expenses,expense,8000.0,Cash,Completed,10,7,2024-07-10,debit
+12 Jul,Property Tax,Taxes,expense,49500.0,Bank Transfer,Completed,12,7,2024-07-12,debit
+12 Jul,Discount Received,Other Income,income,20500.0,Cash,Completed,12,7,2024-07-12,credit
+13 Jul,Fuel Expenses,Transportation,expense,24500.0,Cash,Completed,13,7,2024-07-13,debit
+13 Jul,Maintenance Charges,Utilities,expense,2000.0,Online Payment,Completed,13,7,2024-07-13,debit
+13 Jul,Raw Material Payment,Raw Materials,expense,51500.0,Cash,Completed,13,7,2024-07-13,debit
+14 Jul,Property Tax,Taxes,expense,74500.0,Bank Transfer,Completed,14,7,2024-07-14,debit
+14 Jul,Advertisement Expenses,Marketing,expense,19000.0,UPI,Completed,14,7,2024-07-14,debit
+14 Jul,Product Sales - Wholesale,Sales,income,6500.0,Cheque,Completed,14,7,2024-07-14,credit
+14 Jul,Product Sales - Retail,Sales,income,100000.0,NEFT/RTGS,Completed,14,7,2024-07-14,credit
+15 Jul,Fuel Expenses,Transportation,expense,9000.0,Card,Completed,15,7,2024-07-15,debit
+16 Jul,Order Payment - INV2278,Sales,income,105500.0,Cheque,Completed,16,7,2024-07-16,credit
+16 Jul,Sales Revenue - Store,Sales,income,86000.0,Cash,Completed,16,7,2024-07-16,credit
+16 Jul,Stationery Purchase,Office Expenses,expense,17000.0,Card,Completed,16,7,2024-07-16,debit
+16 Jul,Commission Received,Other Income,income,5000.0,Bank Transfer,Completed,16,7,2024-07-16,credit
+17 Jul,Stock Purchase - Wholesale,Raw Materials,expense,26500.0,Cheque,Completed,17,7,2024-07-17,debit
+17 Jul,Material Purchase - Supplier B,Raw Materials,expense,42500.0,Cash,Processing,17,7,2024-07-17,debit
+18 Jul,Stationery Purchase,Office Expenses,expense,9000.0,Card,Completed,18,7,2024-07-18,debit
+18 Jul,Transport & Logistics,Transportation,expense,14000.0,Cash,Completed,18,7,2024-07-18,debit
+18 Jul,Premises Rent,Rent,expense,45000.0,Bank Transfer,Completed,18,7,2024-07-18,debit
+18 Jul,Staff Wages Payment,Salaries,expense,83000.0,Bank Transfer,Completed,18,7,2024-07-18,debit
+18 Jul,Rental Income,Other Income,income,19000.0,UPI,Completed,18,7,2024-07-18,credit
+19 Jul,Bank Charges,Other,expense,1500.0,Bank Transfer,Completed,19,7,2024-07-19,debit
+20 Jul,Social Media Marketing,Marketing,expense,5500.0,Card,Completed,20,7,2024-07-20,debit
+20 Jul,Material Purchase - Supplier B,Raw Materials,expense,63500.0,Cash,Completed,20,7,2024-07-20,debit
+21 Jul,Product Sales - Wholesale,Sales,income,116500.0,Cash,Completed,21,7,2024-07-21,credit
+21 Jul,Promotional Material,Marketing,expense,35000.0,Card,Completed,21,7,2024-07-21,debit
+22 Jul,Printing & Photocopying,Office Expenses,expense,10500.0,UPI,Pending,22,7,2024-07-22,debit
+22 Jul,Product Sales - Wholesale,Sales,income,52000.0,Cheque,Completed,22,7,2024-07-22,credit
+23 Jul,Health Insurance Premium,Insurance,expense,19500.0,Bank Transfer,Completed,23,7,2024-07-23,debit
+23 Jul,Vehicle Maintenance,Transportation,expense,18000.0,Cash,Completed,23,7,2024-07-23,debit
+23 Jul,Material Purchase - Supplier B,Raw Materials,expense,39500.0,Bank Transfer,Completed,23,7,2024-07-23,debit
+24 Jul,Online Sales Payment,Sales,income,113000.0,NEFT/RTGS,Completed,24,7,2024-07-24,credit
+25 Jul,Website Maintenance,Marketing,expense,34500.0,Bank Transfer,Completed,25,7,2024-07-25,debit
+25 Jul,Vehicle Maintenance,Transportation,expense,21000.0,UPI,Completed,25,7,2024-07-25,debit
+25 Jul,Material Purchase - Supplier B,Raw Materials,expense,29500.0,Bank Transfer,Completed,25,7,2024-07-25,debit
+25 Jul,Online Sales Payment,Sales,income,62000.0,UPI,Completed,25,7,2024-07-25,credit
+26 Jul,Material Purchase - Supplier B,Raw Materials,expense,52000.0,Cheque,Completed,26,7,2024-07-26,debit
+26 Jul,Penalty Payment,Other,expense,6500.0,Bank Transfer,Completed,26,7,2024-07-26,debit
+26 Jul,Audit Fees,Professional Fees,expense,50000.0,Bank Transfer,Completed,26,7,2024-07-26,debit
+26 Jul,Material Purchase - Supplier B,Raw Materials,expense,57000.0,Bank Transfer,Completed,26,7,2024-07-26,debit
+27 Jul,Savings Account Interest,Interest,income,5000.0,Bank Transfer,Completed,27,7,2024-07-27,credit
+28 Jul,Product Sales - Wholesale,Sales,income,23500.0,Bank Transfer,Completed,28,7,2024-07-28,credit
+29 Jul,Income Tax Payment,Taxes,expense,71500.0,Online Payment,Completed,29,7,2024-07-29,debit
+29 Jul,Sales Revenue - Store,Sales,income,17000.0,UPI,Completed,29,7,2024-07-29,credit
+30 Jul,Gas Bill,Utilities,expense,10000.0,Online Payment,Completed,30,7,2024-07-30,debit
+30 Jul,Service Payment - Client B,Sales,income,145000.0,Cheque,Pending,30,7,2024-07-30,credit
+31 Jul,Maintenance Charges,Utilities,expense,9000.0,Online Payment,Completed,31,7,2024-07-31,debit
+31 Jul,Material Purchase - Supplier A,Raw Materials,expense,50500.0,Cheque,Completed,31,7,2024-07-31,debit
+31 Jul,Service Payment - Client B,Sales,income,142500.0,Cash,Completed,31,7,2024-07-31,credit
+01 Aug,Inventory Purchase,Raw Materials,expense,64000.0,Cheque,Completed,1,8,2024-08-01,debit
+01 Aug,Subscription Payment,Other,expense,1500.0,Bank Transfer,Completed,1,8,2024-08-01,debit
+02 Aug,Courier Charges,Transportation,expense,13000.0,Card,Completed,2,8,2024-08-02,debit
+02 Aug,Inventory Purchase,Raw Materials,expense,49500.0,Bank Transfer,Completed,2,8,2024-08-02,debit
+03 Aug,Courier Charges,Transportation,expense,21500.0,UPI,Completed,3,8,2024-08-03,debit
+03 Aug,Fuel Expenses,Transportation,expense,1500.0,Cash,Completed,3,8,2024-08-03,debit
+03 Aug,Raw Material Payment,Raw Materials,expense,23000.0,Bank Transfer,Completed,3,8,2024-08-03,debit
+04 Aug,Legal Consultation,Professional Fees,expense,39000.0,Bank Transfer,Completed,4,8,2024-08-04,debit
+04 Aug,Miscellaneous Income,Other Income,income,1500.0,Cash,Completed,4,8,2024-08-04,credit
+05 Aug,Promotional Material,Marketing,expense,13000.0,Bank Transfer,Completed,5,8,2024-08-05,debit
+05 Aug,Service Payment - Client A,Sales,income,28500.0,NEFT/RTGS,Completed,5,8,2024-08-05,credit
+07 Aug,Service Payment - Client A,Sales,income,77000.0,NEFT/RTGS,Completed,7,8,2024-08-07,credit
+08 Aug,Material Purchase - Supplier B,Raw Materials,expense,49000.0,Cash,Completed,8,8,2024-08-08,debit
+08 Aug,Material Purchase - Supplier B,Raw Materials,expense,79500.0,Cheque,Completed,8,8,2024-08-08,debit
+08 Aug,Vehicle Loan Payment,Loan Repayment,expense,29500.0,Auto Debit,Completed,8,8,2024-08-08,debit
+09 Aug,GST Payment,Taxes,expense,27000.0,Bank Transfer,Processing,9,8,2024-08-09,debit
+09 Aug,GST Payment,Taxes,expense,27500.0,Bank Transfer,Completed,9,8,2024-08-09,debit
+09 Aug,Advance Payment Received,Sales,income,144000.0,Cheque,Completed,9,8,2024-08-09,credit
+10 Aug,License Renewal,Other,expense,6500.0,Card,Completed,10,8,2024-08-10,debit
+10 Aug,Miscellaneous Expense,Other,expense,4000.0,Cash,Processing,10,8,2024-08-10,debit
+10 Aug,Printing & Photocopying,Office Expenses,expense,13500.0,Card,Completed,10,8,2024-08-10,debit
+10 Aug,Product Sales - Wholesale,Sales,income,75500.0,Cheque,Completed,10,8,2024-08-10,credit
+11 Aug,Gas Bill,Utilities,expense,7500.0,Online Payment,Completed,11,8,2024-08-11,debit
+12 Aug,Advance Payment Received,Sales,income,14000.0,Cheque,Processing,12,8,2024-08-12,credit
+12 Aug,Property Insurance,Insurance,expense,17000.0,Online Payment,Completed,12,8,2024-08-12,debit
+12 Aug,Stationery Purchase,Office Expenses,expense,11000.0,Card,Completed,12,8,2024-08-12,debit
+12 Aug,Material Purchase - Supplier B,Raw Materials,expense,56000.0,Bank Transfer,Completed,12,8,2024-08-12,debit
+13 Aug,Salary Disbursement,Salaries,expense,141500.0,Cash,Completed,13,8,2024-08-13,debit
+14 Aug,Water Bill,Utilities,expense,2500.0,Bank Transfer,Completed,14,8,2024-08-14,debit
+14 Aug,Inventory Purchase,Raw Materials,expense,36500.0,Bank Transfer,Completed,14,8,2024-08-14,debit
+14 Aug,Customer Payment - ABC Corp,Sales,income,11000.0,Cheque,Completed,14,8,2024-08-14,credit
+15 Aug,Refund Received,Other Income,income,16000.0,Cash,Completed,15,8,2024-08-15,credit
+16 Aug,Material Purchase - Supplier B,Raw Materials,expense,28000.0,Cheque,Completed,16,8,2024-08-16,debit
+16 Aug,Furniture Purchase,Office Expenses,expense,13000.0,UPI,Completed,16,8,2024-08-16,debit
+16 Aug,Printing & Photocopying,Office Expenses,expense,14500.0,Cash,Completed,16,8,2024-08-16,debit
+17 Aug,Sales Revenue - Store,Sales,income,11000.0,NEFT/RTGS,Completed,17,8,2024-08-17,credit
+17 Aug,Fuel Expenses,Transportation,expense,20000.0,UPI,Completed,17,8,2024-08-17,debit
+17 Aug,Stock Purchase - Wholesale,Raw Materials,expense,64500.0,Cheque,Completed,17,8,2024-08-17,debit
+18 Aug,Online Sales Payment,Sales,income,91000.0,Cash,Completed,18,8,2024-08-18,credit
+19 Aug,Inventory Purchase,Raw Materials,expense,23500.0,Bank Transfer,Completed,19,8,2024-08-19,debit
+19 Aug,Fuel Expenses,Transportation,expense,5500.0,UPI,Completed,19,8,2024-08-19,debit
+20 Aug,Office Supplies,Office Expenses,expense,18500.0,Cash,Completed,20,8,2024-08-20,debit
+20 Aug,Vehicle Maintenance,Transportation,expense,23500.0,Cash,Completed,20,8,2024-08-20,debit
+21 Aug,Product Sales - Wholesale,Sales,income,92000.0,Cash,Completed,21,8,2024-08-21,credit
+21 Aug,Product Sales - Wholesale,Sales,income,76500.0,Cheque,Completed,21,8,2024-08-21,credit
+22 Aug,Savings Account Interest,Interest,income,1500.0,Bank Transfer,Processing,22,8,2024-08-22,credit
+22 Aug,Product Sales - Wholesale,Sales,income,143000.0,Cheque,Completed,22,8,2024-08-22,credit
+23 Aug,Professional Tax,Taxes,expense,62500.0,Bank Transfer,Completed,23,8,2024-08-23,debit
+24 Aug,Transport & Logistics,Transportation,expense,15500.0,UPI,Completed,24,8,2024-08-24,debit
+24 Aug,License Renewal,Other,expense,6000.0,Bank Transfer,Completed,24,8,2024-08-24,debit
+24 Aug,Professional Services,Professional Fees,expense,21000.0,Cheque,Completed,24,8,2024-08-24,debit
+25 Aug,Subscription Payment,Other,expense,9000.0,Bank Transfer,Completed,25,8,2024-08-25,debit
+25 Aug,Advertisement Expenses,Marketing,expense,31500.0,Bank Transfer,Completed,25,8,2024-08-25,debit
+26 Aug,Website Maintenance,Marketing,expense,26500.0,Bank Transfer,Completed,26,8,2024-08-26,debit
+26 Aug,Online Sales Payment,Sales,income,148500.0,Bank Transfer,Completed,26,8,2024-08-26,credit
+27 Aug,Shop Rent,Rent,expense,26500.0,Cheque,Completed,27,8,2024-08-27,debit
+28 Aug,Electricity Bill Payment,Utilities,expense,6500.0,Bank Transfer,Completed,28,8,2024-08-28,debit
+28 Aug,Order Payment - INV9759,Sales,income,22500.0,Cash,Completed,28,8,2024-08-28,credit
+29 Aug,Product Sales - Retail,Sales,income,102000.0,Bank Transfer,Completed,29,8,2024-08-29,credit
+30 Aug,Online Sales Payment,Sales,income,52500.0,Cheque,Completed,30,8,2024-08-30,credit
+30 Aug,Refund Received,Other Income,income,15500.0,UPI,Completed,30,8,2024-08-30,credit
+30 Aug,Fuel Expenses,Transportation,expense,22000.0,Card,Completed,30,8,2024-08-30,debit
+30 Aug,Promotional Material,Marketing,expense,31500.0,UPI,Completed,30,8,2024-08-30,debit
+30 Aug,Maintenance Charges,Utilities,expense,8000.0,UPI,Completed,30,8,2024-08-30,debit
+01 Sep,Penalty Payment,Other,expense,3000.0,Card,Completed,1,9,2024-09-01,debit
+01 Sep,Accountant Fees,Professional Fees,expense,42500.0,Cheque,Completed,1,9,2024-09-01,debit
+01 Sep,Stationery Purchase,Office Expenses,expense,10000.0,Cash,Completed,1,9,2024-09-01,debit
+01 Sep,Courier Charges,Transportation,expense,21500.0,UPI,Completed,1,9,2024-09-01,debit
+01 Sep,Inventory Purchase,Raw Materials,expense,24000.0,Cash,Processing,1,9,2024-09-01,debit
+01 Sep,Product Sales - Retail,Sales,income,40500.0,Bank Transfer,Completed,1,9,2024-09-01,credit
+02 Sep,Sales Revenue - Store,Sales,income,102500.0,Bank Transfer,Completed,2,9,2024-09-02,credit
+02 Sep,Customer Payment - ABC Corp,Sales,income,146000.0,Cheque,Completed,2,9,2024-09-02,credit
+02 Sep,Social Media Marketing,Marketing,expense,20000.0,Card,Completed,2,9,2024-09-02,debit
+02 Sep,Salary Disbursement,Salaries,expense,84500.0,Bank Transfer,Completed,2,9,2024-09-02,debit
+04 Sep,Printing & Photocopying,Office Expenses,expense,16000.0,Cash,Completed,4,9,2024-09-04,debit
+04 Sep,Vehicle Maintenance,Transportation,expense,19500.0,Cash,Completed,4,9,2024-09-04,debit
+05 Sep,Material Purchase - Supplier A,Raw Materials,expense,18500.0,Cash,Completed,5,9,2024-09-05,debit
+05 Sep,Advance Payment Received,Sales,income,45500.0,Cheque,Completed,5,9,2024-09-05,credit
+06 Sep,Equipment Purchase,Office Expenses,expense,6000.0,Cash,Completed,6,9,2024-09-06,debit
+06 Sep,Maintenance Charges,Utilities,expense,7500.0,Online Payment,Completed,6,9,2024-09-06,debit
+06 Sep,Inventory Purchase,Raw Materials,expense,50000.0,Cheque,Completed,6,9,2024-09-06,debit
+07 Sep,Product Sales - Wholesale,Sales,income,60000.0,Cheque,Completed,7,9,2024-09-07,credit
+07 Sep,Business Insurance Premium,Insurance,expense,19000.0,Bank Transfer,Completed,7,9,2024-09-07,debit
+08 Sep,Customer Payment - XYZ Ltd,Sales,income,113500.0,UPI,Completed,8,9,2024-09-08,credit
+08 Sep,Delivery Charges,Transportation,expense,17500.0,UPI,Completed,8,9,2024-09-08,debit
+08 Sep,Transport & Logistics,Transportation,expense,6000.0,UPI,Completed,8,9,2024-09-08,debit
+09 Sep,Electricity Bill Payment,Utilities,expense,12000.0,UPI,Processing,9,9,2024-09-09,debit
+09 Sep,Material Purchase - Supplier B,Raw Materials,expense,10500.0,Bank Transfer,Completed,9,9,2024-09-09,debit
+10 Sep,Vehicle Maintenance,Transportation,expense,18500.0,Card,Completed,10,9,2024-09-10,debit
+11 Sep,Vehicle Maintenance,Transportation,expense,13000.0,Cash,Completed,11,9,2024-09-11,debit
+11 Sep,Material Purchase - Supplier B,Raw Materials,expense,40500.0,Cheque,Completed,11,9,2024-09-11,debit
+12 Sep,TDS Payment,Taxes,expense,71500.0,Bank Transfer,Completed,12,9,2024-09-12,debit
+12 Sep,Service Payment - Client A,Sales,income,81000.0,Cash,Completed,12,9,2024-09-12,credit
+13 Sep,Stock Purchase - Wholesale,Raw Materials,expense,66500.0,Bank Transfer,Completed,13,9,2024-09-13,debit
+13 Sep,Advertisement Expenses,Marketing,expense,25500.0,UPI,Completed,13,9,2024-09-13,debit
+13 Sep,Raw Material Payment,Raw Materials,expense,26000.0,Cheque,Completed,13,9,2024-09-13,debit
+14 Sep,Internet & Phone Bill,Utilities,expense,7000.0,Online Payment,Completed,14,9,2024-09-14,debit
+14 Sep,Office Rent Payment,Rent,expense,26000.0,Bank Transfer,Completed,14,9,2024-09-14,debit
+14 Sep,Refund Received,Other Income,income,8500.0,Bank Transfer,Completed,14,9,2024-09-14,credit
+14 Sep,Sales Revenue - Store,Sales,income,146000.0,UPI,Completed,14,9,2024-09-14,credit
+14 Sep,Vehicle Maintenance,Transportation,expense,14000.0,Cash,Completed,14,9,2024-09-14,debit
+15 Sep,Stock Purchase - Wholesale,Raw Materials,expense,64500.0,Bank Transfer,Completed,15,9,2024-09-15,debit
+16 Sep,License Renewal,Other,expense,2000.0,Card,Completed,16,9,2024-09-16,debit
+16 Sep,License Renewal,Other,expense,7500.0,Card,Completed,16,9,2024-09-16,debit
+17 Sep,Customer Payment - ABC Corp,Sales,income,60000.0,Cheque,Completed,17,9,2024-09-17,credit
+17 Sep,Social Media Marketing,Marketing,expense,9000.0,Card,Completed,17,9,2024-09-17,debit
+17 Sep,Customer Payment - XYZ Ltd,Sales,income,117500.0,Bank Transfer,Completed,17,9,2024-09-17,credit
+18 Sep,Consultant Payment,Professional Fees,expense,10000.0,Cheque,Completed,18,9,2024-09-18,debit
+19 Sep,Subscription Payment,Other,expense,6500.0,Cash,Completed,19,9,2024-09-19,debit
+19 Sep,Furniture Purchase,Office Expenses,expense,19000.0,UPI,Completed,19,9,2024-09-19,debit
+19 Sep,Internet & Phone Bill,Utilities,expense,13000.0,Online Payment,Completed,19,9,2024-09-19,debit
+19 Sep,Bank Interest Received,Interest,income,4000.0,Bank Transfer,Completed,19,9,2024-09-19,credit
+21 Sep,Property Tax,Taxes,expense,40000.0,Online Payment,Completed,21,9,2024-09-21,debit
+22 Sep,TDS Payment,Taxes,expense,19500.0,Online Payment,Completed,22,9,2024-09-22,debit
+22 Sep,Inventory Purchase,Raw Materials,expense,75500.0,Cash,Completed,22,9,2024-09-22,debit
+22 Sep,Miscellaneous Income,Other Income,income,22000.0,Cash,Completed,22,9,2024-09-22,credit
+24 Sep,Advance Payment Received,Sales,income,13000.0,NEFT/RTGS,Completed,24,9,2024-09-24,credit
+24 Sep,Vehicle Maintenance,Transportation,expense,7000.0,Card,Completed,24,9,2024-09-24,debit
+24 Sep,Equipment Purchase,Office Expenses,expense,17000.0,Card,Pending,24,9,2024-09-24,debit
+24 Sep,Order Payment - INV7643,Sales,income,14500.0,UPI,Completed,24,9,2024-09-24,credit
+25 Sep,Business Loan EMI,Loan Repayment,expense,58500.0,Bank Transfer,Completed,25,9,2024-09-25,debit
+25 Sep,Promotional Material,Marketing,expense,18000.0,Bank Transfer,Completed,25,9,2024-09-25,debit
+25 Sep,Inventory Purchase,Raw Materials,expense,13500.0,Cash,Completed,25,9,2024-09-25,debit
+26 Sep,Customer Payment - ABC Corp,Sales,income,9000.0,Cheque,Completed,26,9,2024-09-26,credit
+26 Sep,Sales Revenue - Store,Sales,income,74000.0,Cheque,Completed,26,9,2024-09-26,credit
+27 Sep,Subscription Payment,Other,expense,4000.0,Cash,Completed,27,9,2024-09-27,debit
+27 Sep,Product Sales - Wholesale,Sales,income,13500.0,NEFT/RTGS,Completed,27,9,2024-09-27,credit
+30 Sep,Discount Received,Other Income,income,23500.0,Bank Transfer,Completed,30,9,2024-09-30,credit
+01 Oct,Office Supplies,Office Expenses,expense,12500.0,UPI,Completed,1,10,2024-10-01,debit
+02 Oct,Service Payment - Client A,Sales,income,8000.0,Cash,Completed,2,10,2024-10-02,credit
+03 Oct,Bank Interest Received,Interest,income,4000.0,Bank Transfer,Completed,3,10,2024-10-03,credit
+03 Oct,Equipment Loan EMI,Loan Repayment,expense,43000.0,Auto Debit,Completed,3,10,2024-10-03,debit
+03 Oct,Advance Payment Received,Sales,income,105500.0,Cheque,Processing,3,10,2024-10-03,credit
+04 Oct,Stock Purchase - Wholesale,Raw Materials,expense,65500.0,Cash,Completed,4,10,2024-10-04,debit
+04 Oct,Penalty Payment,Other,expense,1000.0,Cash,Completed,4,10,2024-10-04,debit
+04 Oct,Material Purchase - Supplier A,Raw Materials,expense,26500.0,Cash,Completed,4,10,2024-10-04,debit
+05 Oct,Bank Charges,Other,expense,8000.0,Card,Completed,5,10,2024-10-05,debit
+05 Oct,Printing & Photocopying,Office Expenses,expense,14000.0,Cash,Completed,5,10,2024-10-05,debit
+05 Oct,Refund Received,Other Income,income,17000.0,UPI,Completed,5,10,2024-10-05,credit
+05 Oct,Sales Revenue - Store,Sales,income,71000.0,Cash,Completed,5,10,2024-10-05,credit
+05 Oct,Customer Payment - ABC Corp,Sales,income,131500.0,Cash,Completed,5,10,2024-10-05,credit
+06 Oct,Warehouse Rent,Rent,expense,33000.0,Cheque,Completed,6,10,2024-10-06,debit
+06 Oct,Stationery Purchase,Office Expenses,expense,15000.0,Cash,Pending,6,10,2024-10-06,debit
+06 Oct,Courier Charges,Transportation,expense,9000.0,UPI,Completed,6,10,2024-10-06,debit
+07 Oct,Promotional Material,Marketing,expense,20500.0,UPI,Completed,7,10,2024-10-07,debit
+07 Oct,Rental Income,Other Income,income,8500.0,Cash,Completed,7,10,2024-10-07,credit
+07 Oct,Income Tax Payment,Taxes,expense,41000.0,Bank Transfer,Completed,7,10,2024-10-07,debit
+09 Oct,Furniture Purchase,Office Expenses,expense,17000.0,Card,Completed,9,10,2024-10-09,debit
+10 Oct,Marketing Campaign,Marketing,expense,15000.0,Card,Pending,10,10,2024-10-10,debit
+10 Oct,Material Purchase - Supplier A,Raw Materials,expense,78000.0,Cheque,Completed,10,10,2024-10-10,debit
+10 Oct,Online Sales Payment,Sales,income,132500.0,Cash,Completed,10,10,2024-10-10,credit
+11 Oct,Stock Purchase - Wholesale,Raw Materials,expense,58500.0,Bank Transfer,Completed,11,10,2024-10-11,debit
+11 Oct,Raw Material Payment,Raw Materials,expense,51500.0,Cheque,Completed,11,10,2024-10-11,debit
+14 Oct,Customer Payment - XYZ Ltd,Sales,income,39000.0,UPI,Completed,14,10,2024-10-14,credit
+14 Oct,Subscription Payment,Other,expense,10000.0,Bank Transfer,Completed,14,10,2024-10-14,debit
+14 Oct,Commission Received,Other Income,income,4000.0,UPI,Completed,14,10,2024-10-14,credit
+15 Oct,Internet & Phone Bill,Utilities,expense,7000.0,Bank Transfer,Completed,15,10,2024-10-15,debit
+15 Oct,Transport & Logistics,Transportation,expense,14500.0,UPI,Completed,15,10,2024-10-15,debit
+16 Oct,Fuel Expenses,Transportation,expense,21500.0,Cash,Completed,16,10,2024-10-16,debit
+16 Oct,Material Purchase - Supplier B,Raw Materials,expense,27500.0,Cash,Completed,16,10,2024-10-16,debit
+17 Oct,Material Purchase - Supplier B,Raw Materials,expense,72500.0,Cheque,Completed,17,10,2024-10-17,debit
+17 Oct,Raw Material Payment,Raw Materials,expense,66000.0,Bank Transfer,Completed,17,10,2024-10-17,debit
+17 Oct,Order Payment - INV1019,Sales,income,95500.0,UPI,Completed,17,10,2024-10-17,credit
+18 Oct,Stock Purchase - Wholesale,Raw Materials,expense,33500.0,Cash,Completed,18,10,2024-10-18,debit
+18 Oct,Product Sales - Retail,Sales,income,22500.0,NEFT/RTGS,Completed,18,10,2024-10-18,credit
+18 Oct,Social Media Marketing,Marketing,expense,28500.0,Card,Completed,18,10,2024-10-18,debit
+18 Oct,Transport & Logistics,Transportation,expense,7500.0,Cash,Completed,18,10,2024-10-18,debit
+18 Oct,Customer Payment - XYZ Ltd,Sales,income,133500.0,Bank Transfer,Completed,18,10,2024-10-18,credit
+19 Oct,Transport & Logistics,Transportation,expense,22500.0,Cash,Processing,19,10,2024-10-19,debit
+19 Oct,Electricity Bill Payment,Utilities,expense,12500.0,Bank Transfer,Completed,19,10,2024-10-19,debit
+19 Oct,Customer Payment - ABC Corp,Sales,income,125500.0,Bank Transfer,Completed,19,10,2024-10-19,credit
+20 Oct,Marketing Campaign,Marketing,expense,9000.0,Bank Transfer,Completed,20,10,2024-10-20,debit
+20 Oct,Gas Bill,Utilities,expense,7500.0,Online Payment,Completed,20,10,2024-10-20,debit
+21 Oct,GST Payment,Taxes,expense,66000.0,Bank Transfer,Completed,21,10,2024-10-21,debit
+21 Oct,Legal Consultation,Professional Fees,expense,17000.0,Cheque,Pending,21,10,2024-10-21,debit
+21 Oct,Advance Payment Received,Sales,income,29000.0,Bank Transfer,Completed,21,10,2024-10-21,credit
+22 Oct,Health Insurance Premium,Insurance,expense,24000.0,Bank Transfer,Completed,22,10,2024-10-22,debit
+23 Oct,Penalty Payment,Other,expense,9500.0,Bank Transfer,Completed,23,10,2024-10-23,debit
+24 Oct,Subscription Payment,Other,expense,7000.0,Cash,Completed,24,10,2024-10-24,debit
+24 Oct,Customer Payment - ABC Corp,Sales,income,111500.0,NEFT/RTGS,Completed,24,10,2024-10-24,credit
+25 Oct,Courier Charges,Transportation,expense,18000.0,UPI,Completed,25,10,2024-10-25,debit
+25 Oct,Worker Wages,Salaries,expense,111000.0,Cash,Processing,25,10,2024-10-25,debit
+26 Oct,Courier Charges,Transportation,expense,19000.0,Card,Completed,26,10,2024-10-26,debit
+26 Oct,Customer Payment - XYZ Ltd,Sales,income,11500.0,Cheque,Completed,26,10,2024-10-26,credit
+27 Oct,Office Supplies,Office Expenses,expense,20000.0,Card,Completed,27,10,2024-10-27,debit
+27 Oct,Stock Purchase - Wholesale,Raw Materials,expense,48000.0,Cheque,Completed,27,10,2024-10-27,debit
+27 Oct,Customer Payment - XYZ Ltd,Sales,income,16500.0,Cash,Completed,27,10,2024-10-27,credit
+28 Oct,GST Payment,Taxes,expense,57500.0,Bank Transfer,Completed,28,10,2024-10-28,debit
+28 Oct,Fuel Expenses,Transportation,expense,16500.0,Cash,Completed,28,10,2024-10-28,debit
+28 Oct,Water Bill,Utilities,expense,9500.0,UPI,Completed,28,10,2024-10-28,debit
+28 Oct,Service Payment - Client A,Sales,income,41500.0,Bank Transfer,Completed,28,10,2024-10-28,credit
+31 Oct,Professional Services,Professional Fees,expense,24500.0,Bank Transfer,Completed,31,10,2024-10-31,debit
+01 Nov,Stock Purchase - Wholesale,Raw Materials,expense,38000.0,Cheque,Completed,1,11,2024-11-01,debit
+01 Nov,Refund Received,Other Income,income,8500.0,Bank Transfer,Completed,1,11,2024-11-01,credit
+01 Nov,Maintenance Charges,Utilities,expense,9500.0,UPI,Pending,1,11,2024-11-01,debit
+02 Nov,Miscellaneous Expense,Other,expense,8500.0,Bank Transfer,Completed,2,11,2024-11-02,debit
+02 Nov,Service Payment - Client A,Sales,income,75500.0,UPI,Completed,2,11,2024-11-02,credit
+02 Nov,Customer Payment - XYZ Ltd,Sales,income,100000.0,NEFT/RTGS,Completed,2,11,2024-11-02,credit
+03 Nov,Property Tax,Taxes,expense,20000.0,Bank Transfer,Completed,3,11,2024-11-03,debit
+05 Nov,Subscription Payment,Other,expense,3500.0,Bank Transfer,Completed,5,11,2024-11-05,debit
+05 Nov,Health Insurance Premium,Insurance,expense,25500.0,Online Payment,Completed,5,11,2024-11-05,debit
+05 Nov,Customer Payment - ABC Corp,Sales,income,20500.0,Cash,Pending,5,11,2024-11-05,credit
+06 Nov,Promotional Material,Marketing,expense,18000.0,UPI,Completed,6,11,2024-11-06,debit
+08 Nov,Subscription Payment,Other,expense,500.0,Bank Transfer,Completed,8,11,2024-11-08,debit
+08 Nov,Social Media Marketing,Marketing,expense,31500.0,Card,Completed,8,11,2024-11-08,debit
+09 Nov,TDS Payment,Taxes,expense,41000.0,Bank Transfer,Completed,9,11,2024-11-09,debit
+09 Nov,Audit Fees,Professional Fees,expense,20000.0,Bank Transfer,Completed,9,11,2024-11-09,debit
+09 Nov,Equipment Purchase,Office Expenses,expense,10000.0,Cash,Completed,9,11,2024-11-09,debit
+09 Nov,Courier Charges,Transportation,expense,6500.0,UPI,Completed,9,11,2024-11-09,debit
+09 Nov,Material Purchase - Supplier B,Raw Materials,expense,13000.0,Bank Transfer,Completed,9,11,2024-11-09,debit
+10 Nov,Sales Revenue - Store,Sales,income,5500.0,NEFT/RTGS,Completed,10,11,2024-11-10,credit
+10 Nov,Customer Payment - ABC Corp,Sales,income,21500.0,Cash,Completed,10,11,2024-11-10,credit
+11 Nov,Material Purchase - Supplier A,Raw Materials,expense,13500.0,Cheque,Completed,11,11,2024-11-11,debit
+11 Nov,Material Purchase - Supplier B,Raw Materials,expense,17000.0,Cheque,Completed,11,11,2024-11-11,debit
+11 Nov,Product Sales - Retail,Sales,income,92500.0,Cheque,Completed,11,11,2024-11-11,credit
+12 Nov,Advance Payment Received,Sales,income,133000.0,Cheque,Pending,12,11,2024-11-12,credit
+12 Nov,Stationery Purchase,Office Expenses,expense,11000.0,Cash,Completed,12,11,2024-11-12,debit
+12 Nov,Rental Income,Other Income,income,19000.0,Cash,Completed,12,11,2024-11-12,credit
+13 Nov,Fuel Expenses,Transportation,expense,8000.0,Cash,Completed,13,11,2024-11-13,debit
+13 Nov,Inventory Purchase,Raw Materials,expense,56000.0,Cash,Completed,13,11,2024-11-13,debit
+14 Nov,Delivery Charges,Transportation,expense,9500.0,UPI,Completed,14,11,2024-11-14,debit
+14 Nov,Commission Received,Other Income,income,8000.0,UPI,Completed,14,11,2024-11-14,credit
+14 Nov,Product Sales - Retail,Sales,income,109500.0,NEFT/RTGS,Completed,14,11,2024-11-14,credit
+15 Nov,Office Supplies,Office Expenses,expense,7000.0,UPI,Completed,15,11,2024-11-15,debit
+15 Nov,Customer Payment - ABC Corp,Sales,income,47500.0,UPI,Completed,15,11,2024-11-15,credit
+16 Nov,Courier Charges,Transportation,expense,12000.0,UPI,Completed,16,11,2024-11-16,debit
+16 Nov,Working Capital Loan,Loan Repayment,expense,20500.0,Auto Debit,Completed,16,11,2024-11-16,debit
+16 Nov,Equipment Purchase,Office Expenses,expense,7500.0,Card,Completed,16,11,2024-11-16,debit
+17 Nov,Inventory Purchase,Raw Materials,expense,54500.0,Cheque,Completed,17,11,2024-11-17,debit
+17 Nov,Customer Payment - ABC Corp,Sales,income,34000.0,Cheque,Completed,17,11,2024-11-17,credit
+18 Nov,Legal Consultation,Professional Fees,expense,42500.0,Bank Transfer,Completed,18,11,2024-11-18,debit
+18 Nov,Social Media Marketing,Marketing,expense,11000.0,Bank Transfer,Completed,18,11,2024-11-18,debit
+19 Nov,Gas Bill,Utilities,expense,4000.0,Online Payment,Completed,19,11,2024-11-19,debit
+19 Nov,Inventory Purchase,Raw Materials,expense,30500.0,Cash,Completed,19,11,2024-11-19,debit
+20 Nov,Marketing Campaign,Marketing,expense,24000.0,Card,Processing,20,11,2024-11-20,debit
+20 Nov,Transport & Logistics,Transportation,expense,24500.0,Card,Completed,20,11,2024-11-20,debit
+20 Nov,Water Bill,Utilities,expense,13000.0,Bank Transfer,Pending,20,11,2024-11-20,debit
+21 Nov,Office Supplies,Office Expenses,expense,19000.0,Card,Completed,21,11,2024-11-21,debit
+24 Nov,Sales Revenue - Store,Sales,income,46500.0,UPI,Completed,24,11,2024-11-24,credit
+24 Nov,Staff Wages Payment,Salaries,expense,148500.0,Bank Transfer,Completed,24,11,2024-11-24,debit
+24 Nov,Delivery Charges,Transportation,expense,5000.0,Cash,Completed,24,11,2024-11-24,debit
+24 Nov,Premises Rent,Rent,expense,26000.0,Bank Transfer,Completed,24,11,2024-11-24,debit
+25 Nov,Miscellaneous Expense,Other,expense,8500.0,Card,Completed,25,11,2024-11-25,debit
+25 Nov,Vehicle Maintenance,Transportation,expense,17500.0,Card,Completed,25,11,2024-11-25,debit
+25 Nov,Product Sales - Wholesale,Sales,income,26500.0,NEFT/RTGS,Processing,25,11,2024-11-25,credit
+26 Nov,TDS Payment,Taxes,expense,39500.0,Online Payment,Completed,26,11,2024-11-26,debit
+27 Nov,Stock Purchase - Wholesale,Raw Materials,expense,43500.0,Cheque,Completed,27,11,2024-11-27,debit
+27 Nov,Bank Interest Received,Interest,income,2500.0,Bank Transfer,Completed,27,11,2024-11-27,credit
+27 Nov,Product Sales - Wholesale,Sales,income,83000.0,UPI,Completed,27,11,2024-11-27,credit
+27 Nov,Order Payment - INV6017,Sales,income,56500.0,NEFT/RTGS,Completed,27,11,2024-11-27,credit
+28 Nov,Online Sales Payment,Sales,income,41000.0,UPI,Pending,28,11,2024-11-28,credit
+28 Nov,Material Purchase - Supplier A,Raw Materials,expense,70500.0,Cheque,Completed,28,11,2024-11-28,debit
+28 Nov,Gas Bill,Utilities,expense,14500.0,Bank Transfer,Completed,28,11,2024-11-28,debit
+29 Nov,Material Purchase - Supplier B,Raw Materials,expense,27000.0,Cheque,Completed,29,11,2024-11-29,debit
+30 Nov,Subscription Payment,Other,expense,8000.0,Bank Transfer,Completed,30,11,2024-11-30,debit
+30 Nov,Courier Charges,Transportation,expense,18500.0,UPI,Completed,30,11,2024-11-30,debit
+01 Dec,Salary Disbursement,Salaries,expense,116000.0,Bank Transfer,Completed,1,12,2024-12-01,debit
+01 Dec,Raw Material Payment,Raw Materials,expense,66000.0,Cheque,Completed,1,12,2024-12-01,debit
+01 Dec,Stock Purchase - Wholesale,Raw Materials,expense,43500.0,Bank Transfer,Completed,1,12,2024-12-01,debit
+01 Dec,Stock Purchase - Wholesale,Raw Materials,expense,57500.0,Cash,Completed,1,12,2024-12-01,debit
+01 Dec,Fixed Deposit Interest,Interest,income,2500.0,Bank Transfer,Processing,1,12,2024-12-01,credit
+01 Dec,Online Sales Payment,Sales,income,31000.0,NEFT/RTGS,Completed,1,12,2024-12-01,credit
+02 Dec,Courier Charges,Transportation,expense,9500.0,Card,Completed,2,12,2024-12-02,debit
+02 Dec,Penalty Payment,Other,expense,5500.0,Bank Transfer,Completed,2,12,2024-12-02,debit
+02 Dec,Delivery Charges,Transportation,expense,4500.0,UPI,Completed,2,12,2024-12-02,debit
+03 Dec,Equipment Loan EMI,Loan Repayment,expense,57500.0,Bank Transfer,Completed,3,12,2024-12-03,debit
+03 Dec,Vehicle Maintenance,Transportation,expense,22000.0,UPI,Completed,3,12,2024-12-03,debit
+03 Dec,Gas Bill,Utilities,expense,3000.0,UPI,Completed,3,12,2024-12-03,debit
+03 Dec,Warehouse Rent,Rent,expense,39000.0,Cheque,Completed,3,12,2024-12-03,debit
+03 Dec,Customer Payment - ABC Corp,Sales,income,131000.0,NEFT/RTGS,Completed,3,12,2024-12-03,credit
+03 Dec,Order Payment - INV9431,Sales,income,53000.0,UPI,Completed,3,12,2024-12-03,credit
+04 Dec,Stock Purchase - Wholesale,Raw Materials,expense,67000.0,Bank Transfer,Completed,4,12,2024-12-04,debit
+04 Dec,Service Payment - Client B,Sales,income,44000.0,Cheque,Completed,4,12,2024-12-04,credit
+04 Dec,Customer Payment - ABC Corp,Sales,income,61500.0,Cash,Pending,4,12,2024-12-04,credit
+05 Dec,Advance Payment Received,Sales,income,147500.0,Bank Transfer,Completed,5,12,2024-12-05,credit
+05 Dec,Social Media Marketing,Marketing,expense,34500.0,Card,Completed,5,12,2024-12-05,debit
+05 Dec,Furniture Purchase,Office Expenses,expense,12000.0,UPI,Pending,5,12,2024-12-05,debit
+05 Dec,Transport & Logistics,Transportation,expense,16000.0,Card,Completed,5,12,2024-12-05,debit
+06 Dec,GST Payment,Taxes,expense,63500.0,Bank Transfer,Completed,6,12,2024-12-06,debit
+06 Dec,Printing & Photocopying,Office Expenses,expense,5000.0,UPI,Completed,6,12,2024-12-06,debit
+06 Dec,Fuel Expenses,Transportation,expense,10500.0,Cash,Completed,6,12,2024-12-06,debit
+06 Dec,Stock Purchase - Wholesale,Raw Materials,expense,61500.0,Bank Transfer,Completed,6,12,2024-12-06,debit
+06 Dec,Miscellaneous Income,Other Income,income,10500.0,Cash,Completed,6,12,2024-12-06,credit
+06 Dec,Service Payment - Client B,Sales,income,21000.0,Cheque,Completed,6,12,2024-12-06,credit
+06 Dec,Online Sales Payment,Sales,income,80000.0,UPI,Completed,6,12,2024-12-06,credit
+07 Dec,Miscellaneous Expense,Other,expense,1500.0,Card,Completed,7,12,2024-12-07,debit
+07 Dec,Social Media Marketing,Marketing,expense,31000.0,Bank Transfer,Pending,7,12,2024-12-07,debit
+07 Dec,Transport & Logistics,Transportation,expense,12000.0,UPI,Completed,7,12,2024-12-07,debit
+08 Dec,Service Payment - Client B,Sales,income,142500.0,Cash,Processing,8,12,2024-12-08,credit
+08 Dec,Online Sales Payment,Sales,income,66500.0,UPI,Completed,8,12,2024-12-08,credit
+08 Dec,Inventory Purchase,Raw Materials,expense,46500.0,Cash,Completed,8,12,2024-12-08,debit
+08 Dec,Professional Tax,Taxes,expense,41000.0,Bank Transfer,Completed,8,12,2024-12-08,debit
+08 Dec,Social Media Marketing,Marketing,expense,6500.0,Bank Transfer,Completed,8,12,2024-12-08,debit
+08 Dec,Audit Fees,Professional Fees,expense,21500.0,Bank Transfer,Completed,8,12,2024-12-08,debit
+08 Dec,Bank Charges,Other,expense,9500.0,Cash,Completed,8,12,2024-12-08,debit
+08 Dec,Water Bill,Utilities,expense,3500.0,Online Payment,Completed,8,12,2024-12-08,debit
+09 Dec,Commission Received,Other Income,income,10000.0,Cash,Completed,9,12,2024-12-09,credit
+10 Dec,Website Maintenance,Marketing,expense,19500.0,UPI,Completed,10,12,2024-12-10,debit
+11 Dec,Discount Received,Other Income,income,17000.0,Cash,Completed,11,12,2024-12-11,credit
+11 Dec,Customer Payment - ABC Corp,Sales,income,90000.0,UPI,Completed,11,12,2024-12-11,credit
+11 Dec,Material Purchase - Supplier B,Raw Materials,expense,66500.0,Cash,Completed,11,12,2024-12-11,debit
+11 Dec,Health Insurance Premium,Insurance,expense,12000.0,Bank Transfer,Completed,11,12,2024-12-11,debit
+11 Dec,Stock Purchase - Wholesale,Raw Materials,expense,71500.0,Bank Transfer,Completed,11,12,2024-12-11,debit
+11 Dec,Transport & Logistics,Transportation,expense,4000.0,Cash,Completed,11,12,2024-12-11,debit
+11 Dec,Material Purchase - Supplier A,Raw Materials,expense,25500.0,Cheque,Completed,11,12,2024-12-11,debit
+12 Dec,Gas Bill,Utilities,expense,13500.0,Bank Transfer,Completed,12,12,2024-12-12,debit
+12 Dec,Material Purchase - Supplier A,Raw Materials,expense,77000.0,Cheque,Completed,12,12,2024-12-12,debit
+12 Dec,Service Payment - Client B,Sales,income,43000.0,Bank Transfer,Completed,12,12,2024-12-12,credit
+12 Dec,Online Sales Payment,Sales,income,13500.0,Cheque,Completed,12,12,2024-12-12,credit
+13 Dec,Order Payment - INV5560,Sales,income,98500.0,Bank Transfer,Completed,13,12,2024-12-13,credit
+13 Dec,Water Bill,Utilities,expense,5000.0,UPI,Completed,13,12,2024-12-13,debit
+13 Dec,Equipment Purchase,Office Expenses,expense,10500.0,Cash,Pending,13,12,2024-12-13,debit
+13 Dec,Legal Consultation,Professional Fees,expense,19000.0,Cheque,Completed,13,12,2024-12-13,debit
+13 Dec,Bank Charges,Other,expense,6000.0,Bank Transfer,Completed,13,12,2024-12-13,debit
+13 Dec,Transport & Logistics,Transportation,expense,25000.0,UPI,Completed,13,12,2024-12-13,debit
+14 Dec,Income Tax Payment,Taxes,expense,73000.0,Bank Transfer,Completed,14,12,2024-12-14,debit
+14 Dec,Printing & Photocopying,Office Expenses,expense,3500.0,Cash,Completed,14,12,2024-12-14,debit
+14 Dec,Product Sales - Wholesale,Sales,income,15000.0,Cheque,Completed,14,12,2024-12-14,credit
+15 Dec,Miscellaneous Expense,Other,expense,9500.0,Cash,Completed,15,12,2024-12-15,debit
+15 Dec,Stationery Purchase,Office Expenses,expense,19000.0,Cash,Completed,15,12,2024-12-15,debit

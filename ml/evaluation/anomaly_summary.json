@@ -1,0 +1,15 @@
+{
+  "transactions": 768,
+  "anomalies_flagged": 39,
+  "flag_rate": 0.0508,
+  "by_type": {
+    "expense": 22,
+    "income": 17
+  },
+  "top_reasons": {
+    "statistical outlier (isolation score)": 17,
+    "unusual for its income/expense type": 14,
+    "weekend transaction": 8
+  },
+  "model_file": "G:\\Final-year Projects\\MSME Financial Intelligence\\ml\\models\\anomaly_iforest.joblib"
+}

@@ -1,0 +1,769 @@
+Date,Description,Category,Type,Amount,Method,Status
+15 Dec,Stationery Purchase,Office Expenses,Expense,"-₹19,000",Cash,Completed
+15 Dec,Miscellaneous Expense,Other,Expense,"-₹9,500",Cash,Completed
+14 Dec,Product Sales - Wholesale,Sales,Income,"+₹15,000",Cheque,Completed
+14 Dec,Printing & Photocopying,Office Expenses,Expense,"-₹3,500",Cash,Completed
+14 Dec,Income Tax Payment,Taxes,Expense,"-₹73,000",Bank Transfer,Completed
+13 Dec,Order Payment - INV5560,Sales,Income,"+₹98,500",Bank Transfer,Completed
+13 Dec,Water Bill,Utilities,Expense,"-₹5,000",UPI,Completed
+13 Dec,Transport & Logistics,Transportation,Expense,"-₹25,000",UPI,Completed
+13 Dec,Equipment Purchase,Office Expenses,Expense,"-₹10,500",Cash,Pending
+13 Dec,Legal Consultation,Professional Fees,Expense,"-₹19,000",Cheque,Completed
+13 Dec,Bank Charges,Other,Expense,"-₹6,000",Bank Transfer,Completed
+12 Dec,Online Sales Payment,Sales,Income,"+₹13,500",Cheque,Completed
+12 Dec,Service Payment - Client B,Sales,Income,"+₹43,000",Bank Transfer,Completed
+12 Dec,Material Purchase - Supplier A,Raw Materials,Expense,"-₹77,000",Cheque,Completed
+12 Dec,Gas Bill,Utilities,Expense,"-₹13,500",Bank Transfer,Completed
+11 Dec,Customer Payment - ABC Corp,Sales,Income,"+₹90,000",UPI,Completed
+11 Dec,Discount Received,Other Income,Income,"+₹17,000",Cash,Completed
+11 Dec,Material Purchase - Supplier B,Raw Materials,Expense,"-₹66,500",Cash,Completed
+11 Dec,Material Purchase - Supplier A,Raw Materials,Expense,"-₹25,500",Cheque,Completed
+11 Dec,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹71,500",Bank Transfer,Completed
+11 Dec,Transport & Logistics,Transportation,Expense,"-₹4,000",Cash,Completed
+11 Dec,Health Insurance Premium,Insurance,Expense,"-₹12,000",Bank Transfer,Completed
+10 Dec,Website Maintenance,Marketing,Expense,"-₹19,500",UPI,Completed
+09 Dec,Commission Received,Other Income,Income,"+₹10,000",Cash,Completed
+08 Dec,Service Payment - Client B,Sales,Income,"+₹142,500",Cash,Processing
+08 Dec,Online Sales Payment,Sales,Income,"+₹66,500",UPI,Completed
+08 Dec,Inventory Purchase,Raw Materials,Expense,"-₹46,500",Cash,Completed
+08 Dec,Water Bill,Utilities,Expense,"-₹3,500",Online Payment,Completed
+08 Dec,Social Media Marketing,Marketing,Expense,"-₹6,500",Bank Transfer,Completed
+08 Dec,Audit Fees,Professional Fees,Expense,"-₹21,500",Bank Transfer,Completed
+08 Dec,Professional Tax,Taxes,Expense,"-₹41,000",Bank Transfer,Completed
+08 Dec,Bank Charges,Other,Expense,"-₹9,500",Cash,Completed
+07 Dec,Transport & Logistics,Transportation,Expense,"-₹12,000",UPI,Completed
+07 Dec,Social Media Marketing,Marketing,Expense,"-₹31,000",Bank Transfer,Pending
+07 Dec,Miscellaneous Expense,Other,Expense,"-₹1,500",Card,Completed
+06 Dec,Online Sales Payment,Sales,Income,"+₹80,000",UPI,Completed
+06 Dec,Service Payment - Client B,Sales,Income,"+₹21,000",Cheque,Completed
+06 Dec,Miscellaneous Income,Other Income,Income,"+₹10,500",Cash,Completed
+06 Dec,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹61,500",Bank Transfer,Completed
+06 Dec,Fuel Expenses,Transportation,Expense,"-₹10,500",Cash,Completed
+06 Dec,Printing & Photocopying,Office Expenses,Expense,"-₹5,000",UPI,Completed
+06 Dec,GST Payment,Taxes,Expense,"-₹63,500",Bank Transfer,Completed
+05 Dec,Advance Payment Received,Sales,Income,"+₹147,500",Bank Transfer,Completed
+05 Dec,Transport & Logistics,Transportation,Expense,"-₹16,000",Card,Completed
+05 Dec,Furniture Purchase,Office Expenses,Expense,"-₹12,000",UPI,Pending
+05 Dec,Social Media Marketing,Marketing,Expense,"-₹34,500",Card,Completed
+04 Dec,Customer Payment - ABC Corp,Sales,Income,"+₹61,500",Cash,Pending
+04 Dec,Service Payment - Client B,Sales,Income,"+₹44,000",Cheque,Completed
+04 Dec,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹67,000",Bank Transfer,Completed
+03 Dec,Order Payment - INV9431,Sales,Income,"+₹53,000",UPI,Completed
+03 Dec,Customer Payment - ABC Corp,Sales,Income,"+₹131,000",NEFT/RTGS,Completed
+03 Dec,Warehouse Rent,Rent,Expense,"-₹39,000",Cheque,Completed
+03 Dec,Gas Bill,Utilities,Expense,"-₹3,000",UPI,Completed
+03 Dec,Vehicle Maintenance,Transportation,Expense,"-₹22,000",UPI,Completed
+03 Dec,Equipment Loan EMI,Loan Repayment,Expense,"-₹57,500",Bank Transfer,Completed
+02 Dec,Courier Charges,Transportation,Expense,"-₹9,500",Card,Completed
+02 Dec,Delivery Charges,Transportation,Expense,"-₹4,500",UPI,Completed
+02 Dec,Penalty Payment,Other,Expense,"-₹5,500",Bank Transfer,Completed
+01 Dec,Online Sales Payment,Sales,Income,"+₹31,000",NEFT/RTGS,Completed
+01 Dec,Fixed Deposit Interest,Interest,Income,"+₹2,500",Bank Transfer,Processing
+01 Dec,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹57,500",Cash,Completed
+01 Dec,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹43,500",Bank Transfer,Completed
+01 Dec,Raw Material Payment,Raw Materials,Expense,"-₹66,000",Cheque,Completed
+01 Dec,Salary Disbursement,Salaries,Expense,"-₹116,000",Bank Transfer,Completed
+30 Nov,Courier Charges,Transportation,Expense,"-₹18,500",UPI,Completed
+30 Nov,Subscription Payment,Other,Expense,"-₹8,000",Bank Transfer,Completed
+29 Nov,Material Purchase - Supplier B,Raw Materials,Expense,"-₹27,000",Cheque,Completed
+28 Nov,Online Sales Payment,Sales,Income,"+₹41,000",UPI,Pending
+28 Nov,Material Purchase - Supplier A,Raw Materials,Expense,"-₹70,500",Cheque,Completed
+28 Nov,Gas Bill,Utilities,Expense,"-₹14,500",Bank Transfer,Completed
+27 Nov,Order Payment - INV6017,Sales,Income,"+₹56,500",NEFT/RTGS,Completed
+27 Nov,Product Sales - Wholesale,Sales,Income,"+₹83,000",UPI,Completed
+27 Nov,Bank Interest Received,Interest,Income,"+₹2,500",Bank Transfer,Completed
+27 Nov,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹43,500",Cheque,Completed
+26 Nov,TDS Payment,Taxes,Expense,"-₹39,500",Online Payment,Completed
+25 Nov,Product Sales - Wholesale,Sales,Income,"+₹26,500",NEFT/RTGS,Processing
+25 Nov,Vehicle Maintenance,Transportation,Expense,"-₹17,500",Card,Completed
+25 Nov,Miscellaneous Expense,Other,Expense,"-₹8,500",Card,Completed
+24 Nov,Sales Revenue - Store,Sales,Income,"+₹46,500",UPI,Completed
+24 Nov,Staff Wages Payment,Salaries,Expense,"-₹148,500",Bank Transfer,Completed
+24 Nov,Premises Rent,Rent,Expense,"-₹26,000",Bank Transfer,Completed
+24 Nov,Delivery Charges,Transportation,Expense,"-₹5,000",Cash,Completed
+21 Nov,Office Supplies,Office Expenses,Expense,"-₹19,000",Card,Completed
+20 Nov,Water Bill,Utilities,Expense,"-₹13,000",Bank Transfer,Pending
+20 Nov,Transport & Logistics,Transportation,Expense,"-₹24,500",Card,Completed
+20 Nov,Marketing Campaign,Marketing,Expense,"-₹24,000",Card,Processing
+19 Nov,Inventory Purchase,Raw Materials,Expense,"-₹30,500",Cash,Completed
+19 Nov,Gas Bill,Utilities,Expense,"-₹4,000",Online Payment,Completed
+18 Nov,Social Media Marketing,Marketing,Expense,"-₹11,000",Bank Transfer,Completed
+18 Nov,Legal Consultation,Professional Fees,Expense,"-₹42,500",Bank Transfer,Completed
+17 Nov,Customer Payment - ABC Corp,Sales,Income,"+₹34,000",Cheque,Completed
+17 Nov,Inventory Purchase,Raw Materials,Expense,"-₹54,500",Cheque,Completed
+16 Nov,Courier Charges,Transportation,Expense,"-₹12,000",UPI,Completed
+16 Nov,Equipment Purchase,Office Expenses,Expense,"-₹7,500",Card,Completed
+16 Nov,Working Capital Loan,Loan Repayment,Expense,"-₹20,500",Auto Debit,Completed
+15 Nov,Customer Payment - ABC Corp,Sales,Income,"+₹47,500",UPI,Completed
+15 Nov,Office Supplies,Office Expenses,Expense,"-₹7,000",UPI,Completed
+14 Nov,Product Sales - Retail,Sales,Income,"+₹109,500",NEFT/RTGS,Completed
+14 Nov,Commission Received,Other Income,Income,"+₹8,000",UPI,Completed
+14 Nov,Delivery Charges,Transportation,Expense,"-₹9,500",UPI,Completed
+13 Nov,Inventory Purchase,Raw Materials,Expense,"-₹56,000",Cash,Completed
+13 Nov,Fuel Expenses,Transportation,Expense,"-₹8,000",Cash,Completed
+12 Nov,Advance Payment Received,Sales,Income,"+₹133,000",Cheque,Pending
+12 Nov,Rental Income,Other Income,Income,"+₹19,000",Cash,Completed
+12 Nov,Stationery Purchase,Office Expenses,Expense,"-₹11,000",Cash,Completed
+11 Nov,Product Sales - Retail,Sales,Income,"+₹92,500",Cheque,Completed
+11 Nov,Material Purchase - Supplier B,Raw Materials,Expense,"-₹17,000",Cheque,Completed
+11 Nov,Material Purchase - Supplier A,Raw Materials,Expense,"-₹13,500",Cheque,Completed
+10 Nov,Customer Payment - ABC Corp,Sales,Income,"+₹21,500",Cash,Completed
+10 Nov,Sales Revenue - Store,Sales,Income,"+₹5,500",NEFT/RTGS,Completed
+09 Nov,Material Purchase - Supplier B,Raw Materials,Expense,"-₹13,000",Bank Transfer,Completed
+09 Nov,Courier Charges,Transportation,Expense,"-₹6,500",UPI,Completed
+09 Nov,Equipment Purchase,Office Expenses,Expense,"-₹10,000",Cash,Completed
+09 Nov,Audit Fees,Professional Fees,Expense,"-₹20,000",Bank Transfer,Completed
+09 Nov,TDS Payment,Taxes,Expense,"-₹41,000",Bank Transfer,Completed
+08 Nov,Social Media Marketing,Marketing,Expense,"-₹31,500",Card,Completed
+08 Nov,Subscription Payment,Other,Expense,-₹500,Bank Transfer,Completed
+06 Nov,Promotional Material,Marketing,Expense,"-₹18,000",UPI,Completed
+05 Nov,Customer Payment - ABC Corp,Sales,Income,"+₹20,500",Cash,Pending
+05 Nov,Health Insurance Premium,Insurance,Expense,"-₹25,500",Online Payment,Completed
+05 Nov,Subscription Payment,Other,Expense,"-₹3,500",Bank Transfer,Completed
+03 Nov,Property Tax,Taxes,Expense,"-₹20,000",Bank Transfer,Completed
+02 Nov,Customer Payment - XYZ Ltd,Sales,Income,"+₹100,000",NEFT/RTGS,Completed
+02 Nov,Service Payment - Client A,Sales,Income,"+₹75,500",UPI,Completed
+02 Nov,Miscellaneous Expense,Other,Expense,"-₹8,500",Bank Transfer,Completed
+01 Nov,Refund Received,Other Income,Income,"+₹8,500",Bank Transfer,Completed
+01 Nov,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹38,000",Cheque,Completed
+01 Nov,Maintenance Charges,Utilities,Expense,"-₹9,500",UPI,Pending
+31 Oct,Professional Services,Professional Fees,Expense,"-₹24,500",Bank Transfer,Completed
+28 Oct,Service Payment - Client A,Sales,Income,"+₹41,500",Bank Transfer,Completed
+28 Oct,Water Bill,Utilities,Expense,"-₹9,500",UPI,Completed
+28 Oct,Fuel Expenses,Transportation,Expense,"-₹16,500",Cash,Completed
+28 Oct,GST Payment,Taxes,Expense,"-₹57,500",Bank Transfer,Completed
+27 Oct,Customer Payment - XYZ Ltd,Sales,Income,"+₹16,500",Cash,Completed
+27 Oct,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹48,000",Cheque,Completed
+27 Oct,Office Supplies,Office Expenses,Expense,"-₹20,000",Card,Completed
+26 Oct,Customer Payment - XYZ Ltd,Sales,Income,"+₹11,500",Cheque,Completed
+26 Oct,Courier Charges,Transportation,Expense,"-₹19,000",Card,Completed
+25 Oct,Worker Wages,Salaries,Expense,"-₹111,000",Cash,Processing
+25 Oct,Courier Charges,Transportation,Expense,"-₹18,000",UPI,Completed
+24 Oct,Customer Payment - ABC Corp,Sales,Income,"+₹111,500",NEFT/RTGS,Completed
+24 Oct,Subscription Payment,Other,Expense,"-₹7,000",Cash,Completed
+23 Oct,Penalty Payment,Other,Expense,"-₹9,500",Bank Transfer,Completed
+22 Oct,Health Insurance Premium,Insurance,Expense,"-₹24,000",Bank Transfer,Completed
+21 Oct,Advance Payment Received,Sales,Income,"+₹29,000",Bank Transfer,Completed
+21 Oct,Legal Consultation,Professional Fees,Expense,"-₹17,000",Cheque,Pending
+21 Oct,GST Payment,Taxes,Expense,"-₹66,000",Bank Transfer,Completed
+20 Oct,Gas Bill,Utilities,Expense,"-₹7,500",Online Payment,Completed
+20 Oct,Marketing Campaign,Marketing,Expense,"-₹9,000",Bank Transfer,Completed
+19 Oct,Customer Payment - ABC Corp,Sales,Income,"+₹125,500",Bank Transfer,Completed
+19 Oct,Electricity Bill Payment,Utilities,Expense,"-₹12,500",Bank Transfer,Completed
+19 Oct,Transport & Logistics,Transportation,Expense,"-₹22,500",Cash,Processing
+18 Oct,Product Sales - Retail,Sales,Income,"+₹22,500",NEFT/RTGS,Completed
+18 Oct,Customer Payment - XYZ Ltd,Sales,Income,"+₹133,500",Bank Transfer,Completed
+18 Oct,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹33,500",Cash,Completed
+18 Oct,Transport & Logistics,Transportation,Expense,"-₹7,500",Cash,Completed
+18 Oct,Social Media Marketing,Marketing,Expense,"-₹28,500",Card,Completed
+17 Oct,Order Payment - INV1019,Sales,Income,"+₹95,500",UPI,Completed
+17 Oct,Raw Material Payment,Raw Materials,Expense,"-₹66,000",Bank Transfer,Completed
+17 Oct,Material Purchase - Supplier B,Raw Materials,Expense,"-₹72,500",Cheque,Completed
+16 Oct,Material Purchase - Supplier B,Raw Materials,Expense,"-₹27,500",Cash,Completed
+16 Oct,Fuel Expenses,Transportation,Expense,"-₹21,500",Cash,Completed
+15 Oct,Internet & Phone Bill,Utilities,Expense,"-₹7,000",Bank Transfer,Completed
+15 Oct,Transport & Logistics,Transportation,Expense,"-₹14,500",UPI,Completed
+14 Oct,Customer Payment - XYZ Ltd,Sales,Income,"+₹39,000",UPI,Completed
+14 Oct,Commission Received,Other Income,Income,"+₹4,000",UPI,Completed
+14 Oct,Subscription Payment,Other,Expense,"-₹10,000",Bank Transfer,Completed
+11 Oct,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹58,500",Bank Transfer,Completed
+11 Oct,Raw Material Payment,Raw Materials,Expense,"-₹51,500",Cheque,Completed
+10 Oct,Online Sales Payment,Sales,Income,"+₹132,500",Cash,Completed
+10 Oct,Material Purchase - Supplier A,Raw Materials,Expense,"-₹78,000",Cheque,Completed
+10 Oct,Marketing Campaign,Marketing,Expense,"-₹15,000",Card,Pending
+09 Oct,Furniture Purchase,Office Expenses,Expense,"-₹17,000",Card,Completed
+07 Oct,Rental Income,Other Income,Income,"+₹8,500",Cash,Completed
+07 Oct,Promotional Material,Marketing,Expense,"-₹20,500",UPI,Completed
+07 Oct,Income Tax Payment,Taxes,Expense,"-₹41,000",Bank Transfer,Completed
+06 Oct,Warehouse Rent,Rent,Expense,"-₹33,000",Cheque,Completed
+06 Oct,Courier Charges,Transportation,Expense,"-₹9,000",UPI,Completed
+06 Oct,Stationery Purchase,Office Expenses,Expense,"-₹15,000",Cash,Pending
+05 Oct,Customer Payment - ABC Corp,Sales,Income,"+₹131,500",Cash,Completed
+05 Oct,Sales Revenue - Store,Sales,Income,"+₹71,000",Cash,Completed
+05 Oct,Refund Received,Other Income,Income,"+₹17,000",UPI,Completed
+05 Oct,Printing & Photocopying,Office Expenses,Expense,"-₹14,000",Cash,Completed
+05 Oct,Bank Charges,Other,Expense,"-₹8,000",Card,Completed
+04 Oct,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹65,500",Cash,Completed
+04 Oct,Material Purchase - Supplier A,Raw Materials,Expense,"-₹26,500",Cash,Completed
+04 Oct,Penalty Payment,Other,Expense,"-₹1,000",Cash,Completed
+03 Oct,Advance Payment Received,Sales,Income,"+₹105,500",Cheque,Processing
+03 Oct,Bank Interest Received,Interest,Income,"+₹4,000",Bank Transfer,Completed
+03 Oct,Equipment Loan EMI,Loan Repayment,Expense,"-₹43,000",Auto Debit,Completed
+02 Oct,Service Payment - Client A,Sales,Income,"+₹8,000",Cash,Completed
+01 Oct,Office Supplies,Office Expenses,Expense,"-₹12,500",UPI,Completed
+30 Sep,Discount Received,Other Income,Income,"+₹23,500",Bank Transfer,Completed
+27 Sep,Product Sales - Wholesale,Sales,Income,"+₹13,500",NEFT/RTGS,Completed
+27 Sep,Subscription Payment,Other,Expense,"-₹4,000",Cash,Completed
+26 Sep,Sales Revenue - Store,Sales,Income,"+₹74,000",Cheque,Completed
+26 Sep,Customer Payment - ABC Corp,Sales,Income,"+₹9,000",Cheque,Completed
+25 Sep,Inventory Purchase,Raw Materials,Expense,"-₹13,500",Cash,Completed
+25 Sep,Promotional Material,Marketing,Expense,"-₹18,000",Bank Transfer,Completed
+25 Sep,Business Loan EMI,Loan Repayment,Expense,"-₹58,500",Bank Transfer,Completed
+24 Sep,Advance Payment Received,Sales,Income,"+₹13,000",NEFT/RTGS,Completed
+24 Sep,Order Payment - INV7643,Sales,Income,"+₹14,500",UPI,Completed
+24 Sep,Vehicle Maintenance,Transportation,Expense,"-₹7,000",Card,Completed
+24 Sep,Equipment Purchase,Office Expenses,Expense,"-₹17,000",Card,Pending
+22 Sep,Miscellaneous Income,Other Income,Income,"+₹22,000",Cash,Completed
+22 Sep,Inventory Purchase,Raw Materials,Expense,"-₹75,500",Cash,Completed
+22 Sep,TDS Payment,Taxes,Expense,"-₹19,500",Online Payment,Completed
+21 Sep,Property Tax,Taxes,Expense,"-₹40,000",Online Payment,Completed
+19 Sep,Bank Interest Received,Interest,Income,"+₹4,000",Bank Transfer,Completed
+19 Sep,Internet & Phone Bill,Utilities,Expense,"-₹13,000",Online Payment,Completed
+19 Sep,Furniture Purchase,Office Expenses,Expense,"-₹19,000",UPI,Completed
+19 Sep,Subscription Payment,Other,Expense,"-₹6,500",Cash,Completed
+18 Sep,Consultant Payment,Professional Fees,Expense,"-₹10,000",Cheque,Completed
+17 Sep,Customer Payment - ABC Corp,Sales,Income,"+₹60,000",Cheque,Completed
+17 Sep,Customer Payment - XYZ Ltd,Sales,Income,"+₹117,500",Bank Transfer,Completed
+17 Sep,Social Media Marketing,Marketing,Expense,"-₹9,000",Card,Completed
+16 Sep,License Renewal,Other,Expense,"-₹2,000",Card,Completed
+16 Sep,License Renewal,Other,Expense,"-₹7,500",Card,Completed
+15 Sep,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹64,500",Bank Transfer,Completed
+14 Sep,Sales Revenue - Store,Sales,Income,"+₹146,000",UPI,Completed
+14 Sep,Refund Received,Other Income,Income,"+₹8,500",Bank Transfer,Completed
+14 Sep,Office Rent Payment,Rent,Expense,"-₹26,000",Bank Transfer,Completed
+14 Sep,Internet & Phone Bill,Utilities,Expense,"-₹7,000",Online Payment,Completed
+14 Sep,Vehicle Maintenance,Transportation,Expense,"-₹14,000",Cash,Completed
+13 Sep,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹66,500",Bank Transfer,Completed
+13 Sep,Raw Material Payment,Raw Materials,Expense,"-₹26,000",Cheque,Completed
+13 Sep,Advertisement Expenses,Marketing,Expense,"-₹25,500",UPI,Completed
+12 Sep,Service Payment - Client A,Sales,Income,"+₹81,000",Cash,Completed
+12 Sep,TDS Payment,Taxes,Expense,"-₹71,500",Bank Transfer,Completed
+11 Sep,Material Purchase - Supplier B,Raw Materials,Expense,"-₹40,500",Cheque,Completed
+11 Sep,Vehicle Maintenance,Transportation,Expense,"-₹13,000",Cash,Completed
+10 Sep,Vehicle Maintenance,Transportation,Expense,"-₹18,500",Card,Completed
+09 Sep,Material Purchase - Supplier B,Raw Materials,Expense,"-₹10,500",Bank Transfer,Completed
+09 Sep,Electricity Bill Payment,Utilities,Expense,"-₹12,000",UPI,Processing
+08 Sep,Customer Payment - XYZ Ltd,Sales,Income,"+₹113,500",UPI,Completed
+08 Sep,Transport & Logistics,Transportation,Expense,"-₹6,000",UPI,Completed
+08 Sep,Delivery Charges,Transportation,Expense,"-₹17,500",UPI,Completed
+07 Sep,Product Sales - Wholesale,Sales,Income,"+₹60,000",Cheque,Completed
+07 Sep,Business Insurance Premium,Insurance,Expense,"-₹19,000",Bank Transfer,Completed
+06 Sep,Inventory Purchase,Raw Materials,Expense,"-₹50,000",Cheque,Completed
+06 Sep,Maintenance Charges,Utilities,Expense,"-₹7,500",Online Payment,Completed
+06 Sep,Equipment Purchase,Office Expenses,Expense,"-₹6,000",Cash,Completed
+05 Sep,Advance Payment Received,Sales,Income,"+₹45,500",Cheque,Completed
+05 Sep,Material Purchase - Supplier A,Raw Materials,Expense,"-₹18,500",Cash,Completed
+04 Sep,Vehicle Maintenance,Transportation,Expense,"-₹19,500",Cash,Completed
+04 Sep,Printing & Photocopying,Office Expenses,Expense,"-₹16,000",Cash,Completed
+02 Sep,Sales Revenue - Store,Sales,Income,"+₹102,500",Bank Transfer,Completed
+02 Sep,Customer Payment - ABC Corp,Sales,Income,"+₹146,000",Cheque,Completed
+02 Sep,Salary Disbursement,Salaries,Expense,"-₹84,500",Bank Transfer,Completed
+02 Sep,Social Media Marketing,Marketing,Expense,"-₹20,000",Card,Completed
+01 Sep,Product Sales - Retail,Sales,Income,"+₹40,500",Bank Transfer,Completed
+01 Sep,Inventory Purchase,Raw Materials,Expense,"-₹24,000",Cash,Processing
+01 Sep,Courier Charges,Transportation,Expense,"-₹21,500",UPI,Completed
+01 Sep,Stationery Purchase,Office Expenses,Expense,"-₹10,000",Cash,Completed
+01 Sep,Accountant Fees,Professional Fees,Expense,"-₹42,500",Cheque,Completed
+01 Sep,Penalty Payment,Other,Expense,"-₹3,000",Card,Completed
+30 Aug,Online Sales Payment,Sales,Income,"+₹52,500",Cheque,Completed
+30 Aug,Refund Received,Other Income,Income,"+₹15,500",UPI,Completed
+30 Aug,Maintenance Charges,Utilities,Expense,"-₹8,000",UPI,Completed
+30 Aug,Fuel Expenses,Transportation,Expense,"-₹22,000",Card,Completed
+30 Aug,Promotional Material,Marketing,Expense,"-₹31,500",UPI,Completed
+29 Aug,Product Sales - Retail,Sales,Income,"+₹102,000",Bank Transfer,Completed
+28 Aug,Order Payment - INV9759,Sales,Income,"+₹22,500",Cash,Completed
+28 Aug,Electricity Bill Payment,Utilities,Expense,"-₹6,500",Bank Transfer,Completed
+27 Aug,Shop Rent,Rent,Expense,"-₹26,500",Cheque,Completed
+26 Aug,Online Sales Payment,Sales,Income,"+₹148,500",Bank Transfer,Completed
+26 Aug,Website Maintenance,Marketing,Expense,"-₹26,500",Bank Transfer,Completed
+25 Aug,Advertisement Expenses,Marketing,Expense,"-₹31,500",Bank Transfer,Completed
+25 Aug,Subscription Payment,Other,Expense,"-₹9,000",Bank Transfer,Completed
+24 Aug,Transport & Logistics,Transportation,Expense,"-₹15,500",UPI,Completed
+24 Aug,Professional Services,Professional Fees,Expense,"-₹21,000",Cheque,Completed
+24 Aug,License Renewal,Other,Expense,"-₹6,000",Bank Transfer,Completed
+23 Aug,Professional Tax,Taxes,Expense,"-₹62,500",Bank Transfer,Completed
+22 Aug,Product Sales - Wholesale,Sales,Income,"+₹143,000",Cheque,Completed
+22 Aug,Savings Account Interest,Interest,Income,"+₹1,500",Bank Transfer,Processing
+21 Aug,Product Sales - Wholesale,Sales,Income,"+₹76,500",Cheque,Completed
+21 Aug,Product Sales - Wholesale,Sales,Income,"+₹92,000",Cash,Completed
+20 Aug,Vehicle Maintenance,Transportation,Expense,"-₹23,500",Cash,Completed
+20 Aug,Office Supplies,Office Expenses,Expense,"-₹18,500",Cash,Completed
+19 Aug,Inventory Purchase,Raw Materials,Expense,"-₹23,500",Bank Transfer,Completed
+19 Aug,Fuel Expenses,Transportation,Expense,"-₹5,500",UPI,Completed
+18 Aug,Online Sales Payment,Sales,Income,"+₹91,000",Cash,Completed
+17 Aug,Sales Revenue - Store,Sales,Income,"+₹11,000",NEFT/RTGS,Completed
+17 Aug,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹64,500",Cheque,Completed
+17 Aug,Fuel Expenses,Transportation,Expense,"-₹20,000",UPI,Completed
+16 Aug,Material Purchase - Supplier B,Raw Materials,Expense,"-₹28,000",Cheque,Completed
+16 Aug,Furniture Purchase,Office Expenses,Expense,"-₹13,000",UPI,Completed
+16 Aug,Printing & Photocopying,Office Expenses,Expense,"-₹14,500",Cash,Completed
+15 Aug,Refund Received,Other Income,Income,"+₹16,000",Cash,Completed
+14 Aug,Customer Payment - ABC Corp,Sales,Income,"+₹11,000",Cheque,Completed
+14 Aug,Inventory Purchase,Raw Materials,Expense,"-₹36,500",Bank Transfer,Completed
+14 Aug,Water Bill,Utilities,Expense,"-₹2,500",Bank Transfer,Completed
+13 Aug,Salary Disbursement,Salaries,Expense,"-₹141,500",Cash,Completed
+12 Aug,Advance Payment Received,Sales,Income,"+₹14,000",Cheque,Processing
+12 Aug,Material Purchase - Supplier B,Raw Materials,Expense,"-₹56,000",Bank Transfer,Completed
+12 Aug,Stationery Purchase,Office Expenses,Expense,"-₹11,000",Card,Completed
+12 Aug,Property Insurance,Insurance,Expense,"-₹17,000",Online Payment,Completed
+11 Aug,Gas Bill,Utilities,Expense,"-₹7,500",Online Payment,Completed
+10 Aug,Product Sales - Wholesale,Sales,Income,"+₹75,500",Cheque,Completed
+10 Aug,Printing & Photocopying,Office Expenses,Expense,"-₹13,500",Card,Completed
+10 Aug,Miscellaneous Expense,Other,Expense,"-₹4,000",Cash,Processing
+10 Aug,License Renewal,Other,Expense,"-₹6,500",Card,Completed
+09 Aug,Advance Payment Received,Sales,Income,"+₹144,000",Cheque,Completed
+09 Aug,GST Payment,Taxes,Expense,"-₹27,500",Bank Transfer,Completed
+09 Aug,GST Payment,Taxes,Expense,"-₹27,000",Bank Transfer,Processing
+08 Aug,Material Purchase - Supplier B,Raw Materials,Expense,"-₹79,500",Cheque,Completed
+08 Aug,Material Purchase - Supplier B,Raw Materials,Expense,"-₹49,000",Cash,Completed
+08 Aug,Vehicle Loan Payment,Loan Repayment,Expense,"-₹29,500",Auto Debit,Completed
+07 Aug,Service Payment - Client A,Sales,Income,"+₹77,000",NEFT/RTGS,Completed
+05 Aug,Service Payment - Client A,Sales,Income,"+₹28,500",NEFT/RTGS,Completed
+05 Aug,Promotional Material,Marketing,Expense,"-₹13,000",Bank Transfer,Completed
+04 Aug,Miscellaneous Income,Other Income,Income,"+₹1,500",Cash,Completed
+04 Aug,Legal Consultation,Professional Fees,Expense,"-₹39,000",Bank Transfer,Completed
+03 Aug,Raw Material Payment,Raw Materials,Expense,"-₹23,000",Bank Transfer,Completed
+03 Aug,Fuel Expenses,Transportation,Expense,"-₹1,500",Cash,Completed
+03 Aug,Courier Charges,Transportation,Expense,"-₹21,500",UPI,Completed
+02 Aug,Inventory Purchase,Raw Materials,Expense,"-₹49,500",Bank Transfer,Completed
+02 Aug,Courier Charges,Transportation,Expense,"-₹13,000",Card,Completed
+01 Aug,Inventory Purchase,Raw Materials,Expense,"-₹64,000",Cheque,Completed
+01 Aug,Subscription Payment,Other,Expense,"-₹1,500",Bank Transfer,Completed
+31 Jul,Service Payment - Client B,Sales,Income,"+₹142,500",Cash,Completed
+31 Jul,Material Purchase - Supplier A,Raw Materials,Expense,"-₹50,500",Cheque,Completed
+31 Jul,Maintenance Charges,Utilities,Expense,"-₹9,000",Online Payment,Completed
+30 Jul,Service Payment - Client B,Sales,Income,"+₹145,000",Cheque,Pending
+30 Jul,Gas Bill,Utilities,Expense,"-₹10,000",Online Payment,Completed
+29 Jul,Sales Revenue - Store,Sales,Income,"+₹17,000",UPI,Completed
+29 Jul,Income Tax Payment,Taxes,Expense,"-₹71,500",Online Payment,Completed
+28 Jul,Product Sales - Wholesale,Sales,Income,"+₹23,500",Bank Transfer,Completed
+27 Jul,Savings Account Interest,Interest,Income,"+₹5,000",Bank Transfer,Completed
+26 Jul,Material Purchase - Supplier B,Raw Materials,Expense,"-₹52,000",Cheque,Completed
+26 Jul,Material Purchase - Supplier B,Raw Materials,Expense,"-₹57,000",Bank Transfer,Completed
+26 Jul,Audit Fees,Professional Fees,Expense,"-₹50,000",Bank Transfer,Completed
+26 Jul,Penalty Payment,Other,Expense,"-₹6,500",Bank Transfer,Completed
+25 Jul,Online Sales Payment,Sales,Income,"+₹62,000",UPI,Completed
+25 Jul,Material Purchase - Supplier B,Raw Materials,Expense,"-₹29,500",Bank Transfer,Completed
+25 Jul,Vehicle Maintenance,Transportation,Expense,"-₹21,000",UPI,Completed
+25 Jul,Website Maintenance,Marketing,Expense,"-₹34,500",Bank Transfer,Completed
+24 Jul,Online Sales Payment,Sales,Income,"+₹113,000",NEFT/RTGS,Completed
+23 Jul,Material Purchase - Supplier B,Raw Materials,Expense,"-₹39,500",Bank Transfer,Completed
+23 Jul,Vehicle Maintenance,Transportation,Expense,"-₹18,000",Cash,Completed
+23 Jul,Health Insurance Premium,Insurance,Expense,"-₹19,500",Bank Transfer,Completed
+22 Jul,Product Sales - Wholesale,Sales,Income,"+₹52,000",Cheque,Completed
+22 Jul,Printing & Photocopying,Office Expenses,Expense,"-₹10,500",UPI,Pending
+21 Jul,Product Sales - Wholesale,Sales,Income,"+₹116,500",Cash,Completed
+21 Jul,Promotional Material,Marketing,Expense,"-₹35,000",Card,Completed
+20 Jul,Material Purchase - Supplier B,Raw Materials,Expense,"-₹63,500",Cash,Completed
+20 Jul,Social Media Marketing,Marketing,Expense,"-₹5,500",Card,Completed
+19 Jul,Bank Charges,Other,Expense,"-₹1,500",Bank Transfer,Completed
+18 Jul,Rental Income,Other Income,Income,"+₹19,000",UPI,Completed
+18 Jul,Staff Wages Payment,Salaries,Expense,"-₹83,000",Bank Transfer,Completed
+18 Jul,Premises Rent,Rent,Expense,"-₹45,000",Bank Transfer,Completed
+18 Jul,Transport & Logistics,Transportation,Expense,"-₹14,000",Cash,Completed
+18 Jul,Stationery Purchase,Office Expenses,Expense,"-₹9,000",Card,Completed
+17 Jul,Material Purchase - Supplier B,Raw Materials,Expense,"-₹42,500",Cash,Processing
+17 Jul,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹26,500",Cheque,Completed
+16 Jul,Sales Revenue - Store,Sales,Income,"+₹86,000",Cash,Completed
+16 Jul,Order Payment - INV2278,Sales,Income,"+₹105,500",Cheque,Completed
+16 Jul,Commission Received,Other Income,Income,"+₹5,000",Bank Transfer,Completed
+16 Jul,Stationery Purchase,Office Expenses,Expense,"-₹17,000",Card,Completed
+15 Jul,Fuel Expenses,Transportation,Expense,"-₹9,000",Card,Completed
+14 Jul,Product Sales - Retail,Sales,Income,"+₹100,000",NEFT/RTGS,Completed
+14 Jul,Product Sales - Wholesale,Sales,Income,"+₹6,500",Cheque,Completed
+14 Jul,Advertisement Expenses,Marketing,Expense,"-₹19,000",UPI,Completed
+14 Jul,Property Tax,Taxes,Expense,"-₹74,500",Bank Transfer,Completed
+13 Jul,Raw Material Payment,Raw Materials,Expense,"-₹51,500",Cash,Completed
+13 Jul,Maintenance Charges,Utilities,Expense,"-₹2,000",Online Payment,Completed
+13 Jul,Fuel Expenses,Transportation,Expense,"-₹24,500",Cash,Completed
+12 Jul,Discount Received,Other Income,Income,"+₹20,500",Cash,Completed
+12 Jul,Property Tax,Taxes,Expense,"-₹49,500",Bank Transfer,Completed
+10 Jul,Furniture Purchase,Office Expenses,Expense,"-₹8,000",Cash,Completed
+10 Jul,Equipment Loan EMI,Loan Repayment,Expense,"-₹46,500",Auto Debit,Pending
+08 Jul,Customer Payment - XYZ Ltd,Sales,Income,"+₹30,500",Cheque,Completed
+07 Jul,Service Payment - Client B,Sales,Income,"+₹104,500",NEFT/RTGS,Completed
+05 Jul,Equipment Purchase,Office Expenses,Expense,"-₹5,500",UPI,Completed
+05 Jul,License Renewal,Other,Expense,"-₹5,000",Bank Transfer,Completed
+05 Jul,Subscription Payment,Other,Expense,"-₹9,500",Cash,Completed
+04 Jul,Material Purchase - Supplier B,Raw Materials,Expense,"-₹48,500",Bank Transfer,Completed
+04 Jul,Courier Charges,Transportation,Expense,"-₹17,500",Cash,Pending
+04 Jul,Accountant Fees,Professional Fees,Expense,"-₹26,000",Bank Transfer,Completed
+03 Jul,Courier Charges,Transportation,Expense,"-₹8,000",UPI,Completed
+03 Jul,Transport & Logistics,Transportation,Expense,"-₹21,500",UPI,Completed
+03 Jul,Miscellaneous Expense,Other,Expense,"-₹3,500",Cash,Completed
+01 Jul,Order Payment - INV5249,Sales,Income,"+₹16,000",Cash,Completed
+01 Jul,Electricity Bill Payment,Utilities,Expense,"-₹3,000",Bank Transfer,Completed
+30 Jun,Online Sales Payment,Sales,Income,"+₹64,000",Cheque,Completed
+30 Jun,Courier Charges,Transportation,Expense,"-₹18,500",UPI,Completed
+30 Jun,TDS Payment,Taxes,Expense,"-₹63,500",Online Payment,Completed
+29 Jun,Promotional Material,Marketing,Expense,"-₹34,500",Bank Transfer,Pending
+29 Jun,License Renewal,Other,Expense,"-₹6,000",Card,Completed
+28 Jun,Water Bill,Utilities,Expense,"-₹14,000",Bank Transfer,Completed
+28 Jun,GST Payment,Taxes,Expense,"-₹36,000",Bank Transfer,Completed
+27 Jun,Delivery Charges,Transportation,Expense,"-₹10,000",UPI,Completed
+27 Jun,Property Tax,Taxes,Expense,"-₹41,500",Online Payment,Completed
+26 Jun,Customer Payment - ABC Corp,Sales,Income,"+₹115,500",UPI,Completed
+26 Jun,Material Purchase - Supplier A,Raw Materials,Expense,"-₹40,000",Cash,Completed
+26 Jun,Material Purchase - Supplier B,Raw Materials,Expense,"-₹24,000",Cheque,Completed
+26 Jun,Vehicle Insurance,Insurance,Expense,"-₹16,000",Online Payment,Completed
+25 Jun,Service Payment - Client A,Sales,Income,"+₹148,000",Cheque,Completed
+25 Jun,Customer Payment - XYZ Ltd,Sales,Income,"+₹48,500",Cheque,Completed
+25 Jun,Transport & Logistics,Transportation,Expense,"-₹4,500",Cash,Completed
+25 Jun,Legal Consultation,Professional Fees,Expense,"-₹37,000",Bank Transfer,Completed
+24 Jun,Subscription Payment,Other,Expense,"-₹5,500",Card,Completed
+23 Jun,Sales Revenue - Store,Sales,Income,"+₹18,000",Cash,Pending
+23 Jun,Premises Rent,Rent,Expense,"-₹38,000",Bank Transfer,Completed
+23 Jun,Vehicle Maintenance,Transportation,Expense,"-₹12,500",UPI,Completed
+23 Jun,Subscription Payment,Other,Expense,"-₹4,000",Bank Transfer,Completed
+22 Jun,Service Payment - Client B,Sales,Income,"+₹38,000",Cheque,Completed
+22 Jun,Material Purchase - Supplier A,Raw Materials,Expense,"-₹72,000",Bank Transfer,Completed
+21 Jun,Rental Income,Other Income,Income,"+₹18,000",Bank Transfer,Completed
+21 Jun,Inventory Purchase,Raw Materials,Expense,"-₹19,000",Cheque,Completed
+21 Jun,Stationery Purchase,Office Expenses,Expense,"-₹8,000",Cash,Completed
+20 Jun,Staff Wages Payment,Salaries,Expense,"-₹95,500",Bank Transfer,Completed
+20 Jun,Maintenance Charges,Utilities,Expense,"-₹10,000",UPI,Completed
+19 Jun,Sales Revenue - Store,Sales,Income,"+₹34,000",Bank Transfer,Completed
+19 Jun,Office Supplies,Office Expenses,Expense,"-₹20,000",Cash,Completed
+19 Jun,Promotional Material,Marketing,Expense,"-₹18,500",Bank Transfer,Completed
+19 Jun,Equipment Loan EMI,Loan Repayment,Expense,"-₹32,500",Bank Transfer,Processing
+18 Jun,Material Purchase - Supplier A,Raw Materials,Expense,"-₹65,500",Cheque,Completed
+17 Jun,Service Payment - Client B,Sales,Income,"+₹139,500",Bank Transfer,Completed
+16 Jun,Online Sales Payment,Sales,Income,"+₹93,000",Cheque,Completed
+16 Jun,Maintenance Charges,Utilities,Expense,"-₹7,000",UPI,Completed
+14 Jun,Material Purchase - Supplier A,Raw Materials,Expense,"-₹57,000",Bank Transfer,Completed
+14 Jun,License Renewal,Other,Expense,"-₹6,500",Bank Transfer,Completed
+13 Jun,Order Payment - INV2940,Sales,Income,"+₹27,500",Bank Transfer,Completed
+12 Jun,Material Purchase - Supplier A,Raw Materials,Expense,"-₹21,000",Cheque,Completed
+12 Jun,Bank Charges,Other,Expense,-₹500,Card,Completed
+11 Jun,Service Payment - Client A,Sales,Income,"+₹58,500",Cash,Completed
+11 Jun,Service Payment - Client A,Sales,Income,"+₹84,000",Bank Transfer,Completed
+11 Jun,Rental Income,Other Income,Income,"+₹22,500",Cash,Completed
+11 Jun,Fuel Expenses,Transportation,Expense,"-₹18,000",Card,Completed
+11 Jun,Furniture Purchase,Office Expenses,Expense,"-₹15,000",Card,Completed
+10 Jun,Service Payment - Client A,Sales,Income,"+₹137,000",UPI,Completed
+09 Jun,Miscellaneous Income,Other Income,Income,"+₹5,500",Cash,Completed
+09 Jun,Material Purchase - Supplier B,Raw Materials,Expense,"-₹72,000",Cash,Completed
+09 Jun,Maintenance Charges,Utilities,Expense,"-₹7,000",Online Payment,Completed
+09 Jun,Printing & Photocopying,Office Expenses,Expense,"-₹16,500",Cash,Completed
+08 Jun,Raw Material Payment,Raw Materials,Expense,"-₹57,500",Cheque,Completed
+08 Jun,Promotional Material,Marketing,Expense,"-₹22,500",UPI,Pending
+07 Jun,Service Payment - Client B,Sales,Income,"+₹61,500",Cheque,Pending
+06 Jun,Fixed Deposit Interest,Interest,Income,"+₹4,500",Bank Transfer,Completed
+06 Jun,Courier Charges,Transportation,Expense,"-₹15,500",Card,Completed
+05 Jun,Social Media Marketing,Marketing,Expense,"-₹19,000",Bank Transfer,Pending
+05 Jun,Consultant Payment,Professional Fees,Expense,"-₹25,500",Cheque,Completed
+04 Jun,Courier Charges,Transportation,Expense,"-₹8,000",Card,Completed
+04 Jun,Equipment Purchase,Office Expenses,Expense,"-₹7,500",Cash,Completed
+02 Jun,Transport & Logistics,Transportation,Expense,"-₹23,500",Card,Completed
+01 Jun,Order Payment - INV6994,Sales,Income,"+₹149,000",NEFT/RTGS,Completed
+01 Jun,Material Purchase - Supplier B,Raw Materials,Expense,"-₹79,000",Bank Transfer,Completed
+31 May,Advance Payment Received,Sales,Income,"+₹140,500",UPI,Completed
+31 May,Order Payment - INV7695,Sales,Income,"+₹130,000",Cash,Completed
+31 May,Fuel Expenses,Transportation,Expense,"-₹13,500",Cash,Pending
+31 May,Penalty Payment,Other,Expense,"-₹3,500",Card,Completed
+30 May,Service Payment - Client B,Sales,Income,"+₹53,000",Cash,Completed
+30 May,Customer Payment - XYZ Ltd,Sales,Income,"+₹38,500",UPI,Completed
+30 May,Water Bill,Utilities,Expense,"-₹12,000",Online Payment,Completed
+30 May,Vehicle Insurance,Insurance,Expense,"-₹20,000",Bank Transfer,Completed
+29 May,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹76,500",Cheque,Completed
+28 May,Raw Material Payment,Raw Materials,Expense,"-₹34,000",Bank Transfer,Completed
+28 May,Equipment Purchase,Office Expenses,Expense,"-₹4,000",UPI,Completed
+26 May,Order Payment - INV1134,Sales,Income,"+₹20,500",UPI,Processing
+26 May,Delivery Charges,Transportation,Expense,"-₹7,000",Cash,Completed
+26 May,Fuel Expenses,Transportation,Expense,"-₹17,500",UPI,Completed
+26 May,Equipment Purchase,Office Expenses,Expense,"-₹17,500",Cash,Completed
+25 May,Raw Material Payment,Raw Materials,Expense,"-₹56,500",Cash,Completed
+25 May,Transport & Logistics,Transportation,Expense,"-₹16,500",Cash,Completed
+25 May,Advertisement Expenses,Marketing,Expense,"-₹9,000",Bank Transfer,Completed
+25 May,Legal Consultation,Professional Fees,Expense,"-₹38,000",Cheque,Completed
+25 May,Miscellaneous Expense,Other,Expense,"-₹6,000",Cash,Completed
+24 May,Maintenance Charges,Utilities,Expense,"-₹3,500",Bank Transfer,Completed
+22 May,Product Sales - Retail,Sales,Income,"+₹127,500",Cheque,Completed
+22 May,Rental Income,Other Income,Income,"+₹19,000",Bank Transfer,Completed
+21 May,Vehicle Loan Payment,Loan Repayment,Expense,"-₹26,500",Auto Debit,Completed
+20 May,Professional Tax,Taxes,Expense,"-₹29,500",Online Payment,Completed
+19 May,Bank Interest Received,Interest,Income,"+₹3,500",Bank Transfer,Completed
+19 May,Inventory Purchase,Raw Materials,Expense,"-₹70,000",Cheque,Completed
+19 May,Employee Salary - May 2024,Salaries,Expense,"-₹125,500",Cash,Completed
+19 May,Vehicle Maintenance,Transportation,Expense,"-₹1,500",Cash,Completed
+19 May,Equipment Purchase,Office Expenses,Expense,"-₹16,000",Cash,Completed
+18 May,Printing & Photocopying,Office Expenses,Expense,"-₹4,000",Cash,Completed
+18 May,Advertisement Expenses,Marketing,Expense,"-₹23,500",UPI,Completed
+17 May,Online Sales Payment,Sales,Income,"+₹16,000",UPI,Completed
+17 May,Material Purchase - Supplier A,Raw Materials,Expense,"-₹72,000",Bank Transfer,Completed
+17 May,TDS Payment,Taxes,Expense,"-₹53,500",Online Payment,Completed
+16 May,Service Payment - Client B,Sales,Income,"+₹67,000",Cash,Completed
+16 May,Refund Received,Other Income,Income,"+₹25,000",Bank Transfer,Completed
+15 May,Material Purchase - Supplier B,Raw Materials,Expense,"-₹64,000",Cash,Completed
+13 May,Refund Received,Other Income,Income,"+₹18,500",Bank Transfer,Completed
+12 May,Order Payment - INV9334,Sales,Income,"+₹144,000",Cheque,Completed
+12 May,Customer Payment - XYZ Ltd,Sales,Income,"+₹6,500",UPI,Completed
+12 May,Water Bill,Utilities,Expense,"-₹4,500",Bank Transfer,Completed
+12 May,Fuel Expenses,Transportation,Expense,"-₹9,500",UPI,Completed
+11 May,Raw Material Payment,Raw Materials,Expense,"-₹35,500",Cheque,Completed
+11 May,Maintenance Charges,Utilities,Expense,"-₹13,000",Bank Transfer,Completed
+11 May,Vehicle Maintenance,Transportation,Expense,"-₹16,000",Cash,Completed
+11 May,Penalty Payment,Other,Expense,"-₹5,500",Card,Completed
+11 May,Miscellaneous Expense,Other,Expense,"-₹4,500",Cash,Completed
+10 May,Material Purchase - Supplier A,Raw Materials,Expense,"-₹40,000",Cash,Completed
+10 May,Equipment Purchase,Office Expenses,Expense,"-₹10,500",Cash,Completed
+10 May,Professional Tax,Taxes,Expense,"-₹26,500",Bank Transfer,Completed
+09 May,Customer Payment - XYZ Ltd,Sales,Income,"+₹10,000",UPI,Completed
+09 May,Miscellaneous Expense,Other,Expense,"-₹3,500",Card,Pending
+07 May,Online Sales Payment,Sales,Income,"+₹85,500",NEFT/RTGS,Completed
+06 May,Customer Payment - ABC Corp,Sales,Income,"+₹16,500",Bank Transfer,Completed
+06 May,Warehouse Rent,Rent,Expense,"-₹49,500",Cheque,Completed
+06 May,Consultant Payment,Professional Fees,Expense,"-₹15,500",Cheque,Completed
+05 May,Customer Payment - XYZ Ltd,Sales,Income,"+₹90,000",Cash,Completed
+05 May,Advertisement Expenses,Marketing,Expense,"-₹17,000",Bank Transfer,Completed
+04 May,Material Purchase - Supplier A,Raw Materials,Expense,"-₹28,500",Cheque,Completed
+04 May,Social Media Marketing,Marketing,Expense,"-₹24,500",Bank Transfer,Completed
+03 May,Raw Material Payment,Raw Materials,Expense,"-₹20,500",Cheque,Completed
+01 May,Product Sales - Retail,Sales,Income,"+₹42,500",Cheque,Completed
+01 May,Delivery Charges,Transportation,Expense,"-₹22,500",Card,Completed
+30 Apr,Product Sales - Wholesale,Sales,Income,"+₹84,500",Cheque,Completed
+30 Apr,Refund Received,Other Income,Income,"+₹2,000",Bank Transfer,Completed
+30 Apr,Commission Received,Other Income,Income,"+₹21,500",UPI,Completed
+29 Apr,Sales Revenue - Store,Sales,Income,"+₹89,000",NEFT/RTGS,Completed
+28 Apr,Service Payment - Client A,Sales,Income,"+₹25,000",NEFT/RTGS,Completed
+28 Apr,Product Sales - Wholesale,Sales,Income,"+₹71,500",UPI,Completed
+28 Apr,Product Sales - Retail,Sales,Income,"+₹73,500",Cheque,Completed
+27 Apr,Material Purchase - Supplier A,Raw Materials,Expense,"-₹18,000",Cheque,Completed
+27 Apr,Consultant Payment,Professional Fees,Expense,"-₹16,000",Bank Transfer,Completed
+26 Apr,Internet & Phone Bill,Utilities,Expense,"-₹12,000",UPI,Completed
+26 Apr,Marketing Campaign,Marketing,Expense,"-₹29,000",Card,Completed
+25 Apr,Furniture Purchase,Office Expenses,Expense,"-₹2,500",Cash,Completed
+24 Apr,Miscellaneous Income,Other Income,Income,"+₹5,500",Bank Transfer,Completed
+24 Apr,Material Purchase - Supplier B,Raw Materials,Expense,"-₹17,000",Bank Transfer,Completed
+23 Apr,Material Purchase - Supplier B,Raw Materials,Expense,"-₹24,500",Cheque,Completed
+23 Apr,Penalty Payment,Other,Expense,"-₹4,500",Bank Transfer,Completed
+22 Apr,Service Payment - Client B,Sales,Income,"+₹31,000",Bank Transfer,Completed
+22 Apr,Bank Interest Received,Interest,Income,"+₹3,500",Bank Transfer,Processing
+21 Apr,Customer Payment - XYZ Ltd,Sales,Income,"+₹69,000",Cash,Completed
+20 Apr,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹43,000",Cash,Completed
+20 Apr,Furniture Purchase,Office Expenses,Expense,"-₹18,500",UPI,Processing
+20 Apr,Marketing Campaign,Marketing,Expense,"-₹10,500",Bank Transfer,Completed
+19 Apr,Service Payment - Client A,Sales,Income,"+₹135,500",Bank Transfer,Pending
+19 Apr,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹73,500",Bank Transfer,Completed
+18 Apr,Product Sales - Retail,Sales,Income,"+₹123,500",NEFT/RTGS,Completed
+18 Apr,Material Purchase - Supplier B,Raw Materials,Expense,"-₹24,500",Cheque,Completed
+18 Apr,Inventory Purchase,Raw Materials,Expense,"-₹36,500",Bank Transfer,Completed
+18 Apr,Office Supplies,Office Expenses,Expense,"-₹2,000",Cash,Completed
+17 Apr,Product Sales - Wholesale,Sales,Income,"+₹77,500",Bank Transfer,Completed
+17 Apr,Employee Salary - Apr 2024,Salaries,Expense,"-₹133,000",Bank Transfer,Completed
+17 Apr,Transport & Logistics,Transportation,Expense,"-₹10,000",Cash,Completed
+17 Apr,License Renewal,Other,Expense,"-₹8,000",Bank Transfer,Completed
+16 Apr,Property Insurance,Insurance,Expense,"-₹20,500",Online Payment,Completed
+15 Apr,Service Payment - Client A,Sales,Income,"+₹12,500",Cheque,Completed
+15 Apr,Material Purchase - Supplier A,Raw Materials,Expense,"-₹79,000",Cheque,Pending
+15 Apr,Bank Charges,Other,Expense,"-₹8,500",Card,Completed
+12 Apr,TDS Payment,Taxes,Expense,"-₹55,000",Online Payment,Completed
+11 Apr,Internet & Phone Bill,Utilities,Expense,"-₹14,500",Online Payment,Completed
+11 Apr,Delivery Charges,Transportation,Expense,"-₹12,500",Card,Completed
+10 Apr,Internet & Phone Bill,Utilities,Expense,"-₹7,000",Bank Transfer,Processing
+09 Apr,Delivery Charges,Transportation,Expense,"-₹20,500",Card,Completed
+08 Apr,Delivery Charges,Transportation,Expense,"-₹13,500",UPI,Completed
+08 Apr,Delivery Charges,Transportation,Expense,"-₹23,500",Card,Completed
+08 Apr,License Renewal,Other,Expense,"-₹1,500",Bank Transfer,Completed
+07 Apr,Inventory Purchase,Raw Materials,Expense,"-₹18,500",Cash,Completed
+07 Apr,Internet & Phone Bill,Utilities,Expense,"-₹9,000",Bank Transfer,Completed
+07 Apr,Advertisement Expenses,Marketing,Expense,"-₹28,000",UPI,Completed
+06 Apr,Customer Payment - ABC Corp,Sales,Income,"+₹62,000",Bank Transfer,Completed
+06 Apr,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹34,000",Cheque,Pending
+06 Apr,Office Rent Payment,Rent,Expense,"-₹47,500",Bank Transfer,Pending
+06 Apr,Office Supplies,Office Expenses,Expense,"-₹13,500",Card,Completed
+06 Apr,Marketing Campaign,Marketing,Expense,"-₹29,000",Card,Completed
+06 Apr,Bank Charges,Other,Expense,"-₹5,000",Bank Transfer,Completed
+05 Apr,Customer Payment - XYZ Ltd,Sales,Income,"+₹82,500",NEFT/RTGS,Completed
+05 Apr,Office Supplies,Office Expenses,Expense,"-₹3,500",UPI,Completed
+05 Apr,Audit Fees,Professional Fees,Expense,"-₹11,500",Bank Transfer,Completed
+04 Apr,Sales Revenue - Store,Sales,Income,"+₹71,000",NEFT/RTGS,Completed
+04 Apr,Vehicle Loan Payment,Loan Repayment,Expense,"-₹24,000",Bank Transfer,Completed
+03 Apr,Delivery Charges,Transportation,Expense,"-₹4,500",Cash,Completed
+03 Apr,Property Tax,Taxes,Expense,"-₹36,500",Online Payment,Completed
+02 Apr,Delivery Charges,Transportation,Expense,"-₹18,000",UPI,Completed
+02 Apr,Income Tax Payment,Taxes,Expense,"-₹26,500",Bank Transfer,Completed
+01 Apr,Online Sales Payment,Sales,Income,"+₹137,500",Cheque,Completed
+01 Apr,Delivery Charges,Transportation,Expense,"-₹24,500",Cash,Completed
+31 Mar,Customer Payment - XYZ Ltd,Sales,Income,"+₹88,000",NEFT/RTGS,Completed
+31 Mar,Water Bill,Utilities,Expense,"-₹12,500",Online Payment,Completed
+31 Mar,Furniture Purchase,Office Expenses,Expense,"-₹4,000",UPI,Completed
+31 Mar,Miscellaneous Expense,Other,Expense,"-₹1,000",Card,Completed
+30 Mar,Promotional Material,Marketing,Expense,"-₹20,000",UPI,Completed
+30 Mar,Bank Charges,Other,Expense,"-₹3,500",Bank Transfer,Completed
+30 Mar,Miscellaneous Expense,Other,Expense,"-₹2,500",Card,Completed
+29 Mar,Printing & Photocopying,Office Expenses,Expense,"-₹8,000",UPI,Completed
+28 Mar,Commission Received,Other Income,Income,"+₹13,500",Cash,Completed
+28 Mar,Raw Material Payment,Raw Materials,Expense,"-₹71,500",Bank Transfer,Completed
+28 Mar,Raw Material Payment,Raw Materials,Expense,"-₹73,500",Bank Transfer,Completed
+28 Mar,Gas Bill,Utilities,Expense,"-₹3,000",Bank Transfer,Completed
+28 Mar,Subscription Payment,Other,Expense,"-₹1,000",Cash,Completed
+24 Mar,Service Payment - Client B,Sales,Income,"+₹78,000",UPI,Completed
+23 Mar,Commission Received,Other Income,Income,"+₹4,500",UPI,Pending
+22 Mar,Advance Payment Received,Sales,Income,"+₹21,500",Cash,Completed
+22 Mar,Customer Payment - ABC Corp,Sales,Income,"+₹144,500",Cash,Pending
+22 Mar,Electricity Bill Payment,Utilities,Expense,"-₹9,000",Bank Transfer,Completed
+21 Mar,Order Payment - INV5247,Sales,Income,"+₹132,000",Cheque,Completed
+20 Mar,Customer Payment - XYZ Ltd,Sales,Income,"+₹43,500",UPI,Completed
+20 Mar,Promotional Material,Marketing,Expense,"-₹6,500",Bank Transfer,Completed
+20 Mar,GST Payment,Taxes,Expense,"-₹37,000",Online Payment,Completed
+18 Mar,Service Payment - Client B,Sales,Income,"+₹29,000",Cash,Completed
+18 Mar,Material Purchase - Supplier A,Raw Materials,Expense,"-₹50,500",Cash,Completed
+18 Mar,Advertisement Expenses,Marketing,Expense,"-₹23,000",UPI,Completed
+17 Mar,Product Sales - Retail,Sales,Income,"+₹26,000",UPI,Completed
+17 Mar,Accountant Fees,Professional Fees,Expense,"-₹25,000",Cheque,Completed
+17 Mar,Subscription Payment,Other,Expense,"-₹9,500",Card,Completed
+16 Mar,Product Sales - Wholesale,Sales,Income,"+₹10,500",UPI,Completed
+16 Mar,Vehicle Maintenance,Transportation,Expense,"-₹16,000",Cash,Completed
+16 Mar,Furniture Purchase,Office Expenses,Expense,"-₹14,000",Card,Completed
+15 Mar,Water Bill,Utilities,Expense,"-₹5,500",Bank Transfer,Completed
+14 Mar,Commission Received,Other Income,Income,"+₹23,500",Cash,Completed
+14 Mar,Vehicle Maintenance,Transportation,Expense,"-₹5,500",Cash,Completed
+13 Mar,Customer Payment - XYZ Ltd,Sales,Income,"+₹54,000",Cash,Completed
+13 Mar,Social Media Marketing,Marketing,Expense,"-₹31,000",Card,Completed
+12 Mar,Product Sales - Retail,Sales,Income,"+₹14,500",Bank Transfer,Completed
+12 Mar,Material Purchase - Supplier A,Raw Materials,Expense,"-₹19,000",Bank Transfer,Completed
+11 Mar,Material Purchase - Supplier B,Raw Materials,Expense,"-₹36,500",Cheque,Completed
+11 Mar,Courier Charges,Transportation,Expense,"-₹1,500",UPI,Completed
+10 Mar,Inventory Purchase,Raw Materials,Expense,"-₹61,000",Cash,Pending
+10 Mar,Property Tax,Taxes,Expense,"-₹62,000",Online Payment,Completed
+09 Mar,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹27,500",Cheque,Completed
+09 Mar,Salary Disbursement,Salaries,Expense,"-₹97,500",Bank Transfer,Completed
+08 Mar,Product Sales - Retail,Sales,Income,"+₹96,500",Bank Transfer,Completed
+08 Mar,Shop Rent,Rent,Expense,"-₹33,000",Cheque,Completed
+08 Mar,Stationery Purchase,Office Expenses,Expense,"-₹3,500",Card,Completed
+08 Mar,Professional Services,Professional Fees,Expense,"-₹27,500",Cheque,Completed
+07 Mar,Inventory Purchase,Raw Materials,Expense,"-₹46,500",Cheque,Completed
+05 Mar,Customer Payment - XYZ Ltd,Sales,Income,"+₹145,000",NEFT/RTGS,Completed
+05 Mar,Material Purchase - Supplier B,Raw Materials,Expense,"-₹62,500",Bank Transfer,Completed
+05 Mar,Vehicle Maintenance,Transportation,Expense,"-₹4,000",Card,Completed
+04 Mar,Order Payment - INV7031,Sales,Income,"+₹91,000",Cash,Completed
+04 Mar,Courier Charges,Transportation,Expense,"-₹17,000",Cash,Completed
+04 Mar,Equipment Purchase,Office Expenses,Expense,"-₹18,500",Cash,Completed
+04 Mar,TDS Payment,Taxes,Expense,"-₹30,000",Online Payment,Completed
+04 Mar,Working Capital Loan,Loan Repayment,Expense,"-₹26,500",Bank Transfer,Completed
+03 Mar,Online Sales Payment,Sales,Income,"+₹45,000",Cheque,Completed
+03 Mar,Fixed Deposit Interest,Interest,Income,"+₹3,000",Bank Transfer,Completed
+02 Mar,Inventory Purchase,Raw Materials,Expense,"-₹49,500",Bank Transfer,Completed
+02 Mar,Delivery Charges,Transportation,Expense,"-₹22,000",Card,Pending
+01 Mar,Delivery Charges,Transportation,Expense,"-₹10,500",Card,Completed
+01 Mar,Courier Charges,Transportation,Expense,"-₹14,000",UPI,Pending
+01 Mar,Health Insurance Premium,Insurance,Expense,"-₹19,500",Bank Transfer,Completed
+29 Feb,Bank Interest Received,Interest,Income,"+₹3,500",Bank Transfer,Completed
+28 Feb,Social Media Marketing,Marketing,Expense,"-₹25,000",Bank Transfer,Completed
+27 Feb,Online Sales Payment,Sales,Income,"+₹38,000",Bank Transfer,Completed
+27 Feb,Inventory Purchase,Raw Materials,Expense,"-₹80,000",Bank Transfer,Completed
+27 Feb,Furniture Purchase,Office Expenses,Expense,"-₹9,000",UPI,Completed
+27 Feb,Vehicle Insurance,Insurance,Expense,"-₹11,000",Bank Transfer,Completed
+26 Feb,Customer Payment - XYZ Ltd,Sales,Income,"+₹22,000",UPI,Completed
+26 Feb,Service Payment - Client A,Sales,Income,"+₹7,500",NEFT/RTGS,Completed
+26 Feb,Service Payment - Client B,Sales,Income,"+₹22,000",UPI,Pending
+26 Feb,Commission Received,Other Income,Income,"+₹9,500",Cash,Completed
+26 Feb,GST Payment,Taxes,Expense,"-₹71,000",Online Payment,Completed
+25 Feb,Material Purchase - Supplier A,Raw Materials,Expense,"-₹22,000",Cheque,Completed
+23 Feb,Equipment Purchase,Office Expenses,Expense,"-₹5,000",Card,Completed
+22 Feb,Service Payment - Client A,Sales,Income,"+₹10,500",UPI,Completed
+22 Feb,Material Purchase - Supplier A,Raw Materials,Expense,"-₹33,500",Cash,Completed
+22 Feb,Courier Charges,Transportation,Expense,"-₹20,000",Card,Completed
+21 Feb,Audit Fees,Professional Fees,Expense,"-₹35,500",Bank Transfer,Completed
+20 Feb,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹79,500",Bank Transfer,Completed
+20 Feb,Social Media Marketing,Marketing,Expense,"-₹15,000",Bank Transfer,Completed
+20 Feb,Legal Consultation,Professional Fees,Expense,"-₹23,500",Bank Transfer,Pending
+18 Feb,Advance Payment Received,Sales,Income,"+₹118,500",Bank Transfer,Completed
+17 Feb,Internet & Phone Bill,Utilities,Expense,"-₹5,500",Bank Transfer,Completed
+17 Feb,Gas Bill,Utilities,Expense,"-₹13,000",Bank Transfer,Completed
+16 Feb,Warehouse Rent,Rent,Expense,"-₹49,000",Cheque,Completed
+16 Feb,Income Tax Payment,Taxes,Expense,"-₹54,500",Bank Transfer,Completed
+16 Feb,TDS Payment,Taxes,Expense,"-₹59,500",Bank Transfer,Completed
+16 Feb,License Renewal,Other,Expense,"-₹9,000",Cash,Completed
+14 Feb,Service Payment - Client B,Sales,Income,"+₹26,500",Bank Transfer,Completed
+14 Feb,Rental Income,Other Income,Income,"+₹12,500",Cash,Completed
+14 Feb,Inventory Purchase,Raw Materials,Expense,"-₹51,000",Bank Transfer,Completed
+14 Feb,Material Purchase - Supplier B,Raw Materials,Expense,"-₹13,500",Bank Transfer,Completed
+14 Feb,Equipment Purchase,Office Expenses,Expense,"-₹2,500",UPI,Completed
+14 Feb,Office Supplies,Office Expenses,Expense,"-₹16,500",Card,Completed
+13 Feb,Advance Payment Received,Sales,Income,"+₹137,000",Cheque,Completed
+13 Feb,Customer Payment - XYZ Ltd,Sales,Income,"+₹63,000",UPI,Completed
+13 Feb,Courier Charges,Transportation,Expense,"-₹21,500",Cash,Completed
+12 Feb,Salary Disbursement,Salaries,Expense,"-₹93,000",Bank Transfer,Completed
+12 Feb,Transport & Logistics,Transportation,Expense,"-₹14,500",UPI,Completed
+12 Feb,Subscription Payment,Other,Expense,"-₹4,500",Cash,Completed
+11 Feb,Courier Charges,Transportation,Expense,"-₹25,000",Card,Completed
+11 Feb,Equipment Loan EMI,Loan Repayment,Expense,"-₹45,000",Auto Debit,Completed
+10 Feb,Raw Material Payment,Raw Materials,Expense,"-₹67,000",Cheque,Completed
+10 Feb,Furniture Purchase,Office Expenses,Expense,"-₹7,500",Cash,Completed
+10 Feb,Bank Charges,Other,Expense,"-₹10,000",Card,Completed
+09 Feb,Courier Charges,Transportation,Expense,"-₹14,000",Card,Completed
+08 Feb,Electricity Bill Payment,Utilities,Expense,"-₹11,000",Online Payment,Completed
+08 Feb,Delivery Charges,Transportation,Expense,"-₹24,000",Cash,Completed
+07 Feb,Service Payment - Client A,Sales,Income,"+₹83,500",NEFT/RTGS,Completed
+07 Feb,Raw Material Payment,Raw Materials,Expense,"-₹47,500",Bank Transfer,Completed
+07 Feb,Courier Charges,Transportation,Expense,"-₹4,000",UPI,Completed
+07 Feb,Delivery Charges,Transportation,Expense,"-₹21,500",Card,Completed
+07 Feb,Social Media Marketing,Marketing,Expense,"-₹13,500",Card,Completed
+06 Feb,Customer Payment - ABC Corp,Sales,Income,"+₹129,500",UPI,Completed
+06 Feb,Advance Payment Received,Sales,Income,"+₹48,500",Bank Transfer,Completed
+06 Feb,License Renewal,Other,Expense,"-₹7,000",Bank Transfer,Completed
+05 Feb,Customer Payment - XYZ Ltd,Sales,Income,"+₹22,000",NEFT/RTGS,Completed
+05 Feb,Material Purchase - Supplier A,Raw Materials,Expense,"-₹49,500",Cash,Completed
+04 Feb,Refund Received,Other Income,Income,"+₹6,500",Cash,Completed
+04 Feb,Penalty Payment,Other,Expense,"-₹1,500",Card,Completed
+03 Feb,Service Payment - Client A,Sales,Income,"+₹67,000",Cash,Completed
+02 Feb,Service Payment - Client B,Sales,Income,"+₹35,500",Bank Transfer,Completed
+02 Feb,Promotional Material,Marketing,Expense,"-₹18,500",UPI,Completed
+01 Feb,Inventory Purchase,Raw Materials,Expense,"-₹55,000",Cheque,Completed
+01 Feb,Internet & Phone Bill,Utilities,Expense,"-₹7,500",Online Payment,Completed
+31 Jan,Material Purchase - Supplier B,Raw Materials,Expense,"-₹72,000",Cheque,Completed
+31 Jan,Delivery Charges,Transportation,Expense,"-₹19,500",Card,Completed
+30 Jan,Service Payment - Client A,Sales,Income,"+₹132,000",Cheque,Completed
+30 Jan,Order Payment - INV8671,Sales,Income,"+₹44,000",NEFT/RTGS,Completed
+30 Jan,Vehicle Maintenance,Transportation,Expense,"-₹19,000",Cash,Completed
+30 Jan,Stationery Purchase,Office Expenses,Expense,"-₹5,500",UPI,Completed
+29 Jan,Customer Payment - ABC Corp,Sales,Income,"+₹110,500",Cash,Completed
+29 Jan,Inventory Purchase,Raw Materials,Expense,"-₹42,000",Cash,Completed
+29 Jan,Promotional Material,Marketing,Expense,"-₹26,500",Card,Completed
+29 Jan,Income Tax Payment,Taxes,Expense,"-₹40,000",Bank Transfer,Pending
+28 Jan,Delivery Charges,Transportation,Expense,"-₹16,500",UPI,Completed
+27 Jan,Transport & Logistics,Transportation,Expense,"-₹14,000",UPI,Pending
+27 Jan,Fuel Expenses,Transportation,Expense,"-₹15,000",UPI,Completed
+26 Jan,Sales Revenue - Store,Sales,Income,"+₹8,000",NEFT/RTGS,Completed
+26 Jan,Sales Revenue - Store,Sales,Income,"+₹85,500",Cash,Completed
+26 Jan,Inventory Purchase,Raw Materials,Expense,"-₹66,000",Cheque,Completed
+26 Jan,Premises Rent,Rent,Expense,"-₹37,000",Bank Transfer,Completed
+25 Jan,Order Payment - INV5144,Sales,Income,"+₹81,500",Bank Transfer,Completed
+24 Jan,Refund Received,Other Income,Income,"+₹17,000",Cash,Completed
+24 Jan,Printing & Photocopying,Office Expenses,Expense,"-₹11,000",Card,Completed
+24 Jan,Property Tax,Taxes,Expense,"-₹43,000",Bank Transfer,Completed
+24 Jan,Subscription Payment,Other,Expense,"-₹2,000",Bank Transfer,Completed
+23 Jan,Bank Interest Received,Interest,Income,"+₹4,000",Bank Transfer,Completed
+23 Jan,TDS Payment,Taxes,Expense,"-₹16,500",Bank Transfer,Completed
+22 Jan,Accountant Fees,Professional Fees,Expense,"-₹45,500",Bank Transfer,Completed
+21 Jan,Order Payment - INV3790,Sales,Income,"+₹53,000",Bank Transfer,Completed
+21 Jan,Service Payment - Client A,Sales,Income,"+₹49,000",Cheque,Completed
+21 Jan,Material Purchase - Supplier B,Raw Materials,Expense,"-₹12,500",Bank Transfer,Completed
+21 Jan,Gas Bill,Utilities,Expense,"-₹3,500",UPI,Completed
+21 Jan,Vehicle Insurance,Insurance,Expense,"-₹21,000",Bank Transfer,Completed
+21 Jan,Equipment Loan EMI,Loan Repayment,Expense,"-₹39,000",Bank Transfer,Completed
+19 Jan,Product Sales - Wholesale,Sales,Income,"+₹12,000",Cash,Completed
+18 Jan,Gas Bill,Utilities,Expense,"-₹11,500",Online Payment,Completed
+18 Jan,Courier Charges,Transportation,Expense,"-₹21,500",Card,Completed
+17 Jan,Rental Income,Other Income,Income,"+₹14,000",Cash,Completed
+17 Jan,Inventory Purchase,Raw Materials,Expense,"-₹28,000",Bank Transfer,Processing
+17 Jan,Employee Salary - Jan 2024,Salaries,Expense,"-₹118,000",Cash,Pending
+17 Jan,Website Maintenance,Marketing,Expense,"-₹24,500",UPI,Completed
+16 Jan,Service Payment - Client A,Sales,Income,"+₹64,500",Cheque,Completed
+15 Jan,Bank Charges,Other,Expense,"-₹1,000",Cash,Completed
+13 Jan,Service Payment - Client A,Sales,Income,"+₹29,500",NEFT/RTGS,Completed
+13 Jan,Internet & Phone Bill,Utilities,Expense,"-₹5,000",Online Payment,Completed
+13 Jan,Penalty Payment,Other,Expense,"-₹1,000",Bank Transfer,Completed
+12 Jan,Stationery Purchase,Office Expenses,Expense,"-₹9,500",Cash,Completed
+12 Jan,Website Maintenance,Marketing,Expense,"-₹19,500",Bank Transfer,Completed
+11 Jan,Stock Purchase - Wholesale,Raw Materials,Expense,"-₹20,500",Cheque,Completed
+11 Jan,Material Purchase - Supplier A,Raw Materials,Expense,"-₹48,500",Cheque,Completed
+11 Jan,Vehicle Maintenance,Transportation,Expense,"-₹5,000",Cash,Completed
+11 Jan,Stationery Purchase,Office Expenses,Expense,"-₹7,500",UPI,Completed
+09 Jan,Miscellaneous Income,Other Income,Income,"+₹20,000",UPI,Pending
+09 Jan,Raw Material Payment,Raw Materials,Expense,"-₹24,000",Cash,Completed
+09 Jan,License Renewal,Other,Expense,"-₹6,500",Card,Completed
+08 Jan,Product Sales - Wholesale,Sales,Income,"+₹83,500",Bank Transfer,Completed
+08 Jan,Printing & Photocopying,Office Expenses,Expense,"-₹18,500",Cash,Completed
+07 Jan,Order Payment - INV1441,Sales,Income,"+₹68,000",Cash,Completed
+07 Jan,Material Purchase - Supplier B,Raw Materials,Expense,"-₹10,000",Cash,Completed
+05 Jan,Internet & Phone Bill,Utilities,Expense,"-₹14,000",Bank Transfer,Processing
+05 Jan,Fuel Expenses,Transportation,Expense,"-₹24,000",Cash,Completed
+04 Jan,Order Payment - INV8045,Sales,Income,"+₹129,500",Cheque,Completed
+02 Jan,Accountant Fees,Professional Fees,Expense,"-₹34,000",Cheque,Processing
+02 Jan,Penalty Payment,Other,Expense,"-₹5,000",Card,Pending
+01 Jan,Sales Revenue - Store,Sales,Income,"+₹102,000",NEFT/RTGS,Completed
+01 Jan,Inventory Purchase,Raw Materials,Expense,"-₹14,500",Cash,Completed
+01 Jan,Promotional Material,Marketing,Expense,"-₹29,000",Bank Transfer,Completed

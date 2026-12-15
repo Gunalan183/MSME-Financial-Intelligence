@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+
+# Environment & secrets
+.env
+*.local
+
+# Database & runtime data
+backend/data/*.db
+backend/data/*.db-*
+backend/uploads/
+backend/trained_models/
+ml/models/*.joblib
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log

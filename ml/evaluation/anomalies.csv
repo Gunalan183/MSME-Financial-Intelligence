@@ -1,0 +1,40 @@
+date,description,category,type,amount,method,status,anomaly_score,reason
+2024-11-24,Staff Wages Payment,Salaries,expense,148500.0,Bank Transfer,Completed,0.6735,unusual for its income/expense type; weekend transaction
+2024-08-22,Savings Account Interest,Interest,income,1500.0,Bank Transfer,Processing,0.6503,statistical outlier (isolation score)
+2024-08-13,Salary Disbursement,Salaries,expense,141500.0,Cash,Completed,0.646,unusual for its income/expense type
+2024-12-01,Salary Disbursement,Salaries,expense,116000.0,Bank Transfer,Completed,0.6446,unusual for its income/expense type; weekend transaction
+2024-08-04,Miscellaneous Income,Other Income,income,1500.0,Cash,Completed,0.631,weekend transaction
+2024-05-19,Employee Salary - May 2024,Salaries,expense,125500.0,Cash,Completed,0.6285,unusual for its income/expense type; weekend transaction
+2024-04-17,Employee Salary - Apr 2024,Salaries,expense,133000.0,Bank Transfer,Completed,0.6254,unusual for its income/expense type
+2024-12-01,Fixed Deposit Interest,Interest,income,2500.0,Bank Transfer,Processing,0.6232,weekend transaction
+2024-03-31,Miscellaneous Expense,Other,expense,1000.0,Card,Completed,0.6205,weekend transaction
+2024-09-02,Salary Disbursement,Salaries,expense,84500.0,Bank Transfer,Completed,0.6189,unusual for its income/expense type
+2024-04-30,Refund Received,Other Income,income,2000.0,Bank Transfer,Completed,0.6184,statistical outlier (isolation score)
+2024-06-01,Order Payment - INV6994,Sales,income,149000.0,NEFT/RTGS,Completed,0.6127,weekend transaction
+2024-07-27,Savings Account Interest,Interest,income,5000.0,Bank Transfer,Completed,0.6078,weekend transaction
+2024-02-12,Salary Disbursement,Salaries,expense,93000.0,Bank Transfer,Completed,0.6074,unusual for its income/expense type
+2024-01-17,Employee Salary - Jan 2024,Salaries,expense,118000.0,Cash,Pending,0.6061,unusual for its income/expense type
+2024-08-26,Online Sales Payment,Sales,income,148500.0,Bank Transfer,Completed,0.6057,statistical outlier (isolation score)
+2024-09-02,Customer Payment - ABC Corp,Sales,income,146000.0,Cheque,Completed,0.6049,statistical outlier (isolation score)
+2024-04-01,Online Sales Payment,Sales,income,137500.0,Cheque,Completed,0.5976,statistical outlier (isolation score)
+2024-05-19,Vehicle Maintenance,Transportation,expense,1500.0,Cash,Completed,0.5958,weekend transaction
+2024-08-03,Fuel Expenses,Transportation,expense,1500.0,Cash,Completed,0.5955,weekend transaction
+2024-03-11,Courier Charges,Transportation,expense,1500.0,UPI,Completed,0.5946,statistical outlier (isolation score)
+2024-07-31,Service Payment - Client B,Sales,income,142500.0,Cash,Completed,0.5916,statistical outlier (isolation score)
+2024-10-25,Worker Wages,Salaries,expense,111000.0,Cash,Processing,0.5916,unusual for its income/expense type
+2024-03-03,Fixed Deposit Interest,Interest,income,3000.0,Bank Transfer,Completed,0.591,weekend transaction
+2024-11-27,Bank Interest Received,Interest,income,2500.0,Bank Transfer,Completed,0.5903,statistical outlier (isolation score)
+2024-07-29,Income Tax Payment,Taxes,expense,71500.0,Online Payment,Completed,0.5903,unusual for its income/expense type
+2024-07-30,Service Payment - Client B,Sales,income,145000.0,Cheque,Pending,0.5885,statistical outlier (isolation score)
+2024-06-12,Bank Charges,Other,expense,500.0,Card,Completed,0.5869,statistical outlier (isolation score)
+2024-05-31,Advance Payment Received,Sales,income,140500.0,UPI,Completed,0.5867,statistical outlier (isolation score)
+2024-11-08,Subscription Payment,Other,expense,500.0,Bank Transfer,Completed,0.5857,statistical outlier (isolation score)
+2024-01-15,Bank Charges,Other,expense,1000.0,Cash,Completed,0.5855,statistical outlier (isolation score)
+2024-06-06,Fixed Deposit Interest,Interest,income,4500.0,Bank Transfer,Completed,0.5852,statistical outlier (isolation score)
+2024-06-25,Service Payment - Client A,Sales,income,148000.0,Cheque,Completed,0.5834,statistical outlier (isolation score)
+2024-03-28,Subscription Payment,Other,expense,1000.0,Cash,Completed,0.5812,statistical outlier (isolation score)
+2024-03-09,Salary Disbursement,Salaries,expense,97500.0,Bank Transfer,Completed,0.5799,unusual for its income/expense type; weekend transaction
+2024-02-26,GST Payment,Taxes,expense,71000.0,Online Payment,Completed,0.5777,unusual for its income/expense type
+2024-04-22,Bank Interest Received,Interest,income,3500.0,Bank Transfer,Processing,0.577,statistical outlier (isolation score)
+2024-06-01,Material Purchase - Supplier B,Raw Materials,expense,79000.0,Bank Transfer,Completed,0.5769,unusual for its income/expense type; weekend transaction
+2024-07-14,Property Tax,Taxes,expense,74500.0,Bank Transfer,Completed,0.5767,unusual for its income/expense type; weekend transaction

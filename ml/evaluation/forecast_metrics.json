@@ -1,0 +1,120 @@
+{
+  "income": {
+    "name": "income",
+    "approach": "random_forest",
+    "walk_forward_model": {
+      "mae": 79827.78,
+      "rmse": 110351.02,
+      "mape": 8.3
+    },
+    "walk_forward_baseline": {
+      "mae": 112500.0,
+      "rmse": 133066.71,
+      "mape": 11.29
+    },
+    "beats_baseline": true,
+    "forecast": [
+      {
+        "month": "2025-01",
+        "predicted": 1098298.33
+      },
+      {
+        "month": "2025-02",
+        "predicted": 1099163.89
+      },
+      {
+        "month": "2025-03",
+        "predicted": 1097181.39
+      },
+      {
+        "month": "2025-04",
+        "predicted": 1107731.39
+      },
+      {
+        "month": "2025-05",
+        "predicted": 1114852.22
+      },
+      {
+        "month": "2025-06",
+        "predicted": 1140673.89
+      }
+    ],
+    "model_file": "G:\\Final-year Projects\\MSME Financial Intelligence\\ml\\models\\income_rf.joblib"
+  },
+  "expenses": {
+    "name": "expenses",
+    "approach": "random_forest",
+    "walk_forward_model": {
+      "mae": 172320.0,
+      "rmse": 176546.72,
+      "mape": 14.02
+    },
+    "walk_forward_baseline": {
+      "mae": 241333.33,
+      "rmse": 242343.76,
+      "mape": 19.84
+    },
+    "beats_baseline": true,
+    "forecast": [
+      {
+        "month": "2025-01",
+        "predicted": 1264263.33
+      },
+      {
+        "month": "2025-02",
+        "predicted": 1167992.22
+      },
+      {
+        "month": "2025-03",
+        "predicted": 1162027.78
+      },
+      {
+        "month": "2025-04",
+        "predicted": 1223343.33
+      },
+      {
+        "month": "2025-05",
+        "predicted": 1221466.67
+      },
+      {
+        "month": "2025-06",
+        "predicted": 1227394.44
+      }
+    ],
+    "model_file": "G:\\Final-year Projects\\MSME Financial Intelligence\\ml\\models\\expenses_rf.joblib"
+  },
+  "net_and_balance": {
+    "monthly_net_and_balance": [
+      {
+        "month": "2025-01",
+        "net": -165965.0,
+        "balance": -165965.0
+      },
+      {
+        "month": "2025-02",
+        "net": -68828.33,
+        "balance": -234793.33
+      },
+      {
+        "month": "2025-03",
+        "net": -64846.39,
+        "balance": -299639.72
+      },
+      {
+        "month": "2025-04",
+        "net": -115611.94,
+        "balance": -415251.66
+      },
+      {
+        "month": "2025-05",
+        "net": -106614.45,
+        "balance": -521866.11
+      },
+      {
+        "month": "2025-06",
+        "net": -86720.55,
+        "balance": -608586.66
+      }
+    ]
+  }
+}
