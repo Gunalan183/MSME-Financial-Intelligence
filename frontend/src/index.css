@@ -2,6 +2,7 @@
 
 @theme {
   --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Outfit', system-ui, 'Segoe UI', sans-serif;
 
   --color-navy-950: #101d35;
   --color-navy-900: #172b4d;
@@ -31,6 +32,10 @@ body {
   background: var(--color-app-bg);
   color: var(--color-app-text);
   -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
 }
 
 /* Thin scrollbars for tables/dropdowns */

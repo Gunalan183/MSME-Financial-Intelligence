@@ -36,7 +36,7 @@ export function AIRecommendations({ items = [] }) {
         <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-500 to-brand-600 flex items-center justify-center text-2xl">🤖</div>
         <div>
           <p className="text-[13px] font-semibold text-app-text">FinIntel Assistant</p>
-          <p className="text-[11px] text-app-muted">Rule-based insights from your data</p>
+          <p className="text-[11px] text-app-muted">AI-powered insights from your data</p>
         </div>
       </div>
       {items.length === 0 ? (

@@ -74,25 +74,14 @@ export default function Sidebar({ open, onClose }) {
           })}
         </nav>
 
-        {/* Upgrade card */}
-        <div className="mx-3 mb-3 p-4 rounded-xl bg-gradient-to-br from-navy-800 to-navy-900 border border-white/10">
-          <p className="text-white text-[13px] font-semibold">Upgrade to Pro</p>
-          <p className="text-white/50 text-[11px] mt-1 leading-snug">
-            Unlock advanced insights and integrations.
-          </p>
-          <button className="mt-3 w-full py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white text-xs font-semibold transition-colors">
-            Upgrade now
-          </button>
-        </div>
-
         <div className="border-t border-white/10 p-3">
           <div className="flex items-center gap-3 px-2 py-1.5">
             <div className="w-8 h-8 rounded-full bg-brand-600 flex items-center justify-center text-white text-xs font-bold">
-              {(user?.name || 'U').split(' ').map(w => w[0]).join('').slice(0, 2)}
+              {(user?.full_name || 'U').split(' ').map(w => w[0]).join('').slice(0, 2)}
             </div>
             <div className="flex-1 min-w-0">
-              <p className="text-white text-xs font-medium truncate">{user?.name}</p>
-              <p className="text-white/40 text-[10px] truncate">{business?.name}</p>
+              <p className="text-white text-xs font-medium truncate">{user?.full_name}</p>
+              <p className="text-white/40 text-[10px] truncate">{business?.business_name}</p>
             </div>
             <button onClick={logout} title="Logout" className="p-1.5 rounded-lg text-white/50 hover:text-white hover:bg-white/10">
               <LogOut size={15} />

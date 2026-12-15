@@ -102,22 +102,33 @@ function ProfileDropdown() {
 
 export default function Header({ onMenuClick, onSearch }) {
   const { business } = useAuth();
+  const navigate = useNavigate();
   const [q, setQ] = useState('');
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (q.trim()) {
+      navigate(`/transactions?search=${encodeURIComponent(q.trim())}`);
+    }
+  };
 
   return (
     <header className="h-16 bg-white border-b border-app-border flex items-center gap-4 px-4 sm:px-6 sticky top-0 z-20">
       <button onClick={onMenuClick} className="lg:hidden p-2 rounded-lg text-app-muted hover:bg-app-bg">
         <Menu size={20} />
       </button>
-      <div className="relative flex-1 max-w-md">
+      <form onSubmit={handleSubmit} className="relative flex-1 max-w-md">
         <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-app-muted" />
         <input
           value={q}
-          onChange={(e) => { setQ(e.target.value); onSearch?.(e.target.value); }}
+          onChange={(e) => setQ(e.target.value)}
           placeholder="Search transactions, customers..."
-          className="w-full pl-9 pr-3 py-2 text-sm bg-app-bg border border-app-border rounded-lg outline-none focus:border-brand-500 focus:bg-white transition-colors"
+          className="w-full pl-9 pr-10 py-2 text-sm bg-app-bg border border-app-border rounded-lg outline-none focus:border-brand-500 focus:bg-white transition-colors"
         />
-      </div>
+        <button type="submit" className="absolute right-2 top-1/2 -translate-y-1/2 p-1 rounded-md text-app-muted hover:text-brand-600 hover:bg-brand-50 transition-colors">
+          <Search size={14} />
+        </button>
+      </form>
       <div className="ml-auto flex items-center gap-1">
         <span className="hidden md:inline-flex items-center px-3 py-1.5 rounded-lg bg-blue-50 text-brand-600 text-xs font-semibold mr-2">
           {business?.business_name || business?.name}

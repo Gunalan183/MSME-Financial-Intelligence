@@ -3,6 +3,19 @@ import api from '../services/api';
 
 const AuthContext = createContext(null);
 
+const storeToken = (token, remember = true) => {
+  const store = remember ? localStorage : sessionStorage;
+  store.setItem('msme_token', token);
+  (remember ? sessionStorage : localStorage).removeItem('msme_token');
+};
+
+const clearToken = () => {
+  localStorage.removeItem('msme_token');
+  sessionStorage.removeItem('msme_token');
+};
+
+const hasToken = () => !!(localStorage.getItem('msme_token') || sessionStorage.getItem('msme_token'));
+
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [business, setBusiness] = useState(null);
@@ -16,31 +29,31 @@ export function AuthProvider({ children }) {
     } catch {
       setUser(null);
       setBusiness(null);
-      localStorage.removeItem('msme_token');
+      clearToken();
     } finally {
       setLoading(false);
     }
   };
 
   useEffect(() => {
-    if (localStorage.getItem('msme_token')) loadMe();
+    if (hasToken()) loadMe();
     else setLoading(false);
   }, []);
 
-  const login = async (email, password) => {
+  const login = async (email, password, rememberMe = true) => {
     const { data } = await api.post('/api/auth/login', { email, password });
-    localStorage.setItem('msme_token', data.access_token);
+    storeToken(data.access_token, rememberMe);
     await loadMe();
   };
 
   const register = async (payload) => {
     const { data } = await api.post('/api/auth/register', payload);
-    localStorage.setItem('msme_token', data.access_token);
+    storeToken(data.access_token, true);
     await loadMe();
   };
 
   const logout = () => {
-    localStorage.removeItem('msme_token');
+    clearToken();
     setUser(null);
     setBusiness(null);
   };

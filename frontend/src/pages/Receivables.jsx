@@ -104,7 +104,7 @@ export default function Receivables() {
 
   const filtered = useMemo(() => rows.filter(r =>
     !search || (r.customer_name || '').toLowerCase().includes(search.toLowerCase()) ||
-    r.invoice_number.toLowerCase().includes(search.toLowerCase())), [rows, search]);
+    (r.invoice_number || '').toLowerCase().includes(search.toLowerCase())), [rows, search]);
 
   const totals = useMemo(() => ({
     outstanding: rows.reduce((s, r) => s + Number(r.pending_amount), 0),

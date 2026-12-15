@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Plus, Download, Upload, Pencil, Trash2, FileSpreadsheet } from 'lucide-react';
+import { useSearchParams } from 'react-router-dom';
 import MainLayout from '../components/layout/MainLayout';
 import Card from '../components/common/Card';
 import Button from '../components/common/Button';
@@ -16,13 +17,16 @@ const selectCls = 'px-3 py-2 text-sm border border-app-border rounded-lg bg-whit
 const labelCls = 'block text-xs font-medium text-app-muted mb-1';
 
 export default function Transactions() {
+  const [searchParams] = useSearchParams();
+  const initialSearch = searchParams.get('search') || '';
+
   const [rows, setRows] = useState([]);
   const [total, setTotal] = useState(0);
   const [page, setPage] = useState(1);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-  const [search, setSearch] = useState('');
-  const [debouncedSearch, setDebouncedSearch] = useState('');
+  const [search, setSearch] = useState(initialSearch);
+  const [debouncedSearch, setDebouncedSearch] = useState(initialSearch);
   const [type, setType] = useState('all');
   const [category, setCategory] = useState('all');
   const [categories, setCategories] = useState([]);
@@ -38,6 +42,11 @@ export default function Transactions() {
     const t = setTimeout(() => setDebouncedSearch(search), 350);
     return () => clearTimeout(t);
   }, [search]);
+
+  // Sync debounced search when URL param changes
+  useEffect(() => {
+    setDebouncedSearch(initialSearch);
+  }, [initialSearch]);
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -160,7 +169,7 @@ export default function Transactions() {
                   <tr className="text-left text-[11px] uppercase tracking-wide text-app-muted border-b border-app-border">
                     <th className="pb-2.5 font-medium">Date</th><th className="pb-2.5 font-medium">Description</th>
                     <th className="pb-2.5 font-medium">Category</th><th className="pb-2.5 font-medium">Type</th>
-                    <th className="pb-2.5 font-medium text-right">Amount</th><th className="pb-2.5 font-medium">Method</th>
+                    <th className="pb-2.5 font-medium text-right pr-6">Amount</th><th className="pb-2.5 font-medium">Method</th>
                     <th className="pb-2.5 font-medium">Status</th><th className="pb-2.5 font-medium text-right">Actions</th>
                   </tr>
                 </thead>
@@ -175,7 +184,7 @@ export default function Transactions() {
                           {t.transaction_type === 'income' ? 'Income' : 'Expense'}
                         </span>
                       </td>
-                      <td className={`py-2.5 text-right font-semibold whitespace-nowrap ${t.transaction_type === 'income' ? 'text-success-600' : 'text-danger-500'}`}>
+                      <td className={`py-2.5 text-right font-semibold whitespace-nowrap pr-6 ${t.transaction_type === 'income' ? 'text-success-600' : 'text-danger-500'}`}>
                         {t.transaction_type === 'income' ? '+' : '-'}{inr(Number(t.amount))}
                       </td>
                       <td className="py-2.5 text-app-muted">{t.payment_method}</td>
