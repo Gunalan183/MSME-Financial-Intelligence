@@ -73,6 +73,11 @@ export default function Transactions() {
     transactions.categories().then(setCategories).catch(() => {});
   }, []);
 
+  const handleVoiceCommandSuccess = (result) => {
+    // Refresh transactions data after voice command
+    load();
+  };
+
   const submitTransaction = async (data) => {
     try {
       const payload = {
@@ -139,7 +144,11 @@ export default function Transactions() {
   const totalPages = Math.ceil(total / pageSize);
 
   return (
-    <MainLayout title="Transactions" subtitle="Manage income, expenses and payments">
+    <MainLayout
+      title="Transactions"
+      subtitle="Manage income, expenses and payments"
+      onVoiceCommandSuccess={handleVoiceCommandSuccess}
+    >
       <Card>
         <div className="flex flex-wrap items-center gap-3 mb-4">
           <SearchBar value={search} onChange={setSearch} placeholder="Search transactions..." className="flex-1 min-w-[200px] max-w-xs" />

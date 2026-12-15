@@ -102,6 +102,11 @@ export default function Receivables() {
 
   useEffect(() => { load(); }, [load]);
 
+  const handleVoiceCommandSuccess = (result) => {
+    // Refresh receivables data after voice command
+    load();
+  };
+
   const filtered = useMemo(() => rows.filter(r =>
     !search || (r.customer_name || '').toLowerCase().includes(search.toLowerCase()) ||
     (r.invoice_number || '').toLowerCase().includes(search.toLowerCase())), [rows, search]);
@@ -112,7 +117,11 @@ export default function Receivables() {
   }), [rows]);
 
   return (
-    <MainLayout title="Receivables" subtitle="Track customer outstanding payments">
+    <MainLayout
+      title="Receivables"
+      subtitle="Track customer outstanding payments"
+      onVoiceCommandSuccess={handleVoiceCommandSuccess}
+    >
       <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 mb-4">
         {[
           ['Total Outstanding', inr(totals.outstanding), 'text-app-text'],

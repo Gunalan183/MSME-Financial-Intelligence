@@ -102,6 +102,11 @@ export default function Payables() {
 
   useEffect(() => { load(); }, [load]);
 
+  const handleVoiceCommandSuccess = (result) => {
+    // Refresh payables data after voice command
+    load();
+  };
+
   const filtered = useMemo(() => rows.filter(r =>
     !search || (r.supplier_name || '').toLowerCase().includes(search.toLowerCase()) ||
     (r.reference || '').toLowerCase().includes(search.toLowerCase()) ||
@@ -113,7 +118,11 @@ export default function Payables() {
   }), [rows]);
 
   return (
-    <MainLayout title="Payables" subtitle="Manage supplier payments and bills">
+    <MainLayout
+      title="Payables"
+      subtitle="Manage supplier payments and bills"
+      onVoiceCommandSuccess={handleVoiceCommandSuccess}
+    >
       <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 mb-4">
         {[
           ['Total Payable', inr(totals.outstanding), 'text-app-text'],

@@ -78,8 +78,18 @@ export default function Dashboard() {
   const insightTexts = (ins || []).slice(0, 4).map(i => i.title ? `${i.title}: ${i.explanation}` : i.explanation);
   const recs = (ins || []).slice(0, 3).map(i => i.suggested_action || i.title);
 
+  const handleVoiceCommandSuccess = (result) => {
+    // Refresh dashboard data after voice command
+    setRefreshKey(k => k + 1);
+  };
+
   return (
-    <MainLayout title="MSME Financial Intelligence" subtitle="Analyse. Forecast. Grow." onSearch={undefined}>
+    <MainLayout
+      title="MSME Financial Intelligence"
+      subtitle="Analyse. Forecast. Grow."
+      onSearch={undefined}
+      onVoiceCommandSuccess={handleVoiceCommandSuccess}
+    >
       <div className="flex items-center justify-between mb-4">
         <p className="text-[11px] text-app-muted">Live data from your business records</p>
         <button onClick={() => setRefreshKey(k => k + 1)} className="text-xs font-medium text-brand-600 hover:underline">Refresh</button>

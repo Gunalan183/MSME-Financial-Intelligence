@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Bell, ChevronDown, Menu, Search } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { notificationsApi } from '../../services/data';
+import VoiceCommandButton from '../voice/VoiceCommandButton';
 
 function NotificationsDropdown() {
   const [open, setOpen] = useState(false);
@@ -100,15 +101,22 @@ function ProfileDropdown() {
   );
 }
 
-export default function Header({ onMenuClick, onSearch }) {
+export default function Header({ onMenuClick, onSearch, onVoiceCommand }) {
   const { business } = useAuth();
   const navigate = useNavigate();
   const [q, setQ] = useState('');
+  const [isVoiceListening, setIsVoiceListening] = useState(false);
 
   const handleSubmit = (e) => {
     e.preventDefault();
     if (q.trim()) {
       navigate(`/transactions?search=${encodeURIComponent(q.trim())}`);
+    }
+  };
+
+  const handleVoiceClick = () => {
+    if (onVoiceCommand) {
+      onVoiceCommand();
     }
   };
 
@@ -133,6 +141,10 @@ export default function Header({ onMenuClick, onSearch }) {
         <span className="hidden md:inline-flex items-center px-3 py-1.5 rounded-lg bg-blue-50 text-brand-600 text-xs font-semibold mr-2">
           {business?.business_name || business?.name}
         </span>
+        <VoiceCommandButton
+          onClick={handleVoiceClick}
+          isListening={isVoiceListening}
+        />
         <NotificationsDropdown />
         <ProfileDropdown />
       </div>
