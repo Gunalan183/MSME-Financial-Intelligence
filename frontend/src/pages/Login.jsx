@@ -99,10 +99,6 @@ export default function Login() {
           Don't have an account?{' '}
           <Link to="/register" className="auth-link">Create</Link>
         </p>
-
-        <p className="text-center text-[10px] text-[#aaa] mt-6">
-          Demo credentials: demo@abctraders.in / demo1234
-        </p>
       </div>
 
       {forgotOpen && <ForgotPassword onClose={() => setForgotOpen(false)} />}

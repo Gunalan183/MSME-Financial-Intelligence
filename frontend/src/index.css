@@ -29,7 +29,8 @@ body,
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background: var(--color-app-bg);
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 50%, #dbeafe 100%);
+  background-attachment: fixed;
   color: var(--color-app-text);
   -webkit-font-smoothing: antialiased;
 }
