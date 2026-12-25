@@ -107,7 +107,7 @@ export default function Dashboard() {
     amount: Number(t.amount), status: t.payment_status, rawType: t.transaction_type,
   }));
   const insightTexts = (ins || []).slice(0, 4).map(i => i.title ? `${i.title}: ${i.explanation}` : i.explanation);
-  const recs = (ins || []).slice(0, 3).map(i => i.suggested_action || i.title);
+  const recs = buildRecommendations({ ov, hc, wc, cf });
 
   const handleVoiceCommandSuccess = (result) => {
     // Refresh dashboard data after voice command
@@ -375,4 +375,116 @@ function mapWC(wc) {
     currentLiabilities: wc.current_liabilities, currentRatio: wc.current_ratio,
     status: wc.status,
   };
+}
+
+// Rule-based AI suggestions derived from live dashboard data.
+// Returns up to 4 prioritized, actionable recommendations.
+function buildRecommendations({ ov, hc, wc, cf }) {
+  const recs = [];
+  if (!ov) return recs;
+
+  const revenue = Number(ov.total_revenue) || 0;
+  const expenses = Number(ov.total_expenses) || 0;
+  const net = Number(ov.net_cash_flow) || 0;
+  const receivables = Number(ov.receivables_outstanding) || 0;
+  const payables = Number(ov.payables_outstanding) || 0;
+  const revGrowth = ov.revenue_growth_pct;
+  const expGrowth = ov.expense_growth_pct;
+  const wcValue = Number(wc?.working_capital) || 0;
+  const ratio = Number(wc?.current_ratio) || 0;
+
+  // 1. Cash flow health — highest priority
+  if (net < 0) {
+    recs.push({
+      priority: 1,
+      text: 'Net cash flow is negative — cut non-essential expenses and accelerate receivables collection immediately.',
+    });
+  } else if (revenue > 0 && net / revenue > 0.35) {
+    recs.push({
+      priority: 2,
+      text: 'Strong margins detected — allocate surplus cash flow toward a reserve before large commitments.',
+    });
+  }
+
+  // 2. Receivables pressure
+  if (revenue > 0 && receivables / revenue > 0.35) {
+    recs.push({
+      priority: 1,
+      text: `Receivables are ${Math.round((receivables / revenue) * 100)}% of revenue — follow up on overdue invoices and offer early-payment discounts.`,
+    });
+  } else if (receivables > 0) {
+    recs.push({
+      priority: 3,
+      text: 'Keep receivables collection tight — send payment reminders 3 days before due dates.',
+    });
+  }
+
+  // 3. Expense growth vs revenue growth
+  if (revGrowth != null && expGrowth != null && expGrowth > revGrowth + 5 && expenses > 0) {
+    recs.push({
+      priority: 2,
+      text: `Expenses are growing faster than revenue (${expGrowth >= 0 ? '+' : ''}${expGrowth}% vs ${revGrowth >= 0 ? '+' : ''}${revGrowth}%) — audit top expense categories and renegotiate vendor terms.`,
+    });
+  }
+
+  // 4. Revenue decline
+  if (revGrowth != null && revGrowth < -5) {
+    recs.push({
+      priority: 1,
+      text: `Revenue fell ${Math.abs(revGrowth).toFixed(1)}% — review your sales pipeline, follow up dormant customers, and check for lost accounts.`,
+    });
+  }
+
+  // 5. Working capital / liquidity
+  if (wcValue < 0 || (ratio > 0 && ratio < 1)) {
+    recs.push({
+      priority: 1,
+      text: 'Working capital is tight — prioritize collections, defer discretionary spending, and avoid new credit until the current ratio recovers above 1.0.',
+    });
+  } else if (ratio >= 1.5) {
+    recs.push({
+      priority: 4,
+      text: 'Healthy liquidity — consider deploying idle cash into inventory or growth investments.',
+    });
+  }
+
+  // 6. Payables
+  if (payables > 0 && revenue > 0 && payables / revenue > 0.4) {
+    recs.push({
+      priority: 2,
+      text: 'Payables are high relative to revenue — negotiate extended payment terms with suppliers to improve cash conversion cycle.',
+    });
+  }
+
+  // 7. Health score weak component
+  if (hc?.score != null && hc.score < 60) {
+    const compMap = {
+      liquidity: 'liquidity', profitability: 'profitability',
+      cash_flow_stability: 'cash-flow stability', receivables_management: 'receivables management',
+      debt_payment_management: 'debt payments',
+    };
+    const weak = Object.entries(hc.components || {})
+      .filter(([, v]) => v?.score != null)
+      .sort((a, b) => a[1].score - b[1].score)[0];
+    const weakName = weak ? (compMap[weak[0]] || weak[0]) : null;
+    recs.push({
+      priority: 2,
+      text: weakName
+        ? `Financial health score is ${Math.round(hc.score)}/100 — focus on improving ${weakName.replace(/_/g, ' ')} first.`
+        : `Financial health score is ${Math.round(hc.score)}/100 — address the weakest components to strengthen your position.`,
+    });
+  }
+
+  // Fallback: steady-state encouragement
+  if (recs.length === 0) {
+    recs.push({
+      priority: 3,
+      text: 'Your finances look balanced — keep monthly expenses below 65% of revenue and maintain a 1-month cash buffer.',
+    });
+  }
+
+  return recs
+    .sort((a, b) => a.priority - b.priority)
+    .slice(0, 4)
+    .map(r => r.text);
 }

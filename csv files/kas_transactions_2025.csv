@@ -1,0 +1,81 @@
+Date,Description,Category,Type,Amount,Method,Status
+04-01-2025,Retail Sales - Farm Supplies,Sales,Income,"+₹10,771.00",Cheque,Completed
+04-01-2025,Electricity & Utilities,Utilities,Expense,"-₹2,606.00",UPI,Completed
+05-01-2025,Shop Rent - Monthly,Rent,Expense,"-₹8,680.00",UPI,Completed
+05-01-2025,Labour Charges - Field Workers,Salaries,Expense,"-₹24,834.00",Bank Transfer,Completed
+15-01-2025,Government Tender - Agri Supply,Sales,Income,"+₹1,21,097.00",UPI,Completed
+16-01-2025,Raw Material Purchase - Seeds,Purchases,Expense,"-₹38,691.00",Cheque,Completed
+04-02-2025,Wholesale Crop Order - Mustard,Sales,Income,"+₹83,907.00",UPI,Completed
+06-02-2025,Labour Charges - Field Workers,Salaries,Expense,"-₹27,237.00",Bank Transfer,Completed
+07-02-2025,Retail Sales - Farm Supplies,Sales,Income,"+₹16,246.00",Cheque,Completed
+14-02-2025,Bank Charges & Fees,Bank Charges,Expense,"-₹1,060.00",Cheque,Completed
+20-02-2025,Digital Marketing & Ads,Marketing,Expense,"-₹3,335.00",Cash,Completed
+21-02-2025,Shop Rent - Monthly,Rent,Expense,"-₹9,287.00",Cheque,Completed
+24-02-2025,Transport & Logistics,Expenses,Expense,"-₹10,562.00",Cheque,Completed
+06-03-2025,Transport & Logistics,Expenses,Expense,"-₹19,005.00",Cheque,Completed
+09-03-2025,Government Tender - Agri Supply - Repeat Order,Sales,Income,"+₹98,859.00",UPI,Completed
+10-03-2025,Government Tender - Agri Supply,Sales,Income,"+₹94,807.00",UPI,Completed
+16-03-2025,Electricity & Utilities,Utilities,Expense,"-₹3,443.00",Cash,Completed
+17-03-2025,Shop Rent - Monthly,Rent,Expense,"-₹9,937.00",Cash,Completed
+22-03-2025,Equipment Maintenance,Expenses,Expense,"-₹4,400.00",Cash,Completed
+25-03-2025,Seasonal Harvest Purchase Resale,Sales,Income,"+₹50,396.00",Cheque,Completed
+03-04-2025,Equipment Maintenance,Expenses,Expense,"-₹9,542.00",Cash,Completed
+05-04-2025,Contract Farming Payout,Sales,Income,"+₹61,622.00",Bank Transfer,Completed
+11-04-2025,Online Order - Seeds & Fertilizers,Sales,Income,"+₹38,789.00",UPI,Completed
+12-04-2025,Shop Rent - Monthly,Rent,Expense,"-₹10,633.00",Cheque,Completed
+24-04-2025,Raw Material Purchase - Seeds,Purchases,Expense,"-₹48,765.00",UPI,Completed
+24-04-2025,Electricity & Utilities,Utilities,Expense,"-₹4,816.00",Bank Transfer,Completed
+11-05-2025,Labour Charges - Field Workers,Salaries,Expense,"-₹21,525.00",Bank Transfer,Completed
+14-05-2025,Shop Rent - Monthly,Rent,Expense,"-₹11,377.00",Bank Transfer,Completed
+15-05-2025,Retail Sales - Farm Supplies,Sales,Income,"+₹22,601.00",UPI,Completed
+20-05-2025,Packaging Material,Expenses,Expense,"-₹9,395.00",Bank Transfer,Completed
+25-05-2025,Digital Marketing & Ads,Marketing,Expense,"-₹8,780.00",Bank Transfer,Completed
+26-05-2025,Government Tender - Agri Supply,Sales,Income,"+₹1,15,772.00",Bank Transfer,Completed
+29-05-2025,Transport & Logistics,Expenses,Expense,"-₹19,591.00",Bank Transfer,Completed
+07-06-2025,Digital Marketing & Ads,Marketing,Expense,"-₹10,821.00",Cheque,Completed
+11-06-2025,Online Order - Seeds & Fertilizers,Sales,Income,"+₹33,458.00",UPI,Completed
+17-06-2025,Bank Charges & Fees,Bank Charges,Expense,"-₹3,034.00",Cheque,Completed
+17-06-2025,Online Order - Seeds & Fertilizers - Repeat Order,Sales,Income,"+₹32,102.00",Cheque,Completed
+21-06-2025,Wholesale Crop Order - Mustard,Sales,Income,"+₹88,653.00",UPI,Completed
+22-06-2025,Transport & Logistics,Expenses,Expense,"-₹17,774.00",Bank Transfer,Completed
+22-06-2025,Shop Rent - Monthly,Rent,Expense,"-₹12,174.00",UPI,Completed
+05-07-2025,Transport & Logistics,Expenses,Expense,"-₹15,644.00",Cash,Completed
+07-07-2025,Bank Charges & Fees,Bank Charges,Expense,"-₹2,077.00",Cash,Completed
+08-07-2025,Retail Sales - Farm Supplies,Sales,Income,"+₹17,308.00",Cheque,Completed
+13-07-2025,Online Order - Seeds & Fertilizers,Sales,Income,"+₹21,814.00",UPI,Completed
+14-07-2025,Raw Material Purchase - Seeds,Purchases,Expense,"-₹34,120.00",UPI,Completed
+22-07-2025,Shop Rent - Monthly,Rent,Expense,"-₹13,026.00",Cheque,Completed
+03-08-2025,Shop Rent - Monthly,Rent,Expense,"-₹13,938.00",UPI,Completed
+05-08-2025,Seasonal Harvest Purchase Resale,Sales,Income,"+₹64,159.00",Cash,Completed
+07-08-2025,Bank Charges & Fees,Bank Charges,Expense,"-₹3,408.00",UPI,Completed
+08-08-2025,Electricity & Utilities,Utilities,Expense,"-₹7,694.00",Cash,Completed
+18-08-2025,Online Order - Seeds & Fertilizers,Sales,Income,"+₹40,258.00",Cash,Completed
+19-08-2025,Packaging Material,Expenses,Expense,"-₹12,868.00",Bank Transfer,Completed
+03-09-2025,Equipment Maintenance,Expenses,Expense,"-₹10,202.00",Cash,Completed
+09-09-2025,Bank Charges & Fees,Bank Charges,Expense,"-₹3,536.00",Cheque,Completed
+13-09-2025,Online Order - Seeds & Fertilizers - Repeat Order,Sales,Income,"+₹27,859.00",Cash,Completed
+18-09-2025,Digital Marketing & Ads,Marketing,Expense,"-₹10,466.00",Cash,Completed
+20-09-2025,Government Tender - Agri Supply,Sales,Income,"+₹1,92,797.00",UPI,Completed
+26-09-2025,Packaging Material,Expenses,Expense,"-₹11,413.00",Bank Transfer,Completed
+26-09-2025,Labour Charges - Field Workers,Salaries,Expense,"-₹24,447.00",UPI,Completed
+27-09-2025,Retail Sales - Farm Supplies,Sales,Income,"+₹33,526.00",Bank Transfer,Completed
+05-10-2025,Equipment Maintenance,Expenses,Expense,"-₹7,937.00",UPI,Completed
+13-10-2025,Online Order - Seeds & Fertilizers,Sales,Income,"+₹38,062.00",Cheque,Completed
+15-10-2025,Electricity & Utilities,Utilities,Expense,"-₹5,849.00",Cheque,Completed
+16-10-2025,Bank Charges & Fees,Bank Charges,Expense,"-₹2,919.00",Cheque,Completed
+18-10-2025,Retail Sales - Farm Supplies,Sales,Income,"+₹40,406.00",UPI,Completed
+18-10-2025,Digital Marketing & Ads,Marketing,Expense,"-₹7,892.00",Bank Transfer,Completed
+03-11-2025,Retail Sales - Farm Supplies,Sales,Income,"+₹24,334.00",Bank Transfer,Completed
+03-11-2025,Electricity & Utilities,Utilities,Expense,"-₹4,410.00",Cheque,Completed
+20-11-2025,Equipment Maintenance,Expenses,Expense,"-₹8,715.00",Bank Transfer,Completed
+21-11-2025,Seasonal Harvest Purchase Resale,Sales,Income,"+₹1,04,275.00",Bank Transfer,Completed
+23-11-2025,Shop Rent - Monthly,Rent,Expense,"-₹17,074.00",UPI,Completed
+28-11-2025,Labour Charges - Field Workers,Salaries,Expense,"-₹55,860.00",Cash,Completed
+09-12-2025,Contract Farming Payout - Repeat Order,Sales,Income,"+₹1,14,118.00",UPI,Completed
+16-12-2025,Labour Charges - Field Workers,Salaries,Expense,"-₹64,079.00",Cheque,Completed
+17-12-2025,Digital Marketing & Ads,Marketing,Expense,"-₹19,383.00",Bank Transfer,Completed
+19-12-2025,Retail Sales - Farm Supplies,Sales,Income,"+₹29,859.00",UPI,Completed
+19-12-2025,Raw Material Purchase - Seeds,Purchases,Expense,"-₹56,857.00",Bank Transfer,Completed
+21-12-2025,Equipment Maintenance,Expenses,Expense,"-₹17,573.00",Bank Transfer,Completed
+26-12-2025,Shop Rent - Monthly,Rent,Expense,"-₹18,270.00",Bank Transfer,Completed
+27-12-2025,Government Tender - Agri Supply,Sales,Income,"+₹2,43,860.00",Cheque,Completed

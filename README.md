@@ -110,8 +110,7 @@ health scoring, insights, anomalies, reports, imports, and receivables/payables.
 │   ├── UI_design.md           UI/UX specifications
 │   └── prompt.md              original project requirements
 ├── ml/                   ML workspace folders (datasets, training, evaluation)
-├── powerbi/              Power BI assets (see documentation/POWERBI_GUIDE.md)
-└── reports/              generated report output folder
+└── csv files/            sample CSVs for the Transactions import page
 ```
 
 ## Documentation
