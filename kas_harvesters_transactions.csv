@@ -1,0 +1,75 @@
+Date,Description,Category,Type,Amount,Method,Status
+04-02-2026,Packaging Material,Expenses,Expense,"-₹14,912.00",UPI,Completed
+05-02-2026,Labour Charges - Field Workers,Salaries,Expense,"-₹25,976.00",Bank Transfer,Completed
+06-02-2026,Seasonal Harvest Purchase Resale,Sales,Income,"+₹1,08,265.00",Cheque,Completed
+10-02-2026,Digital Marketing & Ads,Marketing,Expense,"-₹8,582.00",Bank Transfer,Completed
+21-02-2026,Shop Rent - Monthly,Rent,Expense,"-₹15,000.00",Cheque,Completed
+26-02-2026,Wholesale Crop Order - Mustard,Sales,Income,"+₹1,39,348.00",Cash,Completed
+05-03-2026,Wholesale Crop Order - Mustard,Sales,Income,"+₹1,10,850.00",Cash,Completed
+06-03-2026,Retail Sales - Farm Supplies,Sales,Income,"+₹33,189.00",Bank Transfer,Completed
+14-03-2026,Electricity & Utilities,Utilities,Expense,"-₹7,564.00",UPI,Completed
+15-03-2026,Transport & Logistics,Expenses,Expense,"-₹17,538.00",UPI,Completed
+20-03-2026,Digital Marketing & Ads,Marketing,Expense,"-₹13,654.00",Bank Transfer,Completed
+22-03-2026,Wholesale Crop Order - Mustard - Repeat Order,Sales,Income,"+₹99,593.00",Cash,Completed
+26-03-2026,Labour Charges - Field Workers,Salaries,Expense,"-₹28,801.00",UPI,Completed
+28-03-2026,Shop Rent - Monthly,Rent,Expense,"-₹16,350.00",Bank Transfer,Completed
+08-04-2026,Electricity & Utilities,Utilities,Expense,"-₹10,931.00",Cash,Completed
+08-04-2026,Transport & Logistics,Expenses,Expense,"-₹23,786.00",Bank Transfer,Completed
+15-04-2026,Bank Charges & Fees,Bank Charges,Expense,"-₹4,031.00",Cash,Completed
+22-04-2026,Equipment Maintenance,Expenses,Expense,"-₹8,517.00",UPI,Completed
+24-04-2026,Wholesale Crop Order - Mustard,Sales,Income,"+₹1,29,182.00",Bank Transfer,Completed
+25-04-2026,Online Order - Seeds & Fertilizers,Sales,Income,"+₹46,925.00",UPI,Completed
+26-04-2026,Labour Charges - Field Workers,Salaries,Expense,"-₹50,496.00",Cash,Completed
+10-05-2026,Electricity & Utilities,Utilities,Expense,"-₹6,660.00",Cheque,Completed
+11-05-2026,Packaging Material,Expenses,Expense,"-₹13,390.00",Cheque,Completed
+11-05-2026,Equipment Maintenance,Expenses,Expense,"-₹19,205.00",Cash,Completed
+15-05-2026,Online Order - Seeds & Fertilizers,Sales,Income,"+₹70,860.00",Bank Transfer,Completed
+17-05-2026,Government Tender - Agri Supply,Sales,Income,"+₹2,64,521.00",Bank Transfer,Completed
+20-05-2026,Labour Charges - Field Workers,Salaries,Expense,"-₹63,988.00",Cheque,Completed
+08-06-2026,Seasonal Harvest Purchase Resale - Repeat Order,Sales,Income,"+₹1,18,206.00",Cash,Completed
+15-06-2026,Seasonal Harvest Purchase Resale,Sales,Income,"+₹90,571.00",Cash,Completed
+19-06-2026,Bank Charges & Fees,Bank Charges,Expense,"-₹4,823.00",UPI,Completed
+20-06-2026,Digital Marketing & Ads,Marketing,Expense,"-₹12,872.00",Cash,Completed
+22-06-2026,Wholesale Crop Order - Mustard,Sales,Income,"+₹1,73,153.00",Cheque,Completed
+22-06-2026,Transport & Logistics,Expenses,Expense,"-₹34,589.00",Bank Transfer,Completed
+24-06-2026,Electricity & Utilities,Utilities,Expense,"-₹5,779.00",Cheque,Completed
+08-07-2026,Digital Marketing & Ads,Marketing,Expense,"-₹26,913.00",UPI,Completed
+09-07-2026,Bank Charges & Fees,Bank Charges,Expense,"-₹6,145.00",Cash,Completed
+14-07-2026,Labour Charges - Field Workers,Salaries,Expense,"-₹46,171.00",Cheque,Completed
+19-07-2026,Government Tender - Agri Supply,Sales,Income,"+₹3,13,491.00",UPI,Completed
+27-07-2026,Electricity & Utilities,Utilities,Expense,"-₹12,952.00",UPI,Completed
+29-07-2026,Wholesale Crop Order - Mustard,Sales,Income,"+₹1,76,261.00",Cash,Completed
+07-08-2026,Labour Charges - Field Workers,Salaries,Expense,"-₹48,837.00",Cheque,Completed
+11-08-2026,Electricity & Utilities,Utilities,Expense,"-₹8,975.00",Bank Transfer,Completed
+20-08-2026,Raw Material Purchase - Seeds,Purchases,Expense,"-₹1,19,322.00",Bank Transfer,Completed
+27-08-2026,Retail Sales - Farm Supplies,Sales,Income,"+₹33,989.00",Cash,Completed
+27-08-2026,Packaging Material,Expenses,Expense,"-₹28,052.00",Cheque,Completed
+29-08-2026,Government Tender - Agri Supply,Sales,Income,"+₹3,08,081.00",Cash,Completed
+04-09-2026,Raw Material Purchase - Seeds,Purchases,Expense,"-₹81,196.00",Cheque,Completed
+05-09-2026,Packaging Material,Expenses,Expense,"-₹14,838.00",Bank Transfer,Completed
+05-09-2026,Transport & Logistics,Expenses,Expense,"-₹41,728.00",Bank Transfer,Completed
+10-09-2026,Contract Farming Payout,Sales,Income,"+₹2,12,602.00",Cheque,Completed
+10-09-2026,Labour Charges - Field Workers,Salaries,Expense,"-₹80,949.00",Bank Transfer,Completed
+10-09-2026,Bank Charges & Fees,Bank Charges,Expense,"-₹3,182.00",Cheque,Completed
+12-09-2026,Contract Farming Payout - Repeat Order,Sales,Income,"+₹1,43,683.00",Cheque,Completed
+21-09-2026,Online Order - Seeds & Fertilizers,Sales,Income,"+₹42,735.00",Bank Transfer,Completed
+06-10-2026,Seasonal Harvest Purchase Resale,Sales,Income,"+₹2,03,934.00",Bank Transfer,Completed
+09-10-2026,Equipment Maintenance,Expenses,Expense,"-₹18,210.00",Cheque,Completed
+10-10-2026,Packaging Material,Expenses,Expense,"-₹19,507.00",Bank Transfer,Completed
+13-10-2026,Digital Marketing & Ads,Marketing,Expense,"-₹33,736.00",Cash,Completed
+15-10-2026,Electricity & Utilities,Utilities,Expense,"-₹8,958.00",Cheque,Completed
+17-10-2026,Raw Material Purchase - Seeds,Purchases,Expense,"-₹1,49,733.00",Bank Transfer,Completed
+23-10-2026,Wholesale Crop Order - Mustard,Sales,Income,"+₹2,77,223.00",UPI,Completed
+03-11-2026,Equipment Maintenance,Expenses,Expense,"-₹26,516.00",Cheque,Completed
+08-11-2026,Bank Charges & Fees,Bank Charges,Expense,"-₹3,779.00",Cash,Completed
+11-11-2026,Labour Charges - Field Workers,Salaries,Expense,"-₹82,082.00",Cheque,Completed
+15-11-2026,Raw Material Purchase - Seeds,Purchases,Expense,"-₹1,17,299.00",Cheque,Completed
+16-11-2026,Online Order - Seeds & Fertilizers,Sales,Income,"+₹71,453.00",Bank Transfer,Completed
+18-11-2026,Contract Farming Payout,Sales,Income,"+₹2,42,874.00",Bank Transfer,Completed
+04-12-2026,Government Tender - Agri Supply,Sales,Income,"+₹3,01,819.00",Bank Transfer,Completed
+04-12-2026,Raw Material Purchase - Seeds,Purchases,Expense,"-₹1,19,118.00",Cheque,Completed
+05-12-2026,Electricity & Utilities,Utilities,Expense,"-₹19,317.00",UPI,Completed
+05-12-2026,Transport & Logistics,Expenses,Expense,"-₹42,823.00",Bank Transfer,Completed
+07-12-2026,Contract Farming Payout - Repeat Order,Sales,Income,"+₹2,35,315.00",UPI,Completed
+18-12-2026,Retail Sales - Farm Supplies,Sales,Income,"+₹87,928.00",UPI,Completed
+19-12-2026,Bank Charges & Fees,Bank Charges,Expense,"-₹8,425.00",Cheque,Completed

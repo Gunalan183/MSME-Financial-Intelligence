@@ -3,10 +3,12 @@ export const inr = (n) =>
 
 export const inrCompact = (n) => {
   if (n == null) return '₹0';
-  if (n >= 10000000) return `₹${(n / 10000000).toFixed(1)}Cr`;
-  if (n >= 100000) return `₹${(n / 100000).toFixed(2)}L`;
-  if (n >= 1000) return `₹${(n / 1000).toFixed(1)}K`;
-  return `₹${n}`;
+  const sign = n < 0 ? '-' : '';
+  const a = Math.abs(n);
+  if (a >= 10000000) return `${sign}₹${(a / 10000000).toFixed(1)}Cr`;
+  if (a >= 100000) return `${sign}₹${(a / 100000).toFixed(2)}L`;
+  if (a >= 1000) return `${sign}₹${(a / 1000).toFixed(1)}K`;
+  return `${sign}₹${a}`;
 };
 
 export const formatDate = (d) =>

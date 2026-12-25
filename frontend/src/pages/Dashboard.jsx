@@ -14,12 +14,14 @@ import TransactionModal from '../components/transactions/TransactionModal';
 import { dashboard, forecast, health, insightsApi, workingCapital, transactions, receivables } from '../services/data';
 import { inrCompact } from '../utils/format';
 import { Spinner } from '../components/common/Feedback';
+import { RefreshCw, TrendingUp, TrendingDown, Calendar, DollarSign, PieChart, Activity } from 'lucide-react';
 
 export default function Dashboard() {
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
   const [modalOpen, setModalOpen] = useState(false);
   const [refreshKey, setRefreshKey] = useState(0);
+  const [isRefreshing, setIsRefreshing] = useState(false);
   const navigate = useNavigate();
 
   const load = useCallback(async () => {
@@ -40,6 +42,12 @@ export default function Dashboard() {
 
   useEffect(() => { load(); }, [load, refreshKey]);
 
+  const handleRefresh = async () => {
+    setIsRefreshing(true);
+    await load();
+    setIsRefreshing(false);
+  };
+
   const handleQuickAction = (label) => {
     if (label === 'Add Transaction') setModalOpen(true);
     else if (label === 'View Reports') navigate('/reports');
@@ -48,12 +56,35 @@ export default function Dashboard() {
   };
 
   if (error) {
-    return <MainLayout title="MSME Financial Intelligence" subtitle="Analyse. Forecast. Grow.">
-      <Card><p className="text-sm text-danger-500 py-8 text-center">{error}</p></Card>
-    </MainLayout>;
+    return (
+      <MainLayout title="Dashboard" subtitle="Financial overview">
+        <div className="flex items-center justify-center min-h-[400px]">
+          <div className="text-center">
+            <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-red-100 flex items-center justify-center">
+              <TrendingDown size={32} className="text-red-500" />
+            </div>
+            <h3 className="text-lg font-semibold text-app-text mb-2">Failed to load dashboard</h3>
+            <p className="text-sm text-app-muted mb-4">{error}</p>
+            <button
+              onClick={handleRefresh}
+              className="px-4 py-2 bg-brand-600 text-white rounded-lg hover:bg-brand-700 transition-colors"
+            >
+              Try Again
+            </button>
+          </div>
+        </div>
+      </MainLayout>
+    );
   }
+
   if (!data) {
-    return <MainLayout title="MSME Financial Intelligence" subtitle="Analyse. Forecast. Grow."><Spinner /></MainLayout>;
+    return (
+      <MainLayout title="Dashboard" subtitle="Financial overview">
+        <div className="flex items-center justify-center min-h-[400px]">
+          <Spinner />
+        </div>
+      </MainLayout>
+    );
   }
 
   const { ov, cf, cat, fc, hc, ins, wc, tx, rc } = data;
@@ -83,73 +114,212 @@ export default function Dashboard() {
     setRefreshKey(k => k + 1);
   };
 
+  // Calculate summary stats
+  const totalRevenue = ov?.total_revenue || 0;
+  const totalExpenses = ov?.total_expenses || 0;
+  const netCashFlow = ov?.net_cash_flow || 0;
+  const cashFlowPositive = netCashFlow >= 0;
+
   return (
     <MainLayout
-      title="MSME Financial Intelligence"
-      subtitle="Analyse. Forecast. Grow."
+      title="Dashboard"
+      subtitle="Financial overview & insights"
       onSearch={undefined}
       onVoiceCommandSuccess={handleVoiceCommandSuccess}
     >
-      <div className="flex items-center justify-between mb-4">
-        <p className="text-[11px] text-app-muted">Live data from your business records</p>
-        <button onClick={() => setRefreshKey(k => k + 1)} className="text-xs font-medium text-brand-600 hover:underline">Refresh</button>
+      {/* Header Section */}
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
+        <div>
+          <div className="flex items-center gap-3 mb-1">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-purple-600 flex items-center justify-center">
+              <Activity size={20} className="text-white" />
+            </div>
+            <div>
+              <h1 className="text-2xl font-bold text-app-text">Financial Dashboard</h1>
+              <p className="text-sm text-app-muted">Real-time business performance metrics</p>
+            </div>
+          </div>
+        </div>
+        <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200">
+            <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+            <span className="text-xs font-medium text-emerald-700">Live Data</span>
+          </div>
+          <button
+            onClick={handleRefresh}
+            disabled={isRefreshing}
+            className="flex items-center gap-2 px-4 py-2 bg-white border border-app-border rounded-lg text-sm font-medium text-app-text hover:bg-app-bg transition-all duration-200 disabled:opacity-50"
+          >
+            <RefreshCw size={16} className={isRefreshing ? 'animate-spin' : ''} />
+            {isRefreshing ? 'Refreshing...' : 'Refresh'}
+          </button>
+        </div>
       </div>
 
-      <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-4 mb-4">
-        <KPICard type="revenue" title="Total Revenue" value={ov.total_revenue} change={pctChange(ov.revenue_growth_pct)} sub="vs last period" />
-        <KPICard type="expenses" title="Total Expenses" value={ov.total_expenses} change={pctChange(ov.expense_growth_pct)} sub="vs last period" />
-        <KPICard type="net" title="Net Cash Flow" value={ov.net_cash_flow} sub={`Closing balance ${inrCompact(ov.closing_balance)}`} />
-        <KPICard type="receivables" title="Receivables" value={ov.receivables_outstanding} status="outstanding" />
-        <KPICard type="payables" title="Payables" value={ov.payables_outstanding} status="outstanding" />
+      {/* KPI Cards Section */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5 gap-4 mb-8">
+        <KPICard
+          type="revenue"
+          title="Total Revenue"
+          value={ov?.total_revenue}
+          change={pctChange(ov?.revenue_growth_pct)}
+          sub="vs last period"
+        />
+        <KPICard
+          type="expenses"
+          title="Total Expenses"
+          value={ov?.total_expenses}
+          change={pctChange(ov?.expense_growth_pct)}
+          sub="vs last period"
+        />
+        <KPICard
+          type="net"
+          title="Net Cash Flow"
+          value={ov?.net_cash_flow}
+          sub={`Closing balance ${inrCompact(ov?.closing_balance)}`}
+        />
+        <KPICard
+          type="receivables"
+          title="Receivables"
+          value={ov?.receivables_outstanding}
+          status="outstanding"
+        />
+        <KPICard
+          type="payables"
+          title="Payables"
+          value={ov?.payables_outstanding}
+          status="outstanding"
+        />
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-4">
-        <Card title="Cash Flow Trend" subtitle="Income, expenses & cash balance" className="lg:col-span-2">
-          {chartData.length ? <CashFlowChart data={chartData} /> : <EmptyMsg />}
-        </Card>
+      {/* Main Charts Section */}
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+        {/* Cash Flow Trend - Large Chart */}
+        <div className="lg:col-span-2">
+          <Card
+            title="Cash Flow Trend"
+            subtitle="Income, expenses & cash balance over time"
+            className="h-full"
+            action={
+              <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1.5">
+                  <div className="w-3 h-3 rounded-full bg-emerald-500" />
+                  <span className="text-[10px] text-app-muted">Income</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <div className="w-3 h-3 rounded-full bg-orange-500" />
+                  <span className="text-[10px] text-app-muted">Expenses</span>
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <div className="w-3 h-3 rounded-full bg-blue-500" />
+                  <span className="text-[10px] text-app-muted">Balance</span>
+                </div>
+              </div>
+            }
+          >
+            {chartData.length ? (
+              <CashFlowChart data={chartData} />
+            ) : (
+              <EmptyState
+                icon={<TrendingUp size={48} className="text-app-muted" />}
+                title="No cash flow data"
+                description="Add transactions to see your cash flow trends"
+              />
+            )}
+          </Card>
+        </div>
+
+        {/* Financial Health */}
         <FinancialHealth data={healthData} />
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-4">
-        <Card title="Cash Flow Forecast"
-          action={<span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-purple-50 text-purple-600 border border-purple-200">AI PREDICTION</span>}>
+      {/* Secondary Charts Section */}
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+        {/* Cash Flow Forecast */}
+        <Card
+          title="Cash Flow Forecast"
+          subtitle="AI-powered predictions"
+          className="h-full"
+          action={
+            <span className="text-[10px] font-bold px-2.5 py-1 rounded-full bg-gradient-to-r from-purple-50 to-purple-100 text-purple-600 border border-purple-200">
+              AI PREDICTION
+            </span>
+          }
+        >
           {fc && fc.status === 'ok' ? (
             <>
-              <div className="flex items-end justify-between mb-1">
+              <div className="flex items-end justify-between mb-4">
                 <div>
-                  <p className="text-2xl font-bold text-app-text">{inrCompact(fc.predicted_closing_balance?.[0] ?? 0)}</p>
-                  <p className="text-xs text-app-muted mt-0.5">Expected Cash Balance Next Month</p>
+                  <p className="text-3xl font-bold text-app-text">{inrCompact(fc.predicted_closing_balance?.[0] ?? 0)}</p>
+                  <p className="text-xs text-app-muted mt-1">Expected Cash Balance Next Month</p>
                 </div>
-                {fc.metrics && <p className="text-[10px] text-app-muted">MAPE {fc.metrics?.income?.model?.mape ?? '—'}%</p>}
+                {fc.metrics && (
+                  <div className="text-right">
+                    <p className="text-[10px] text-app-muted">Model Accuracy</p>
+                    <p className="text-sm font-semibold text-app-text">{fc.metrics?.income?.model?.mape?.toFixed(1) ?? '—'}% MAPE</p>
+                  </div>
+                )}
               </div>
               <ForecastChart data={forecastChart} />
             </>
           ) : (
-            <p className="text-[13px] text-app-muted py-8 text-center">
-              {fc?.message || 'Train the forecasting model to see predictions.'}
-            </p>
+            <EmptyState
+              icon={<Calendar size={48} className="text-app-muted" />}
+              title="No forecast available"
+              description={fc?.message || 'Train the forecasting model to see predictions'}
+            />
           )}
         </Card>
+
+        {/* Working Capital */}
         <WorkingCapital data={wcData} />
+
+        {/* Top Insights */}
         <TopInsights items={insightTexts} />
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+      {/* Bottom Section */}
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+        {/* Upcoming Payments */}
         <UpcomingPayments items={upcoming} />
+
+        {/* Recent Transactions */}
         <RecentTransactions rows={txRows} />
+
+        {/* AI Recommendations */}
         <AIRecommendations items={recs} />
       </div>
 
-      <div className="mt-4">
-        <QuickActions onAction={handleQuickAction} />
-      </div>
+      {/* Quick Actions */}
+      <QuickActions onAction={handleQuickAction} />
 
-      <TransactionModal open={modalOpen} onClose={() => setModalOpen(false)}
-        onSubmit={async (d) => { await transactions.create(d); setRefreshKey(k => k + 1); }} />
+      {/* Transaction Modal */}
+      <TransactionModal
+        open={modalOpen}
+        onClose={() => setModalOpen(false)}
+        onSubmit={async (d) => {
+          await transactions.create(d);
+          setRefreshKey(k => k + 1);
+        }}
+      />
     </MainLayout>
   );
 }
 
+// Empty State Component
+function EmptyState({ icon, title, description }) {
+  return (
+    <div className="flex flex-col items-center justify-center py-12 text-center">
+      <div className="w-16 h-16 rounded-full bg-app-bg flex items-center justify-center mb-4">
+        {icon}
+      </div>
+      <h3 className="text-sm font-semibold text-app-text mb-1">{title}</h3>
+      <p className="text-xs text-app-muted">{description}</p>
+    </div>
+  );
+}
+
+// Utility functions
 function fmtMonth(m) {
   if (!m) return '';
   const [y, mo] = m.split('-').map(Number);
@@ -205,8 +375,4 @@ function mapWC(wc) {
     currentLiabilities: wc.current_liabilities, currentRatio: wc.current_ratio,
     status: wc.status,
   };
-}
-
-function EmptyMsg() {
-  return <p className="text-[13px] text-app-muted py-16 text-center">No transaction data yet. Add transactions or import a bank statement to see analytics.</p>;
 }

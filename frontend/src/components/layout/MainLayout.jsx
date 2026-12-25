@@ -30,10 +30,9 @@ export default function MainLayout({ children, title, subtitle, onSearch, onVoic
           onVoiceCommand={handleVoiceCommand}
         />
         <main className="flex-1 overflow-y-auto p-4 sm:p-6">
-          {(title || subtitle) && (
+          {subtitle && (
             <div className="mb-5">
-              {title && <h1 className="text-xl sm:text-2xl font-bold text-app-text">{title}</h1>}
-              {subtitle && <p className="text-sm text-app-muted mt-1">{subtitle}</p>}
+              <p className="text-sm text-app-muted">{subtitle}</p>
             </div>
           )}
           {children}
