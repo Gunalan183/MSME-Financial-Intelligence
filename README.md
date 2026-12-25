@@ -102,17 +102,24 @@ health scoring, insights, anomalies, reports, imports, and receivables/payables.
 │   ├── data/             msme_finance.db
 │   ├── uploads/          stored import files
 │   └── trained_models/   joblib .pkl forecast models
-├── docs/
-│   ├── POWERBI_GUIDE.md  Power BI Desktop import walkthrough
-│   └── DEPLOYMENT.md     production deployment notes
+├── documentation/        All project documentation
+│   ├── PROJECT_EXPLANATION.md  Complete project documentation
+│   ├── POWERBI_GUIDE.md       Power BI Desktop import walkthrough
+│   ├── DEPLOYMENT.md          production deployment notes
+│   ├── DEVELOPMENT_PROGRESS.md phase-by-phase build log
+│   ├── UI_design.md           UI/UX specifications
+│   └── prompt.md              original project requirements
 ├── ml/                   ML workspace folders (datasets, training, evaluation)
-├── powerbi/              Power BI assets (see docs/POWERBI_GUIDE.md)
+├── powerbi/              Power BI assets (see documentation/POWERBI_GUIDE.md)
 └── reports/              generated report output folder
 ```
 
 ## Documentation
 
-- `docs/POWERBI_GUIDE.md` — exporting CSV extracts and building Power BI reports
-- `docs/DEPLOYMENT.md` — running in production
-- `prompt.md` / `UI_design.md` — original specification documents
-- `DEVELOPMENT_PROGRESS.md` — phase-by-phase build log
+All documentation is organized in the `documentation/` folder:
+
+- `documentation/PROJECT_EXPLANATION.md` — Complete project documentation
+- `documentation/POWERBI_GUIDE.md` — exporting CSV extracts and building Power BI reports
+- `documentation/DEPLOYMENT.md` — running in production
+- `documentation/prompt.md` / `documentation/UI_design.md` — original specification documents
+- `documentation/DEVELOPMENT_PROGRESS.md` — phase-by-phase build log
