@@ -1,12 +1,30 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { User, Building2, Mail, Lock } from 'lucide-react';
+import { User, Building2, Mail, Lock, Check } from 'lucide-react';
 import AuthLayout from '../components/auth/AuthLayout';
 import AuthInput from '../components/auth/AuthInput';
 import AuthButton from '../components/auth/AuthButton';
 import { useAuth } from '../context/AuthContext';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function AuthCheckbox({ checked, onChange }) {
+  return (
+    <label className="flex items-start gap-2.5 cursor-pointer select-none">
+      <input type="checkbox" className="sr-only" checked={checked} onChange={onChange} />
+      <span className={`mt-0.5 w-[18px] h-[18px] rounded-md border-2 flex items-center justify-center transition-all duration-200 shrink-0 ${
+        checked
+          ? 'bg-gradient-to-br from-[#6A00D7] to-[#8B24E8] border-transparent'
+          : 'bg-white border-slate-300'
+      }`}>
+        {checked && <Check size={11} className="text-white" strokeWidth={3.5} />}
+      </span>
+      <span className="text-[13px] text-slate-600 leading-snug">
+        I agree to the <span className="text-[#6A00D7] font-semibold">Terms & Conditions</span>.
+      </span>
+    </label>
+  );
+}
 
 export default function Register() {
   const [form, setForm] = useState({ fullName: '', businessName: '', email: '', password: '', confirm: '' });
@@ -54,9 +72,16 @@ export default function Register() {
       title="Join Us Today!"
       description="Take control of your business finances with intelligent cash flow forecasting, financial insights, and working capital analysis."
     >
-      <div className="auth-animate">
-        <h1 className="text-4xl font-extrabold text-[#171717] tracking-tight">Create Account</h1>
-        <p className="text-[15px] text-[#777777] mt-1.5 mb-7">Start managing your business finances today</p>
+      <div>
+        {/* Heading */}
+        <div className="mb-8">
+          <h1 className="text-4xl font-extrabold tracking-tight">
+            <span className="bg-gradient-to-r from-[#6A00D7] via-[#8B24E8] to-[#A64DF0] bg-clip-text text-transparent">
+              Create Account
+            </span>
+          </h1>
+          <p className="text-[15px] text-slate-500 mt-2">Start managing your business finances today</p>
+        </div>
 
         <form onSubmit={submit} noValidate>
           <AuthInput icon={User} placeholder="Full Name" autoComplete="name" value={form.fullName} onChange={set('fullName')} error={errors.fullName} className="mb-3.5" />
@@ -65,24 +90,26 @@ export default function Register() {
           <AuthInput icon={Lock} type="password" placeholder="Password" autoComplete="new-password" value={form.password} onChange={set('password')} error={errors.password} className="mb-3.5" />
           <AuthInput icon={Lock} type="password" placeholder="Confirm Password" autoComplete="new-password" value={form.confirm} onChange={set('confirm')} error={errors.confirm} className="mb-4" />
 
-          <label className="flex items-start gap-2.5 cursor-pointer select-none mb-6 px-1">
-            <input type="checkbox" className="auth-checkbox mt-0.5" checked={agree} onChange={(e) => setAgree(e.target.checked)} />
-            <span className="text-[13px] text-[#555] leading-snug">
-              I agree to the <span className="text-[#6A00D7] font-medium">Terms & Conditions</span>.
-            </span>
-          </label>
-          {errors.agree && <p className="text-[11px] text-[#dc2626] -mt-4 mb-4 ml-3">{errors.agree}</p>}
+          <div className="mb-6 px-1">
+            <AuthCheckbox checked={agree} onChange={(e) => setAgree(e.target.checked)} />
+            {errors.agree && <p className="text-[11px] text-red-500 mt-1.5 ml-7 font-medium">{errors.agree}</p>}
+          </div>
 
           {formError && (
-            <p className="text-xs text-[#dc2626] bg-red-50 border border-red-200 rounded-xl px-4 py-2.5 mb-4">{formError}</p>
+            <div className="flex items-center gap-2.5 text-xs text-red-600 bg-red-50 border border-red-200 rounded-2xl px-4 py-3 mb-4 font-medium">
+              <span className="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0" />
+              {formError}
+            </div>
           )}
 
-          <AuthButton loading={loading} className="auth-animate-delay">CREATE ACCOUNT</AuthButton>
+          <AuthButton loading={loading}>CREATE ACCOUNT</AuthButton>
         </form>
 
-        <p className="text-center text-[13px] text-[#777777] mt-7">
+        <p className="text-center text-[13px] text-slate-500 mt-7">
           Already have an account?{' '}
-          <Link to="/login" className="auth-link">Sign In</Link>
+          <Link to="/login" className="font-semibold text-[#6A00D7] hover:text-[#8B24E8] transition-colors">
+            Sign In
+          </Link>
         </p>
       </div>
     </AuthLayout>

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Mail, Lock } from 'lucide-react';
+import { Mail, Lock, ShieldCheck, BarChart3, Zap, Check } from 'lucide-react';
 import AuthLayout from '../components/auth/AuthLayout';
 import AuthInput from '../components/auth/AuthInput';
 import AuthButton from '../components/auth/AuthButton';
@@ -8,6 +8,28 @@ import ForgotPassword from '../components/auth/ForgotPassword';
 import { useAuth } from '../context/AuthContext';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+const trustPoints = [
+  { icon: ShieldCheck, text: 'Bank-grade security' },
+  { icon: BarChart3, text: 'Real-time analytics' },
+  { icon: Zap, text: 'AI-powered insights' },
+];
+
+function AuthCheckbox({ checked, onChange, label }) {
+  return (
+    <label className="flex items-center gap-2.5 cursor-pointer select-none">
+      <input type="checkbox" className="sr-only" checked={checked} onChange={onChange} />
+      <span className={`w-[18px] h-[18px] rounded-md border-2 flex items-center justify-center transition-all duration-200 ${
+        checked
+          ? 'bg-gradient-to-br from-[#6A00D7] to-[#8B24E8] border-transparent'
+          : 'bg-white border-slate-300'
+      }`}>
+        {checked && <Check size={11} className="text-white" strokeWidth={3.5} />}
+      </span>
+      <span className="text-[13px] text-slate-600">{label}</span>
+    </label>
+  );
+}
 
 export default function Login() {
   const [email, setEmail] = useState('');
@@ -47,9 +69,16 @@ export default function Login() {
       title="Welcome Back!"
       description="Manage your business finances, monitor cash flow, and make smarter financial decisions with our intelligent financial analytics platform."
     >
-      <div className="auth-animate">
-        <h1 className="text-4xl font-extrabold text-[#171717] tracking-tight">Hello!</h1>
-        <p className="text-[15px] text-[#777777] mt-1.5 mb-8">Sign in to your account</p>
+      <div>
+        {/* Heading */}
+        <div className="mb-8">
+          <h1 className="text-4xl font-extrabold tracking-tight">
+            <span className="bg-gradient-to-r from-[#6A00D7] via-[#8B24E8] to-[#A64DF0] bg-clip-text text-transparent">
+              Hello!
+            </span>
+          </h1>
+          <p className="text-[15px] text-slate-500 mt-2">Sign in to your account to continue</p>
+        </div>
 
         <form onSubmit={submit} noValidate>
           <AuthInput
@@ -74,30 +103,43 @@ export default function Login() {
           />
 
           <div className="flex items-center justify-between mb-7 px-1">
-            <label className="flex items-center gap-2.5 cursor-pointer select-none">
-              <input
-                type="checkbox"
-                className="auth-checkbox"
-                checked={rememberMe}
-                onChange={(e) => setRememberMe(e.target.checked)}
-              />
-              <span className="text-[13px] text-[#555]">Remember Me</span>
-            </label>
-            <button type="button" className="text-[13px] font-semibold text-[#6A00D7] hover:text-[#8B24E8] hover:underline" onClick={() => setForgotOpen(true)}>
+            <AuthCheckbox checked={rememberMe} onChange={(e) => setRememberMe(e.target.checked)} label="Remember Me" />
+            <button
+              type="button"
+              className="text-[13px] font-semibold text-[#6A00D7] hover:text-[#8B24E8] transition-colors"
+              onClick={() => setForgotOpen(true)}
+            >
               Forgot Password?
             </button>
           </div>
 
           {formError && (
-            <p className="text-xs text-[#dc2626] bg-red-50 border border-red-200 rounded-xl px-4 py-2.5 mb-4">{formError}</p>
+            <div className="flex items-center gap-2.5 text-xs text-red-600 bg-red-50 border border-red-200 rounded-2xl px-4 py-3 mb-4 font-medium">
+              <span className="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0" />
+              {formError}
+            </div>
           )}
 
-          <AuthButton loading={loading} className="auth-animate-delay">SIGN IN</AuthButton>
+          <AuthButton loading={loading}>SIGN IN</AuthButton>
         </form>
 
-        <p className="text-center text-[13px] text-[#777777] mt-7">
+        {/* Trust points */}
+        <div className="grid grid-cols-3 gap-2 mt-8 mb-7">
+          {trustPoints.map(({ icon: Icon, text }) => (
+            <div key={text} className="flex flex-col items-center gap-1.5 text-center px-1">
+              <div className="w-9 h-9 rounded-xl bg-purple-50 border border-purple-100 flex items-center justify-center">
+                <Icon size={15} className="text-[#6A00D7]" />
+              </div>
+              <span className="text-[10px] font-medium text-slate-500 leading-tight">{text}</span>
+            </div>
+          ))}
+        </div>
+
+        <p className="text-center text-[13px] text-slate-500">
           Don't have an account?{' '}
-          <Link to="/register" className="auth-link">Create</Link>
+          <Link to="/register" className="font-semibold text-[#6A00D7] hover:text-[#8B24E8] transition-colors">
+            Create one
+          </Link>
         </p>
       </div>
 

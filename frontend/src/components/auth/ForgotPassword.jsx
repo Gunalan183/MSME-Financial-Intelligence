@@ -90,7 +90,10 @@ export default function ForgotPassword({ onClose }) {
         {step === 3 && (
           <div className="text-center py-2">
             <p className="text-sm text-[#15803d] font-semibold">{msg}</p>
-            <button onClick={onClose} className="auth-btn mt-5 !h-11 text-xs">
+            <button
+              onClick={onClose}
+              className="mt-5 w-full h-11 rounded-2xl text-xs font-extrabold tracking-[0.12em] text-white bg-gradient-to-r from-[#6A00D7] via-[#8B24E8] to-[#A64DF0] shadow-lg shadow-purple-600/30 hover:shadow-xl hover:-translate-y-0.5 transition-all"
+            >
               Back to Sign In
             </button>
           </div>

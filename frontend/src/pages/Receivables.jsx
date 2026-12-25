@@ -155,7 +155,7 @@ export default function Receivables() {
                 <tr className="text-left text-[11px] uppercase tracking-wide text-app-muted border-b border-app-border">
                   <th className="pb-2.5 font-medium">Customer</th><th className="pb-2.5 font-medium">Invoice</th>
                   <th className="pb-2.5 font-medium text-right">Amount</th><th className="pb-2.5 font-medium text-right">Paid</th>
-                  <th className="pb-2.5 font-medium text-right">Pending</th><th className="pb-2.5 font-medium">Due Date</th>
+                  <th className="pb-2.5 font-medium text-right pr-10">Pending</th><th className="pb-2.5 font-medium pl-4">Due Date</th>
                   <th className="pb-2.5 font-medium">Status</th><th className="pb-2.5 font-medium text-right">Action</th>
                 </tr>
               </thead>
@@ -166,8 +166,8 @@ export default function Receivables() {
                     <td className="py-2.5 text-app-muted">{r.invoice_number}</td>
                     <td className="py-2.5 text-right font-semibold">{inr(Number(r.total_amount))}</td>
                     <td className="py-2.5 text-right text-success-600">{inr(Number(r.paid_amount))}</td>
-                    <td className="py-2.5 text-right font-semibold text-app-text">{inr(Number(r.pending_amount))}</td>
-                    <td className="py-2.5 text-app-muted">{formatDate(r.due_date)}</td>
+                    <td className="py-2.5 text-right font-semibold text-app-text pr-10">{inr(Number(r.pending_amount))}</td>
+                    <td className="py-2.5 pl-4 text-app-muted">{formatDate(r.due_date)}</td>
                     <td className="py-2.5"><StatusBadge status={r.status} /></td>
                     <td className="py-2.5 text-right">
                       {Number(r.pending_amount) > 0 && <button onClick={() => setPaying(r)} className="text-xs font-medium text-brand-600 hover:underline">Record Payment</button>}
