@@ -1,0 +1,369 @@
+Date,Description,Category,Type,Amount,Method,Status
+02-07-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹10,417.00",Card,Completed
+03-07-2025,POS Sales - Daily Collection,Sales,Income,"₹27,461.00",UPI,Completed
+04-07-2025,Retail Sales - Counter,Sales,Income,"₹8,054.00",Cash,Completed
+04-07-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹20,325.00",UPI,Completed
+05-07-2025,Retail Sales - Counter,Sales,Income,"₹13,236.00",Cash,Completed
+06-07-2025,Transport & Logistics,Expenses,Expense,"₹26,826.00",Bank Transfer,Completed
+08-07-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹92,561.00",UPI,Completed
+09-07-2025,Retail Sales - Counter,Sales,Income,"₹13,613.00",Bank Transfer,Completed
+09-07-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹11,815.00",UPI,Completed
+09-07-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,64,723.00",Cash,Completed
+09-07-2025,Rent - Shop Premises,Rent,Expense,"₹39,495.00",Bank Transfer,Completed
+10-07-2025,Retail Sales - Counter,Sales,Income,"₹5,123.00",Bank Transfer,Completed
+11-07-2025,Online Order - Website,Sales,Income,"₹8,838.00",UPI,Completed
+11-07-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,84,961.00",Cheque,Completed
+11-07-2025,POS Sales - Daily Collection,Sales,Income,"₹24,428.00",UPI,Completed
+11-07-2025,Online Order - Website,Sales,Income,"₹7,014.00",Cheque,Completed
+11-07-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹19,931.00",Card,Completed
+11-07-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹2,35,284.00",Card,Completed
+12-07-2025,Wholesale Order - FMCG Goods,Sales,Income,"₹2,57,082.00",Bank Transfer,Completed
+12-07-2025,Online Order - Website,Sales,Income,"₹5,898.00",UPI,Completed
+12-07-2025,Retail Sales - Counter,Sales,Income,"₹9,343.00",Cash,Completed
+12-07-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹96,375.00",UPI,Completed
+12-07-2025,Digital Marketing & Ads,Marketing,Expense,"₹32,635.00",UPI,Completed
+16-07-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,95,802.00",UPI,Completed
+16-07-2025,Retail Sales - Counter,Sales,Income,"₹31,138.00",Card,Completed
+16-07-2025,Retail Sales - Counter,Sales,Income,"₹18,105.00",Cheque,Completed
+17-07-2025,Wholesale Order - Textiles Batch,Sales,Income,"₹3,02,036.00",Cash,Completed
+17-07-2025,Online Order - Website,Sales,Income,"₹16,556.00",Card,Completed
+17-07-2025,POS Sales - Daily Collection,Sales,Income,"₹21,545.00",Card,Completed
+17-07-2025,Office Supplies & Stationery,Office Expenses,Expense,"₹3,390.00",Cash,Completed
+18-07-2025,Retail Sales - Counter,Sales,Income,"₹12,966.00",Cheque,Completed
+18-07-2025,Online Order - Website,Sales,Income,"₹2,866.00",Bank Transfer,Completed
+18-07-2025,Retail Sales - Counter,Sales,Income,"₹12,306.00",Card,Completed
+19-07-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,24,434.00",Cheque,Completed
+19-07-2025,Online Order - Website,Sales,Income,"₹13,886.00",Cheque,Completed
+19-07-2025,Online Order - Website,Sales,Income,"₹16,158.00",Bank Transfer,Completed
+20-07-2025,Online Order - Website,Sales,Income,"₹2,477.00",Cash,Completed
+20-07-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,94,099.00",Cash,Completed
+20-07-2025,Retail Sales - Counter,Sales,Income,"₹17,051.00",Cheque,Completed
+20-07-2025,Miscellaneous Expense,Other,Expense,"₹13,001.00",Cash,Completed
+21-07-2025,Retail Sales - Counter,Sales,Income,"₹27,819.00",Bank Transfer,Completed
+21-07-2025,Online Order - Website,Sales,Income,"₹9,381.00",Card,Completed
+21-07-2025,Retail Sales - Counter,Sales,Income,"₹3,527.00",Cheque,Completed
+21-07-2025,Equipment Maintenance,Expenses,Expense,"₹23,604.00",Card,Completed
+21-07-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹1,50,399.00",UPI,Completed
+21-07-2025,Digital Marketing & Ads,Marketing,Expense,"₹15,795.00",Bank Transfer,Completed
+21-07-2025,Rent - Shop Premises,Rent,Expense,"₹38,963.00",Card,Completed
+22-07-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹7,849.00",Cheque,Completed
+23-07-2025,Bulk Supply - Agricultural Produce,Sales,Income,"₹1,39,606.00",Cash,Completed
+23-07-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹13,901.00",Card,Completed
+23-07-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹1,98,779.00",Cash,Completed
+23-07-2025,Rent - Shop Premises,Rent,Expense,"₹32,191.00",Card,Completed
+24-07-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹4,821.00",Card,Completed
+24-07-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,93,786.00",Bank Transfer,Completed
+25-07-2025,Online Order - Website,Sales,Income,"₹19,410.00",Cheque,Completed
+26-07-2025,Retail Sales - Counter,Sales,Income,"₹28,414.00",Cash,Completed
+26-07-2025,Office Supplies & Stationery,Office Expenses,Expense,"₹3,169.00",Cash,Completed
+27-07-2025,POS Sales - Daily Collection,Sales,Income,"₹37,862.00",UPI,Completed
+28-07-2025,POS Sales - Daily Collection,Sales,Income,"₹14,762.00",Bank Transfer,Completed
+29-07-2025,POS Sales - Daily Collection,Sales,Income,"₹28,777.00",Card,Completed
+31-07-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,51,788.00",Card,Completed
+01-08-2025,Online Order - Website,Sales,Income,"₹11,930.00",UPI,Completed
+02-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹19,967.00",Cheque,Completed
+02-08-2025,POS Sales - Daily Collection,Sales,Income,"₹11,841.00",Card,Completed
+02-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹25,133.00",Bank Transfer,Completed
+03-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,47,611.00",Cash,Completed
+03-08-2025,Equipment Maintenance,Expenses,Expense,"₹25,756.00",Bank Transfer,Completed
+05-08-2025,Online Order - Website,Sales,Income,"₹3,933.00",UPI,Completed
+05-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹3,462.00",Cheque,Completed
+06-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,19,288.00",Bank Transfer,Completed
+06-08-2025,Electricity & Utilities,Utilities,Expense,"₹8,753.00",Card,Completed
+07-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,04,092.00",UPI,Completed
+07-08-2025,Digital Marketing & Ads,Marketing,Expense,"₹10,888.00",Card,Completed
+07-08-2025,Office Supplies & Stationery,Office Expenses,Expense,"₹10,175.00",Card,Completed
+08-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,41,736.00",Cheque,Completed
+08-08-2025,Online Order - Website,Sales,Income,"₹10,028.00",Cheque,Completed
+08-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,29,995.00",Cheque,Completed
+09-08-2025,Wholesale Order - FMCG Goods,Sales,Income,"₹3,29,193.00",Cash,Completed
+09-08-2025,Retail Sales - Counter,Sales,Income,"₹20,383.00",Card,Completed
+09-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,08,068.00",UPI,Completed
+09-08-2025,Online Order - Website,Sales,Income,"₹12,369.00",Cheque,Completed
+09-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,03,285.00",UPI,Completed
+09-08-2025,Inventory Purchase - Electronics,Purchases,Expense,"₹1,75,883.00",UPI,Completed
+10-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹19,604.00",UPI,Completed
+10-08-2025,Online Order - Website,Sales,Income,"₹11,703.00",Card,Completed
+11-08-2025,Export Order - USA Client,Sales,Income,"₹3,33,616.00",Bank Transfer,Completed
+11-08-2025,POS Sales - Daily Collection,Sales,Income,"₹8,333.00",Cheque,Completed
+12-08-2025,Rent - Shop Premises,Rent,Expense,"₹34,775.00",Bank Transfer,Completed
+13-08-2025,Equipment Maintenance,Expenses,Expense,"₹25,047.00",Cash,Completed
+14-08-2025,Retail Sales - Counter,Sales,Income,"₹7,383.00",Card,Completed
+15-08-2025,POS Sales - Daily Collection,Sales,Income,"₹39,230.00",Cash,Completed
+15-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,00,132.00",Cheque,Completed
+17-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,80,854.00",Card,Completed
+17-08-2025,Inventory Purchase - Electronics,Purchases,Expense,"₹1,82,142.00",Cheque,Completed
+18-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,14,900.00",Cash,Completed
+19-08-2025,Retail Sales - Counter,Sales,Income,"₹15,996.00",Card,Completed
+19-08-2025,Online Order - Website,Sales,Income,"₹14,023.00",UPI,Completed
+19-08-2025,Retail Sales - Counter,Sales,Income,"₹4,011.00",Card,Completed
+19-08-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,21,073.00",UPI,Completed
+19-08-2025,Transport & Logistics,Expenses,Expense,"₹18,721.00",Bank Transfer,Completed
+19-08-2025,Miscellaneous Expense,Other,Expense,"₹14,508.00",Bank Transfer,Completed
+21-08-2025,Online Order - Website,Sales,Income,"₹17,493.00",UPI,Completed
+21-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹21,988.00",Cheque,Completed
+22-08-2025,Online Order - Website,Sales,Income,"₹10,304.00",Bank Transfer,Completed
+22-08-2025,Rent - Shop Premises,Rent,Expense,"₹39,408.00",Cheque,Completed
+24-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹20,706.00",UPI,Completed
+24-08-2025,Bank Charges & Fees,Bank Charges,Expense,"₹8,046.00",UPI,Completed
+25-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹12,993.00",UPI,Completed
+25-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹18,715.00",Cheque,Completed
+25-08-2025,POS Sales - Daily Collection,Sales,Income,"₹32,283.00",UPI,Completed
+26-08-2025,Retail Sales - Counter,Sales,Income,"₹9,186.00",Cheque,Completed
+27-08-2025,Tender Supply - Government Dept,Sales,Income,"₹4,85,243.00",Cash,Completed
+28-08-2025,POS Sales - Daily Collection,Sales,Income,"₹6,033.00",Cash,Completed
+28-08-2025,Salary - Staff Payroll,Salaries,Expense,"₹90,832.00",Cash,Completed
+29-08-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹13,925.00",Bank Transfer,Completed
+30-08-2025,Online Order - Website,Sales,Income,"₹8,950.00",Card,Completed
+31-08-2025,Tender Supply - Government Dept,Sales,Income,"₹5,00,468.00",Cash,Completed
+31-08-2025,Online Order - Website,Sales,Income,"₹2,796.00",Card,Completed
+31-08-2025,Transport & Logistics,Expenses,Expense,"₹21,331.00",Card,Completed
+31-08-2025,Transport & Logistics,Expenses,Expense,"₹19,361.00",Card,Completed
+01-09-2025,Online Order - Website,Sales,Income,"₹7,794.00",UPI,Completed
+01-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,95,294.00",Bank Transfer,Completed
+02-09-2025,Online Order - Website,Sales,Income,"₹15,330.00",Bank Transfer,Completed
+02-09-2025,Online Order - Website,Sales,Income,"₹17,329.00",UPI,Completed
+03-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,32,921.00",Bank Transfer,Completed
+03-09-2025,Online Order - Website,Sales,Income,"₹19,096.00",Card,Completed
+03-09-2025,Online Order - Website,Sales,Income,"₹5,939.00",Bank Transfer,Completed
+03-09-2025,Equipment Maintenance,Expenses,Expense,"₹22,408.00",Card,Completed
+05-09-2025,POS Sales - Daily Collection,Sales,Income,"₹19,590.00",Bank Transfer,Completed
+08-09-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹11,942.00",Cash,Completed
+08-09-2025,Retail Sales - Counter,Sales,Income,"₹16,347.00",Cheque,Completed
+08-09-2025,Bank Charges & Fees,Bank Charges,Expense,"₹3,533.00",UPI,Completed
+08-09-2025,Transport & Logistics,Expenses,Expense,"₹41,397.00",Bank Transfer,Completed
+09-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,89,407.00",Cheque,Completed
+09-09-2025,POS Sales - Daily Collection,Sales,Income,"₹7,392.00",UPI,Completed
+09-09-2025,Online Order - Website,Sales,Income,"₹6,308.00",UPI,Completed
+09-09-2025,POS Sales - Daily Collection,Sales,Income,"₹18,877.00",UPI,Completed
+09-09-2025,Transport & Logistics,Expenses,Expense,"₹32,118.00",Bank Transfer,Completed
+09-09-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹2,31,829.00",Card,Completed
+10-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,04,448.00",UPI,Completed
+10-09-2025,Retail Sales - Counter,Sales,Income,"₹11,035.00",Cash,Completed
+10-09-2025,Retail Sales - Counter,Sales,Income,"₹12,824.00",Bank Transfer,Completed
+10-09-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹10,255.00",Cash,Completed
+10-09-2025,Bank Charges & Fees,Bank Charges,Expense,"₹4,727.00",Bank Transfer,Completed
+10-09-2025,Electricity & Utilities,Utilities,Expense,"₹16,734.00",UPI,Completed
+11-09-2025,POS Sales - Daily Collection,Sales,Income,"₹17,264.00",Card,Completed
+11-09-2025,Retail Sales - Counter,Sales,Income,"₹25,625.00",Card,Completed
+12-09-2025,Online Order - Website,Sales,Income,"₹14,449.00",Bank Transfer,Completed
+13-09-2025,Wholesale Order - FMCG Goods,Sales,Income,"₹3,68,280.00",UPI,Completed
+13-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,74,574.00",UPI,Completed
+13-09-2025,Retail Sales - Counter,Sales,Income,"₹21,199.00",UPI,Completed
+13-09-2025,Salary - Staff Payroll,Salaries,Expense,"₹78,790.00",UPI,Completed
+14-09-2025,Equipment Maintenance,Expenses,Expense,"₹21,699.00",Cash,Completed
+15-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,21,297.00",Card,Completed
+16-09-2025,POS Sales - Daily Collection,Sales,Income,"₹21,311.00",Cash,Completed
+16-09-2025,Retail Sales - Counter,Sales,Income,"₹9,407.00",Bank Transfer,Completed
+16-09-2025,Miscellaneous Expense,Other,Expense,"₹16,203.00",Cheque,Completed
+18-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,07,213.00",Cheque,Completed
+18-09-2025,Online Order - Website,Sales,Income,"₹19,149.00",Card,Completed
+18-09-2025,Rent - Shop Premises,Rent,Expense,"₹40,402.00",Cash,Completed
+19-09-2025,Online Order - Website,Sales,Income,"₹9,237.00",UPI,Completed
+20-09-2025,Online Order - Website,Sales,Income,"₹10,901.00",Card,Completed
+20-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,05,677.00",Cheque,Completed
+21-09-2025,POS Sales - Daily Collection,Sales,Income,"₹22,648.00",Cheque,Completed
+21-09-2025,Electricity & Utilities,Utilities,Expense,"₹14,549.00",Card,Completed
+22-09-2025,Wholesale Order - FMCG Goods,Sales,Income,"₹3,65,331.00",Cash,Completed
+22-09-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹21,648.00",Cash,Completed
+23-09-2025,Wholesale Order - FMCG Goods,Sales,Income,"₹3,40,109.00",UPI,Completed
+23-09-2025,Retail Sales - Counter,Sales,Income,"₹24,381.00",Cheque,Completed
+23-09-2025,Transport & Logistics,Expenses,Expense,"₹23,305.00",Cheque,Completed
+23-09-2025,Miscellaneous Expense,Other,Expense,"₹11,059.00",Bank Transfer,Completed
+24-09-2025,Distributor Payout - Monthly,Sales,Income,"₹4,57,974.00",Bank Transfer,Completed
+24-09-2025,Retail Sales - Counter,Sales,Income,"₹8,042.00",Bank Transfer,Completed
+24-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,10,405.00",Cash,Completed
+24-09-2025,Retail Sales - Counter,Sales,Income,"₹24,725.00",Card,Completed
+26-09-2025,POS Sales - Daily Collection,Sales,Income,"₹25,014.00",UPI,Completed
+26-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,03,670.00",Card,Completed
+26-09-2025,Retail Sales - Counter,Sales,Income,"₹10,183.00",Bank Transfer,Completed
+27-09-2025,Online Order - Website,Sales,Income,"₹2,679.00",Bank Transfer,Completed
+28-09-2025,Online Order - Website,Sales,Income,"₹21,074.00",Bank Transfer,Completed
+28-09-2025,Retail Sales - Counter,Sales,Income,"₹8,527.00",Bank Transfer,Completed
+29-09-2025,Retail Sales - Counter,Sales,Income,"₹23,682.00",Bank Transfer,Completed
+29-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,20,513.00",Card,Completed
+29-09-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,22,638.00",Card,Completed
+30-09-2025,Miscellaneous Expense,Other,Expense,"₹11,803.00",Card,Completed
+01-10-2025,POS Sales - Daily Collection,Sales,Income,"₹20,907.00",Cheque,Completed
+02-10-2025,Distributor Payout - Monthly,Sales,Income,"₹2,63,562.00",Cash,Completed
+03-10-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,36,344.00",Bank Transfer,Completed
+03-10-2025,POS Sales - Daily Collection,Sales,Income,"₹21,717.00",Bank Transfer,Completed
+04-10-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,25,607.00",Card,Completed
+04-10-2025,POS Sales - Daily Collection,Sales,Income,"₹10,698.00",UPI,Completed
+04-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹13,893.00",Bank Transfer,Completed
+04-10-2025,Packaging & Loading,Expenses,Expense,"₹16,018.00",UPI,Completed
+04-10-2025,Digital Marketing & Ads,Marketing,Expense,"₹19,873.00",Card,Completed
+05-10-2025,Retail Sales - Counter,Sales,Income,"₹27,046.00",Cheque,Completed
+05-10-2025,Retail Sales - Counter,Sales,Income,"₹25,875.00",UPI,Completed
+06-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹21,324.00",Cheque,Completed
+07-10-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,50,523.00",Bank Transfer,Completed
+07-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹20,810.00",Cheque,Completed
+07-10-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,88,544.00",Bank Transfer,Completed
+07-10-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹1,00,535.00",Card,Completed
+08-10-2025,Wholesale Order - Textiles Batch,Sales,Income,"₹2,58,299.00",Bank Transfer,Completed
+08-10-2025,Equipment Maintenance,Expenses,Expense,"₹22,815.00",Cash,Completed
+09-10-2025,POS Sales - Daily Collection,Sales,Income,"₹16,615.00",Cheque,Completed
+10-10-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,68,817.00",Cash,Completed
+10-10-2025,POS Sales - Daily Collection,Sales,Income,"₹15,859.00",Bank Transfer,Completed
+10-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹23,882.00",Cheque,Completed
+10-10-2025,Retail Sales - Counter,Sales,Income,"₹24,448.00",Cash,Completed
+11-10-2025,Retail Sales - Counter,Sales,Income,"₹23,257.00",Cash,Completed
+11-10-2025,Online Order - Website,Sales,Income,"₹12,253.00",Cash,Completed
+12-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹9,637.00",Cheque,Completed
+12-10-2025,POS Sales - Daily Collection,Sales,Income,"₹27,589.00",Bank Transfer,Completed
+12-10-2025,Packaging & Loading,Expenses,Expense,"₹20,353.00",Card,Completed
+13-10-2025,POS Sales - Daily Collection,Sales,Income,"₹8,291.00",Cheque,Completed
+13-10-2025,Retail Sales - Counter,Sales,Income,"₹29,842.00",Cash,Completed
+15-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹14,223.00",Cash,Completed
+16-10-2025,POS Sales - Daily Collection,Sales,Income,"₹28,072.00",Card,Completed
+16-10-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,38,923.00",UPI,Completed
+17-10-2025,POS Sales - Daily Collection,Sales,Income,"₹31,461.00",Cheque,Completed
+17-10-2025,Electricity & Utilities,Utilities,Expense,"₹21,219.00",Cash,Completed
+18-10-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,21,273.00",UPI,Completed
+18-10-2025,Online Order - Website,Sales,Income,"₹5,489.00",UPI,Completed
+19-10-2025,Retail Sales - Counter,Sales,Income,"₹16,805.00",UPI,Completed
+19-10-2025,Inventory Purchase - Electronics,Purchases,Expense,"₹1,87,325.00",UPI,Completed
+19-10-2025,Equipment Maintenance,Expenses,Expense,"₹29,176.00",UPI,Completed
+20-10-2025,Electricity & Utilities,Utilities,Expense,"₹8,878.00",Bank Transfer,Completed
+21-10-2025,POS Sales - Daily Collection,Sales,Income,"₹29,226.00",Bank Transfer,Completed
+21-10-2025,Equipment Maintenance,Expenses,Expense,"₹14,630.00",Cheque,Completed
+21-10-2025,Salary - Staff Payroll,Salaries,Expense,"₹58,916.00",Bank Transfer,Completed
+22-10-2025,Office Supplies & Stationery,Office Expenses,Expense,"₹7,745.00",Card,Completed
+22-10-2025,Digital Marketing & Ads,Marketing,Expense,"₹9,959.00",Cash,Completed
+23-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹20,162.00",Cheque,Completed
+23-10-2025,Retail Sales - Counter,Sales,Income,"₹25,453.00",Cheque,Completed
+23-10-2025,Rent - Shop Premises,Rent,Expense,"₹31,797.00",Card,Completed
+24-10-2025,Export Order - USA Client,Sales,Income,"₹5,42,493.00",Bank Transfer,Completed
+24-10-2025,Retail Sales - Counter,Sales,Income,"₹16,099.00",Bank Transfer,Completed
+26-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹19,331.00",Card,Completed
+28-10-2025,Bank Charges & Fees,Bank Charges,Expense,"₹5,614.00",Cash,Completed
+29-10-2025,Retail Sales - Counter,Sales,Income,"₹28,237.00",Bank Transfer,Completed
+29-10-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,46,023.00",Cheque,Completed
+30-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹21,914.00",Card,Completed
+30-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹3,691.00",Card,Completed
+30-10-2025,Retail Sales - Counter,Sales,Income,"₹25,110.00",Cash,Completed
+30-10-2025,Office Supplies & Stationery,Office Expenses,Expense,"₹10,392.00",Card,Completed
+31-10-2025,Export Order - USA Client,Sales,Income,"₹7,27,137.00",UPI,Completed
+31-10-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹23,330.00",Cash,Completed
+01-11-2025,Retail Sales - Counter,Sales,Income,"₹29,005.00",Card,Completed
+01-11-2025,Bank Charges & Fees,Bank Charges,Expense,"₹2,914.00",Cash,Completed
+01-11-2025,Packaging & Loading,Expenses,Expense,"₹20,292.00",Bank Transfer,Completed
+02-11-2025,Retail Sales - Counter,Sales,Income,"₹12,769.00",UPI,Completed
+02-11-2025,POS Sales - Daily Collection,Sales,Income,"₹33,694.00",UPI,Completed
+03-11-2025,Packaging & Loading,Expenses,Expense,"₹8,093.00",Cheque,Completed
+03-11-2025,Office Supplies & Stationery,Office Expenses,Expense,"₹4,612.00",Cheque,Completed
+04-11-2025,Rent - Shop Premises,Rent,Expense,"₹42,788.00",Cash,Completed
+05-11-2025,Online Order - Website,Sales,Income,"₹9,686.00",Bank Transfer,Completed
+05-11-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹16,142.00",Card,Completed
+05-11-2025,Bank Charges & Fees,Bank Charges,Expense,"₹6,482.00",UPI,Completed
+06-11-2025,POS Sales - Daily Collection,Sales,Income,"₹21,787.00",Card,Completed
+07-11-2025,Online Order - Website,Sales,Income,"₹14,263.00",Card,Completed
+08-11-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹2,60,006.00",Card,Completed
+08-11-2025,Electricity & Utilities,Utilities,Expense,"₹8,166.00",Cheque,Completed
+09-11-2025,Bulk Supply - Agricultural Produce,Sales,Income,"₹1,85,506.00",Cash,Completed
+10-11-2025,Wholesale Order - Textiles Batch,Sales,Income,"₹3,11,980.00",Bank Transfer,Completed
+10-11-2025,Rent - Shop Premises,Rent,Expense,"₹37,366.00",Cheque,Completed
+11-11-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹5,619.00",Cheque,Completed
+11-11-2025,Rent - Shop Premises,Rent,Expense,"₹33,531.00",Cheque,Completed
+11-11-2025,Rent - Shop Premises,Rent,Expense,"₹33,939.00",UPI,Completed
+12-11-2025,Online Order - Website,Sales,Income,"₹10,335.00",Card,Completed
+13-11-2025,Online Order - Website,Sales,Income,"₹17,807.00",UPI,Completed
+13-11-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,56,671.00",Cheque,Completed
+13-11-2025,POS Sales - Daily Collection,Sales,Income,"₹25,529.00",Card,Completed
+13-11-2025,Online Order - Website,Sales,Income,"₹17,642.00",Bank Transfer,Completed
+13-11-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹3,08,687.00",Cheque,Completed
+14-11-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹6,482.00",Bank Transfer,Completed
+14-11-2025,POS Sales - Daily Collection,Sales,Income,"₹20,266.00",Cheque,Completed
+16-11-2025,Retail Sales - Counter,Sales,Income,"₹5,680.00",Card,Completed
+16-11-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,06,701.00",Cash,Completed
+18-11-2025,Retail Sales - Counter,Sales,Income,"₹12,061.00",Card,Completed
+19-11-2025,Retail Sales - Counter,Sales,Income,"₹12,020.00",Bank Transfer,Completed
+20-11-2025,Retail Sales - Counter,Sales,Income,"₹20,789.00",Card,Completed
+20-11-2025,Digital Marketing & Ads,Marketing,Expense,"₹12,264.00",Bank Transfer,Completed
+21-11-2025,Export Order - USA Client,Sales,Income,"₹3,31,834.00",UPI,Completed
+21-11-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹16,244.00",UPI,Completed
+21-11-2025,POS Sales - Daily Collection,Sales,Income,"₹11,876.00",Card,Completed
+21-11-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹4,426.00",Cash,Completed
+21-11-2025,Office Supplies & Stationery,Office Expenses,Expense,"₹5,687.00",Cash,Completed
+22-11-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹25,165.00",Bank Transfer,Completed
+22-11-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,97,921.00",Card,Completed
+22-11-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,39,670.00",Card,Completed
+23-11-2025,Retail Sales - Counter,Sales,Income,"₹4,217.00",Cash,Completed
+23-11-2025,POS Sales - Daily Collection,Sales,Income,"₹13,016.00",Cheque,Completed
+23-11-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹13,746.00",Cash,Completed
+23-11-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,30,206.00",Bank Transfer,Completed
+23-11-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,05,839.00",Cash,Completed
+24-11-2025,POS Sales - Daily Collection,Sales,Income,"₹42,815.00",Cheque,Completed
+24-11-2025,POS Sales - Daily Collection,Sales,Income,"₹21,927.00",Cheque,Completed
+25-11-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹22,728.00",Cash,Completed
+26-11-2025,POS Sales - Daily Collection,Sales,Income,"₹7,388.00",Card,Completed
+26-11-2025,POS Sales - Daily Collection,Sales,Income,"₹10,205.00",UPI,Completed
+27-11-2025,Online Order - Website,Sales,Income,"₹15,365.00",UPI,Completed
+27-11-2025,Retail Sales - Counter,Sales,Income,"₹3,963.00",UPI,Completed
+27-11-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,22,144.00",Card,Completed
+28-11-2025,Online Order - Website,Sales,Income,"₹5,964.00",Card,Completed
+29-11-2025,Retail Sales - Counter,Sales,Income,"₹18,511.00",Bank Transfer,Completed
+29-11-2025,Rent - Shop Premises,Rent,Expense,"₹31,902.00",UPI,Completed
+29-11-2025,Packaging & Loading,Expenses,Expense,"₹15,634.00",UPI,Completed
+01-12-2025,POS Sales - Daily Collection,Sales,Income,"₹34,365.00",Bank Transfer,Completed
+01-12-2025,Miscellaneous Expense,Other,Expense,"₹4,693.00",Bank Transfer,Completed
+02-12-2025,Equipment Maintenance,Expenses,Expense,"₹12,476.00",Card,Completed
+02-12-2025,Salary - Staff Payroll,Salaries,Expense,"₹95,140.00",Cash,Completed
+04-12-2025,Retail Sales - Counter,Sales,Income,"₹25,877.00",UPI,Completed
+04-12-2025,Retail Sales - Counter,Sales,Income,"₹30,586.00",Card,Completed
+06-12-2025,Online Order - Website,Sales,Income,"₹16,694.00",Bank Transfer,Completed
+06-12-2025,Online Order - Website,Sales,Income,"₹14,221.00",UPI,Completed
+06-12-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹23,251.00",Card,Completed
+08-12-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹20,418.00",Card,Completed
+08-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,03,454.00",Card,Completed
+09-12-2025,Wholesale Order - Textiles Batch,Sales,Income,"₹4,40,017.00",Cash,Completed
+09-12-2025,Distributor Payout - Monthly,Sales,Income,"₹3,52,958.00",Bank Transfer,Completed
+10-12-2025,Tender Supply - Government Dept,Sales,Income,"₹3,01,487.00",UPI,Completed
+10-12-2025,Retail Sales - Counter,Sales,Income,"₹21,567.00",Cheque,Completed
+10-12-2025,Retail Sales - Counter,Sales,Income,"₹23,502.00",Bank Transfer,Completed
+10-12-2025,Transport & Logistics,Expenses,Expense,"₹43,894.00",Cheque,Completed
+10-12-2025,Bank Charges & Fees,Bank Charges,Expense,"₹8,731.00",Bank Transfer,Completed
+10-12-2025,Rent - Shop Premises,Rent,Expense,"₹43,115.00",Bank Transfer,Completed
+12-12-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹11,730.00",Bank Transfer,Completed
+13-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,98,539.00",Cheque,Completed
+13-12-2025,Online Order - Website,Sales,Income,"₹6,437.00",Card,Completed
+14-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,19,029.00",Cheque,Completed
+14-12-2025,Online Order - Website,Sales,Income,"₹8,928.00",Bank Transfer,Completed
+15-12-2025,POS Sales - Daily Collection,Sales,Income,"₹16,886.00",Cash,Completed
+15-12-2025,Miscellaneous Expense,Other,Expense,"₹7,366.00",Cheque,Completed
+16-12-2025,Online Order - Website,Sales,Income,"₹20,244.00",Cash,Completed
+16-12-2025,Online Order - Website,Sales,Income,"₹7,682.00",Cheque,Completed
+17-12-2025,Online Order - Website,Sales,Income,"₹20,962.00",Cash,Completed
+17-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹2,00,911.00",Card,Completed
+18-12-2025,Online Order - Website,Sales,Income,"₹7,374.00",Card,Completed
+19-12-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹4,680.00",Cash,Completed
+19-12-2025,Equipment Maintenance,Expenses,Expense,"₹13,675.00",Bank Transfer,Completed
+19-12-2025,Miscellaneous Expense,Other,Expense,"₹13,161.00",Card,Completed
+20-12-2025,Online Order - Website,Sales,Income,"₹12,537.00",Cheque,Completed
+20-12-2025,POS Sales - Daily Collection,Sales,Income,"₹40,862.00",UPI,Completed
+21-12-2025,POS Sales - Daily Collection,Sales,Income,"₹34,537.00",Card,Completed
+21-12-2025,Online Order - Website,Sales,Income,"₹6,669.00",Cash,Completed
+22-12-2025,Electricity & Utilities,Utilities,Expense,"₹18,934.00",Bank Transfer,Completed
+23-12-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹18,601.00",Cheque,Completed
+24-12-2025,Retail Sales - Counter,Sales,Income,"₹24,888.00",Bank Transfer,Completed
+24-12-2025,Digital Marketing & Ads,Marketing,Expense,"₹36,265.00",Card,Completed
+25-12-2025,Distributor Payout - Monthly,Sales,Income,"₹5,97,243.00",Cash,Completed
+25-12-2025,Online Order - Website,Sales,Income,"₹12,208.00",Cheque,Completed
+25-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,37,995.00",Cash,Completed
+25-12-2025,POS Sales - Daily Collection,Sales,Income,"₹16,273.00",Cash,Completed
+25-12-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹3,03,270.00",UPI,Completed
+25-12-2025,Transport & Logistics,Expenses,Expense,"₹40,131.00",Cheque,Completed
+25-12-2025,Miscellaneous Expense,Other,Expense,"₹4,674.00",Cheque,Completed
+26-12-2025,Retail Sales - Counter,Sales,Income,"₹10,446.00",Cash,Completed
+26-12-2025,Retail Sales - Counter,Sales,Income,"₹12,782.00",UPI,Completed
+26-12-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹20,354.00",UPI,Completed
+26-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,59,893.00",Cash,Completed
+28-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,57,526.00",UPI,Completed
+28-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,64,484.00",Cash,Completed
+28-12-2025,POS Sales - Daily Collection,Sales,Income,"₹35,523.00",Card,Completed
+28-12-2025,Miscellaneous Expense,Other,Expense,"₹5,044.00",UPI,Completed
+29-12-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹13,493.00",Cheque,Completed
+29-12-2025,Inventory Purchase - Stock Restock,Purchases,Expense,"₹1,38,590.00",Cash,Completed
+30-12-2025,Retail Sales - Walk-in Customers,Sales,Income,"₹26,697.00",UPI,Completed
+31-12-2025,Retail Sales - Counter,Sales,Income,"₹26,688.00",Cash,Completed
+31-12-2025,Wholesale Order - Repeat Client,Sales,Income,"₹1,63,630.00",Bank Transfer,Completed
